@@ -806,7 +806,8 @@ BAUMER_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "Electromagnetic flow measurement",
-            "Measuring range": "0.1–10 m/s; 0–288 m³/h (documented remote, one-electrical-connection configuration)",
+            "Flow velocity range (liquids)": "0.1–10 m/s",
+            "Flow rate range": "0–288 m³/h (documented remote, one-electrical-connection configuration)",
             "Maximum flow velocity": "10 m/s",
             "Minimum measuring span": "0–10.3 l/h",
             "Medium conductivity": "≥5 µS/cm (closed systems)",
@@ -841,7 +842,8 @@ BAUMER_PRODUCTS = {
         },
         "spec_sources": {
             "Measuring principle": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
-            "Measuring range": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
+            "Flow velocity range (liquids)": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
+            "Flow rate range": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
             "Maximum flow velocity": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
             "Minimum measuring span": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
             "Medium conductivity": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf",
@@ -896,7 +898,8 @@ BAUMER_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "Electromagnetic flow measurement",
-            "Measuring range": "0.1–10 m/s; 0–4500 m³/h (family envelope)",
+            "Flow velocity range (liquids)": "0.1–10 m/s",
+            "Flow rate range": "0–4500 m³/h (family envelope)",
             "Maximum flow velocity": "10 m/s",
             "Minimum measuring span": "0–0.01 m³/h",
             "Medium conductivity": "≥5 µS/cm (closed systems)",
@@ -934,7 +937,8 @@ BAUMER_PRODUCTS = {
         },
         "spec_sources": {
             "Measuring principle": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
-            "Measuring range": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Flow velocity range (liquids)": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Flow rate range": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Maximum flow velocity": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Minimum measuring span": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Medium conductivity": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
