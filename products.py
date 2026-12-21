@@ -74,7 +74,7 @@ BAUMER_PRODUCTS = {
         "cova_starter": "When foam, product build-up or a change in medium causes conventional point-level switches to become unreliable, could the LBFS-2’s frequency-sweep technology help distinguish the actual product from those changing conditions?",
         "competitors": ["VEGA VEGAPOINT 24", "ifm LMC502", "ifm LMT104", "E+H Liquiphant FTL33", "E+H Liquiphant FTL31"],
         "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfs-01111.0.png",
-        "image_source": "Distributor product photograph of Baumer LBFS-2; standard compact probe without cooling neck.",
+        "image_source": "Distributor photograph identified as Baumer CleverLevel LBFS; representative family image, exact LBFS-2 article variant not independently verified.",
     },
     "LBFI": {
         "name": "CleverLevel LBFI",
@@ -168,7 +168,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel PL20",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image_source": "Official Baumer CleverLevel PL20 product image.",
+        "image_source": "Official Baumer PL20-family product image; representative image rather than an order-code-specific rendering.",
         "summary": "CleverLevel point-level sensor family for frequent media changes, with IO-Link and analogue-output variants described by Baumer.",
         "points": [
             "Baumer lists two adjustable switching outputs plus IO-Link for the PL20 / LBFx Ex family group.",
