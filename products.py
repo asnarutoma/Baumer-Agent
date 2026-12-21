@@ -438,7 +438,7 @@ BAUMER_PRODUCTS = {
             "Process temperature": "−10 to +115 °C continuous; <140 °C for a maximum of 30 min",
             "Process pressure": "≤25 bar",
             "Process connection": "G 1 A hygienic (BCID A04); bottom process connection with union nut or rear process connection with fixed thread",
-            "Mounting position": "Top or bottom mounting; side mounting is possible where the tank arrangement permits",
+            "Mounting position": "Any position: top, bottom or side",
             "Wetted parts material": "AISI 316L (1.4404); PEEK Natura",
             "Surface roughness": "PLP70H: Ra ≤0.8 µm or ≤0.4 µm, including electropolished options; PLP70S: Ra ≤0.8 µm",
             "Operating temperature range": "−20 to +65 °C",
