@@ -259,9 +259,21 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
     points_html = "".join(f"<li>{escape(p)}</li>" for p in product.get("points", []))
     source_url = product.get("source_url")
     source_label = product.get("source_label", "Manufacturer source")
+    source_links = []
+    if source_url:
+        source_links.append((source_label, source_url))
+    source_links.extend(
+        (item.get("label", "Additional manufacturer source"), item.get("url", ""))
+        for item in product.get("additional_sources", [])
+    )
     source_html = (
-        f'<p class="source-link"><a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">{escape(source_label)}</a></p>'
-        if source_url else '<p class="source-link">No manufacturer source recorded.</p>'
+        '<p class="source-link">Manufacturer sources: '
+        + ' · '.join(
+            f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{escape(label)}</a>'
+            for label, url in source_links if url
+        )
+        + '</p>'
+        if source_links else '<p class="source-link">No manufacturer source recorded.</p>'
     )
     status_html = f'<p class="evidence-status">{escape(product.get("evidence_status", "Evidence status not recorded"))}</p>'
     summary_html = f'<p>{escape(product.get("summary", ""))}</p>' if product.get("summary") else ""
@@ -348,8 +360,14 @@ def _canonical_spec_label(product: dict, label: str) -> str:
             return "Temperature range"
         if "level" in family:
             return "Level measuring range"
-    if key in {"flowmeasuringrange", "measuringrangeflow"}:
-        return "Flow measuring range"
+    if key in {"flowmeasuringrange", "measuringrangeflow", "liquidsettingrange"}:
+        return "Flow velocity range (liquids)"
+    if key == "liquidgreatestsensitivity":
+        return "Liquid greatest sensitivity range"
+    if key == "gassettingrange":
+        return "Flow velocity range (gases)"
+    if key == "gasgreatestsensitivity":
+        return "Gas greatest sensitivity range"
     return label
 
 
