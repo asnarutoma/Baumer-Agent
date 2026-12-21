@@ -239,10 +239,13 @@ def _canonical_spec_label(product: dict, label: str, value: str = "") -> str:
         "wettedmaterialseals": "Wetted materials",
         "wettedmaterialorseals": "Wetted materials",
         "wettedpartsmaterial": "Wetted materials",
+        "wettedlinermaterials": "Wetted materials",
+        "wettedsensormaterial": "Wetted materials",
         "materialswettedparts": "Wetted materials",
         "surfaceroughness": "Wetted surface finish",
         "wettedsurfaceroughness": "Wetted surface finish",
         "wettedsurfacefinish": "Wetted surface finish",
+        "processconnectionsurfaceroughness": "Wetted surface finish",
         # Electrical, communication and output descriptions.
         "communication": "Communication interface",
         "communicationinterface": "Communication interface",
@@ -287,7 +290,7 @@ def _canonical_spec_label(product: dict, label: str, value: str = "") -> str:
         if "pressure" in family:
             return "Pressure measuring range"
         if "flow" in family:
-            return "Flow measuring range"
+            return "Flow velocity range (liquids)" if any(unit in value_text for unit in ("cm/s", "m/s")) else "Flow rate range"
         if "force" in family:
             return "Force measuring range"
         if "temperature" in family:
