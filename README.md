@@ -23,11 +23,11 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 18 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 20 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
-- **Level:** CleverLevel LBFS-2, LBFI, LFFS and PL20; CombiLevel PLP70
+- **Level:** CleverLevel LBFS-2 (plus exact LBFS-2.01112.0), LBFI, LFFS, PL20 and PL20H; CombiLevel PLP70
 - **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
 - **Temperature:** CombiTemp TE2 example article
 - **Pressure:** PBMN flush-membrane exact article, PP56 exact article, CombiPress PBMH autoclavable and PFMN
