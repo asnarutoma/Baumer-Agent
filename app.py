@@ -44,7 +44,8 @@ st.markdown(
 
       .topbar {
         display:flex; align-items:center; justify-content:space-between;
-        padding: .35rem 0 1.15rem; border-bottom:1px solid var(--line); margin-bottom:1.65rem;
+        padding: .8rem 0 1rem; border-top:6px solid var(--baumer-blue);
+        border-bottom:1px solid var(--line); margin-bottom:1.4rem;
       }
       .brand-lockup { display:flex; align-items:center; gap:11px; }
       .brand-logo { display:block; width:145px; height:auto; object-fit:contain; }
@@ -65,7 +66,7 @@ st.markdown(
       .hero p { color:#66778a; font-size:1rem; margin:0; max-width:700px; }
       .stats { display:flex; gap:9px; flex-wrap:wrap; margin-top:1.15rem; }
       .stat-pill {
-        border:1px solid #e1eaf3; background:#fbfdff; color:#50647a; border-radius:999px;
+        border:1px solid #e1eaf3; background:#ffffff; color:#50647a; border-radius:4px;
         padding:6px 11px; font-size:.74rem; font-weight:600;
       }
       .stat-pill strong { color:#0045A5; margin-right:4px; }
@@ -73,7 +74,7 @@ st.markdown(
       .section-heading { display:flex; align-items:center; gap:10px; margin:1.15rem 0 .7rem; }
       .section-number {
         width:25px; height:25px; display:inline-flex; align-items:center; justify-content:center;
-        border-radius:8px; background:#EEF5FB; color:#0045A5; font-size:.76rem; font-weight:700;
+        border-radius:4px; background:#EEF5FB; color:#0045A5; font-size:.76rem; font-weight:700;
       }
       .section-title { font-family:Arial, Helvetica, sans-serif; font-size:1.08rem; font-weight:700; color:#263746; }
       .section-hint { color:#8290a0; font-size:.78rem; margin-left:auto; }
@@ -91,10 +92,10 @@ st.markdown(
         border-color:#e3eaf2 !important; border-radius:8px !important;
       }
       .product-kicker { color:#7b8b9d; text-transform:uppercase; letter-spacing:.12em; font-size:.65rem; font-weight:700; }
-      .product-name { font-family:'Space Grotesk',sans-serif; color:#263746; font-size:1.05rem; font-weight:700; margin:.2rem 0 .1rem; }
+      .product-name { font-family:Arial, Helvetica, sans-serif; color:#263746; font-size:1.05rem; font-weight:700; margin:.2rem 0 .1rem; }
       .product-family { color:#718196; font-size:.78rem; }
       .mapped-chip {
-        display:inline-block; background:#edf6fd; color:#07549a; border-radius:999px;
+        display:inline-block; background:#edf6fd; color:#0045A5; border-radius:999px;
         padding:4px 9px; font-size:.68rem; font-weight:700; margin-top:.45rem;
       }
       .unmapped-chip {
@@ -113,7 +114,7 @@ st.markdown(
       }
       .stDownloadButton button {
         border-radius:6px !important; border-color:#cbdced !important;
-        color:#07549a !important; font-weight:700 !important;
+        color:#0045A5 !important; font-weight:700 !important;
       }
       [data-testid="stExpander"] { border:1px solid #e3eaf2; border-radius:7px; }
       .footer-brand {
