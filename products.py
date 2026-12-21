@@ -2523,7 +2523,7 @@ COMPETITOR_PRODUCTS.update({
         "source_label": "Yokogawa UK — ISC40 manufacturer product page",
         "evidence_status": "Official Yokogawa UK product page and manufacturer general specifications checked",
         "comparison_note": "Strong same-principle competitor for PAC50S/AFI4 because both use inductive conductivity measurement. The ISC40 is a sensor that requires a separate analyser/transmitter, whereas Baumer PAC50S integrates its measurement and IO-Link interface; compare the complete measurement system, conductivity range, temperature, process fitting and concentration functionality."
-    }
+    },
     "Siemens SITRANS FM100": {
         "name": "Siemens SITRANS FM100 compact electromagnetic flowmeter",
         "manufacturer": "Siemens",
