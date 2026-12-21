@@ -73,6 +73,10 @@ class CatalogueTests(unittest.TestCase):
         ifm = find_competitor_product("IFM SI5000")
         self.assertIn("Flow velocity range (liquids)", _comparison_specs(baumer))
         self.assertIn("Flow velocity range (liquids)", _comparison_specs(ifm))
+        html = generate_html(baumer, ifm)
+        self.assertIn("Flow velocity range (liquids)", html)
+        self.assertIn("10–400 cm/s", html)
+        self.assertIn("3–300 cm/s", html)
 
     def test_ambiguous_partial_baumer_lookup_is_rejected(self):
         self.assertIsNone(find_baumer_product("LBF"))
@@ -87,6 +91,13 @@ class CatalogueTests(unittest.TestCase):
         competitor = {"family": "Temperature", "specs": {"Temperature range": "−30 to +250 °C"}}
         self.assertIn("Process / medium temperature", _comparison_specs(baumer))
         self.assertIn("Process / medium temperature", _comparison_specs(competitor))
+
+    def test_generated_battlecard_shows_all_manufacturer_sources(self):
+        baumer = find_baumer_product("PP56H")
+        competitor = find_competitor_product("VEGABAR 38")
+        html = generate_html(baumer, competitor)
+        self.assertIn("Baumer PP56H family datasheet", html)
+        self.assertIn("Baumer_PP56H_EN_20241108_DS.pdf", html)
 
     def test_generated_battlecard_shows_sources_and_unknown_values(self):
         baumer = find_baumer_product("LBFS-2")
