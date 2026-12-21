@@ -1717,7 +1717,7 @@ COMPETITOR_PRODUCTS = {
             "Output options include 4–20 mA, three-wire PNP/NPN and IO-Link; hygienic adapters and a 360° status display are available.",
         ],
         "specs": {
-            "Measuring principle": "Ceramic pressure measuring cell",
+            "Measuring principle": "Ceramic-capacitive Mini-CERTEC measuring cell",
             "Pressure range": "−1 to +60 bar",
             "Process temperature": "−40 to +130 °C",
             "Accuracy": "0.3 %",
@@ -1742,7 +1742,7 @@ COMPETITOR_PRODUCTS = {
             "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
-            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Measuring principle": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1006680&documentGroupId=55579&fileExtension=pdf&languageId=2&version=17-09-2020",
             "Seal materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Approvals": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Display / setup": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28"
@@ -2310,7 +2310,7 @@ COMPETITOR_PRODUCTS = {
             "Hygienic connections are available; exact output and connection variant must be selected.",
         ],
         "specs": {
-            "Measuring principle": "Pressure measurement",
+            "Measuring principle": "Ceramic-capacitive Mini-CERTEC measuring cell",
             "Function": "Pressure sensor with switching function",
             "Measuring range": "−1 to +60 bar",
             "Process temperature": "−40 to +130 °C",
@@ -2338,7 +2338,7 @@ COMPETITOR_PRODUCTS = {
             "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
-            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Measuring principle": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1006680&documentGroupId=55579&fileExtension=pdf&languageId=2&version=17-09-2020",
             "Function": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Connections": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Measuring cell": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
@@ -3205,7 +3205,7 @@ COMPETITOR_PRODUCTS.update({
             "It is a broad industrial pressure alternative rather than a like-for-like touchscreen or hygienic flush-diaphragm match."
         ],
         "specs": {
-            "Measuring principle": "Ceramic measuring cell",
+            "Measuring principle": "Ceramic-capacitive CERTEC measuring cell",
             "Application": "Gauge / process pressure measurement in gases, vapours and liquids",
             "Measuring cell feature": "Abrasion-resistant ceramic; resistant to temperature shocks",
             "System capability": "Can be combined with other VEGABAR Series 80 sensors for electronic differential-pressure measurement",
@@ -3233,7 +3233,7 @@ COMPETITOR_PRODUCTS.update({
             "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
             "Process connection": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
             "Seal material": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
-            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
+            "Measuring principle": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=6104&documentGroupId=45027&fileExtension=pdf&languageId=2&version=10-04-2025",
             "Application": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
             "Measuring cell feature": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
             "System capability": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82"
@@ -4214,7 +4214,7 @@ COMPETITOR_PRODUCTS.update({
             "A strong functional and application match for PFMN, but the PMP43's published measuring cell range is 400 mbar to 100 bar, whereas PFMN extends to 400 bar; compare the exact configuration."
         ],
         "specs": {
-            "Measuring principle": "Absolute and gauge pressure; metal membrane",
+            "Measuring principle": "Metallic membrane deflection; fill fluid transfers pressure to a semiconductor Wheatstone bridge",
             "Measuring range": "400 mbar…100 bar (measuring cell range; variant-dependent)",
             "Accuracy": "Standard 0.1 %; Platinum 0.075 %",
             "Display / operation": "Colour display with backlight and touch operation",
@@ -4230,6 +4230,7 @@ COMPETITOR_PRODUCTS.update({
             "Supply voltage": "11.5–45 V DC non-Ex; 12–30 V DC Ex ia",
             "Ambient temperature": "−40 to +85 °C",
             "Vacuum resistance": "50 mbar absolute",
+            "Pressure type": "Absolute and gauge"
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
         "source_label": "Endress+Hauser — Cerabar PMP43 product page and Technical Information TI01758PEN (May 2025)",
@@ -4241,7 +4242,7 @@ COMPETITOR_PRODUCTS.update({
             "Supply voltage": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Ambient temperature": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Vacuum resistance": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
-            "Measuring principle": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Measuring principle": "https://bdih-download.endress.com/file/2f5a2f83acb687f3d389d23b1da9e471/TI01757PEN_0425-00.pdf",
             "Measuring range": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Accuracy": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Display / operation": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
@@ -4250,7 +4251,8 @@ COMPETITOR_PRODUCTS.update({
             "Process connections": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Outputs / communication": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Ingress protection": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
-            "Hygienic approvals": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43"
+            "Hygienic approvals": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Pressure type": "https://bdih-download.endress.com/file/2f5a2f83acb687f3d389d23b1da9e471/TI01757PEN_0425-00.pdf"
         },
         "comparison_note": "Strongest mainstream Endress+Hauser comparison for Baumer PFMN: both combine a compact hygienic pressure transmitter, metal flush membrane, integrated touch display and CIP/SIP-oriented design. Important differences: PMP43's measuring cell range is 400 mbar…100 bar (not PFMN's up to 400 bar); its process connection, accuracy class, process temperature and output options depend on configuration. The PMP43 is a strong functional/application equivalent, not a universal drop-in replacement."
     }
