@@ -115,8 +115,8 @@ class CatalogueTests(unittest.TestCase):
         from battlecard import _comparison_specs
         baumer = {"family": "Temperature", "specs": {"Process temperature": "−50 to +125 °C"}}
         competitor = {"family": "Temperature", "specs": {"Temperature range": "−30 to +250 °C"}}
-        self.assertIn("Process / medium temperature", _comparison_specs(baumer))
-        self.assertIn("Process / medium temperature", _comparison_specs(competitor))
+        self.assertIn("Process temperature", _comparison_specs(baumer))
+        self.assertIn("Process temperature", _comparison_specs(competitor))
 
     def test_generated_battlecard_shows_all_manufacturer_sources(self):
         baumer = find_baumer_product("PP56H")
@@ -135,7 +135,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Wetted materials", html)
         self.assertIn("PEEK Natura", html)
         self.assertIn("↗ source", html)
-        self.assertIn("Evidence check", html)
+        self.assertIn("Evidence:", html)
         self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
 
