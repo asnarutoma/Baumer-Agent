@@ -50,7 +50,18 @@ st.markdown(
       div[data-testid="stCaptionContainer"] p { color:#7A8792; font-size:.72rem; }
       [data-testid="stToggle"] { padding-top:.55rem; }
       [data-testid="stToggle"] label { color:var(--ink) !important; }
-      [data-testid="stToggle"] [role="switch"][aria-checked="true"] { background-color:var(--ink) !important; border-color:var(--ink) !important; }
+      /* Streamlit's toggle track is rendered by BaseWeb, not the role=switch element. */
+      [data-testid="stToggle"] [data-baseweb="switch"] > div,
+      [data-testid="stToggle"] [data-baseweb="switch"] > div[aria-checked="true"],
+      [data-testid="stToggle"] [role="switch"][aria-checked="true"] {
+        background-color:var(--ink) !important;
+        border-color:var(--ink) !important;
+        accent-color:var(--ink) !important;
+      }
+      [data-testid="stToggle"] [data-baseweb="switch"] [role="switch"][aria-checked="true"] {
+        background-color:var(--ink) !important;
+        border-color:var(--ink) !important;
+      }
       [data-testid="stToggle"] [role="switch"]:focus-visible { box-shadow:0 0 0 3px rgba(38,55,70,.14) !important; }
       [data-testid="stVerticalBlockBorderWrapper"] { border:1px solid #E2E8EF !important; border-radius:var(--radius) !important; box-shadow:0 5px 18px rgba(27,55,82,.045) !important; background:#FFFFFF !important; overflow:hidden; }
       [data-testid="stVerticalBlockBorderWrapper"] > div { border-radius:var(--radius) !important; }
