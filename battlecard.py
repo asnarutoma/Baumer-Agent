@@ -373,6 +373,31 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     if not rows:
         rows.append('<tr><td colspan="3">No directly comparable specifications have been captured yet.</td></tr>')
 
+    # Preserve the complete product specification records separately from the
+    # concise shared-parameter comparison above. The comparison is intentionally
+    # selective; this reference table must never silently discard non-shared fields.
+    all_spec_names = list(dict.fromkeys([*specs_a.keys(), *specs_b.keys()]))
+    full_spec_rows = []
+    for name in all_spec_names:
+        a_value = specs_a.get(name)
+        b_value = specs_b.get(name)
+        full_spec_rows.append(
+            f'<tr><th scope="row">{escape(name)}</th>'
+            f'<td class="baumer-col">{_render_spec_value(name, a_value) if a_value is not None else "—"}'
+            f'{_spec_source_link(product_a, name) if a_value is not None else ""}</td>'
+            f'<td>{_render_spec_value(name, b_value) if b_value is not None else "—"}'
+            f'{_spec_source_link(product_b, name) if b_value is not None else ""}</td></tr>'
+        )
+    full_specs_section = (
+        '<section class="specs-section full-specs-section">'
+        '<h3>Full recorded specification reference</h3>'
+        '<p class="section-intro">All specifications currently recorded for both selected product entries. '
+        'A dash means that value is not recorded for that product; it does not mean zero or not applicable.</p>'
+        '<div class="table-scroll"><table class="comparison-table"><thead><tr>'
+        f'<th>Specification</th><th>{escape(product_a["name"])}</th><th>{escape(product_b["name"])}</th>'
+        f'</tr></thead><tbody>{"".join(full_spec_rows)}</tbody></table></div></section>'
+    )
+
     notes = []
     if product_b.get("comparison_note"):
         notes.append("Competitor context: " + product_b["comparison_note"])
@@ -427,6 +452,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
       </table>
     </div>
   </section>
+  {full_specs_section}
   {notes_section}
   <section class="discovery">
     <h3>Useful discovery questions</h3>
