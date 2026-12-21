@@ -90,7 +90,7 @@ class CatalogueTests(unittest.TestCase):
 
     def test_december_2026_competitor_expansion_adds_twenty_families(self):
         expected = {
-            "ifm PI2799", "MP-SENSOR P.Touch", "WIKA UPT-21",
+            "ifm PI2799", "WIKA UPT-21",
             "Yokogawa EJA530E", "VEGA VEGABAR 82", "Siemens SITRANS P320/P420",
             "ifm SA5000", "KROHNE OPTIFLUX 1050", "KROHNE OPTIFLUX 4300",
             "Siemens SITRANS FMS500", "ABB ProcessMaster FEP300",
@@ -108,16 +108,19 @@ class CatalogueTests(unittest.TestCase):
             self.assertTrue(COMPETITOR_PRODUCTS[key]["comparison_note"])
 
     def test_expanded_mappings_preserve_important_application_differences(self):
-        self.assertIn("MP-SENSOR P.Touch", BAUMER_PRODUCTS["PFMN"]["competitors"])
-        self.assertEqual("MP-SENSOR P.Touch", BAUMER_PRODUCTS["PFMN"]["competitors"][0])
+        self.assertIn(BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertEqual(BAUMER_PRODUCTS["PFMN"]["competitors"][0])
         self.assertEqual("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"][0])
         self.assertNotIn("Endress+Hauser Cerabar PMP23", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertNotIn("Endress+Hauser Cerabar PMP43", COMPETITOR_PRODUCTS)
         self.assertIn("Baumer CTX", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP23"]["comparison_note"])
         self.assertIn("ifm PI2799", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertIn("Endress+Hauser Cerabar PMP43", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertEqual("Endress+Hauser Cerabar PMP43", BAUMER_PRODUCTS["PFMN"]["competitors"][0])
         self.assertIn("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"])
         self.assertIn("KROHNE OPTIFLUX 4300", BAUMER_PRODUCTS["PF75S"]["competitors"])
         self.assertIn("Yokogawa ISC40", BAUMER_PRODUCTS["PAC50S"]["competitors"])
-        self.assertIn("touchscreen", COMPETITOR_PRODUCTS["MP-SENSOR P.Touch"]["comparison_note"].casefold())
+        self.assertIn("touchscreen", COMPETITOR_PRODUCTS[]["comparison_note"].casefold())
         self.assertIn("not a touchscreen", COMPETITOR_PRODUCTS["ifm PI2799"]["comparison_note"].casefold())
         self.assertIn("separate", COMPETITOR_PRODUCTS["Yokogawa ISC40"]["comparison_note"].casefold())
 
