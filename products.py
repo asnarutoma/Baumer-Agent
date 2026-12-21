@@ -3610,7 +3610,7 @@ COMPETITOR_PRODUCTS.update({
             "Construction": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Diagnostics": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Verification": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
-                    "Ambient temperature": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
+            "Ambient temperature": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
         }
     },
 
