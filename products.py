@@ -545,6 +545,38 @@ BAUMER_PRODUCTS = {
         "cova_starter": "If you need continuous level measurement in a conductive product that foams or leaves deposits, could the PLP70’s potentiometric principle and ≤100 ms response maintain a reliable level signal while providing both IO-Link and 4–20 mA?",
         "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63"]
     },
+    "RR30": {
+        "name": "Baumer RR30 radar distance sensor",
+        "family": "Radar distance / non-contact level measurement",
+        "part": "RR30 family — select exact range, output and housing variant",
+        "image": "https://media.baumer.com/mamfile_308465_720Wx540H_retina.png",
+        "image_source": "Official Baumer radar sensor family product image.",
+        "summary": "122–123 GHz FMCW radar distance sensor that can be used for non-contact level measurement in suitable closed-container applications.",
+        "points": [
+            "Baumer identifies the RR30 as a radar distance sensor and specifically describes the DAF0 variant as suitable for level measurement in closed containers.",
+            "The RR30 family includes different measurement ranges: DAF0 0.2–6 m, DAJ2 0.3–12 m and DAO0 0.5–60 m; these are variant-specific, not one universal range.",
+            "The RR30 is free-space radar with no probe in the medium. It is not the same measurement architecture as SICK LFP Inox guided-wave radar (TDR), which sends pulses along a contacting rod probe.",
+            "Use the RR30 as a possible non-contact alternative only where the vessel geometry, surface, mounting position, range and process conditions are suitable; it is not a direct drop-in replacement for hygienic guided-wave level measurement."
+        ],
+        "specs": {
+            "Measuring principle": "122–123 GHz FMCW free-space radar",
+            "Measurement type": "Non-contact distance measurement; level measurement in suitable closed containers",
+            "Family scanning ranges": "DAF0: 0.2–6 m; DAJ2: 0.3–12 m; DAO0: 0.5–60 m (variant-specific)",
+            "Repeat accuracy": "DAF0: 2 mm; DAJ2 / DAO0: 1 mm (variant-specific)",
+            "Response time": "Typically <40 ms; DAO0 <80 ms (variant-specific)",
+            "Output / communication": "IO-Link; push-pull or 4–20 mA plus push-pull depending on variant",
+            "Carrier frequency": "122–123 GHz",
+            "Operating temperature": "−40…+65 °C",
+            "Protection": "IP68/IP69K & proTect+",
+            "Housing": "Stainless steel 1.4404 (V4A) on cited GGPI variants"
+        },
+        "source_url": "https://www.baumer.com/int/en/product-overview/distance-measurement/radar-sensors/radar-sensors-with-io-link/rr30-dao0-ggpi-9vf/p/42888",
+        "source_label": "Baumer — RR30 radar distance sensor product pages and RR30 family datasheets",
+        "evidence_status": "Official Baumer RR30 product pages and datasheets checked; ranges and outputs explicitly labelled by variant",
+        "article_number_status": "Family entry; exact RR30 variant must be selected for range and output requirements",
+        "cova_starter": "If a vessel needs level monitoring without a wetted probe, could the RR30’s 122–123 GHz free-space FMCW radar measure the product surface from above, provided the vessel geometry and mounting position are suitable?",
+        "competitors": ["VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B", "SICK LFP Inox"]
+    },
     "PF20": {
         "name": "FlexFlow PF20H",
         "family": "Flow",
