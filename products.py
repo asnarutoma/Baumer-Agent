@@ -347,4 +347,54 @@ BAUMER_PRODUCTS = {
 # Competitor records intentionally start empty. Add a competitor only after
 # its exact model, source URL and comparable technical data have been checked.
 # Do not infer equivalence from a manufacturer name or broad product category.
-COMPETITOR_PRODUCTS = {}
+# Competitor records are model-specific and source-linked. These are candidate
+# comparison products for point-level discussions, not blanket equivalence claims.
+COMPETITOR_PRODUCTS = {
+    "E+H Liquiphant FTL31": {
+        "name": "Endress+Hauser Liquiphant FTL31",
+        "manufacturer": "Endress+Hauser",
+        "image": "",
+        "family": "Vibronic point-level switch",
+        "points": [
+            "Endress+Hauser describes FTL31 as a vibronic point-level switch for liquids.",
+            "The manufacturer describes switching as independent of media properties and highlights self-monitoring and IO-Link.",
+        ],
+        "specs": {
+            "Measuring principle": "Vibronic (tuning fork)",
+            "Process temperature": "−40 to 150 °C",
+            "Process pressure": "Vacuum to 40 bar (manufacturer page also states −1 to 40 bar)",
+            "Minimum medium density": ">0.7 g/cm³; >0.5 g/cm³ optional",
+            "Process connection": "Threaded",
+            "Surface roughness": "3.2 µm",
+            "Communication": "IO-Link",
+        },
+        "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+        "source_label": "Endress+Hauser UK — Liquiphant FTL31",
+        "evidence_status": "Manufacturer product page checked",
+        "comparison_note": "Candidate point-level alternative. Different measuring principle from CleverLevel; suitability depends on media, build-up, density, hygiene and process conditions.",
+    },
+    "VEGA VEGAPOINT 21": {
+        "name": "VEGA VEGAPOINT 21",
+        "manufacturer": "VEGA",
+        "image": "",
+        "family": "Capacitive point-level switch",
+        "points": [
+            "VEGA describes VEGAPOINT 21 as a compact capacitive limit switch for water-based liquids.",
+            "VEGA lists IO-Link and transistor outputs, with a 360° status display.",
+        ],
+        "specs": {
+            "Measuring principle": "Capacitive",
+            "Application": "Water-based liquids; dielectric constant from >1.5",
+            "Process temperature": "−40 to 115 °C",
+            "Process pressure": "−1 to 64 bar",
+            "Wetted materials": "316L and PEEK",
+            "Output": "NPN/PNP transistor; IO-Link",
+            "Protection": "IP66/IP67; IP69",
+            "Hygiene approvals": "3-A, EHEDG, FDA listed on manufacturer page",
+        },
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+        "source_label": "VEGA UK — VEGAPOINT 21",
+        "evidence_status": "Manufacturer product page checked",
+        "comparison_note": "Candidate point-level alternative for water-based liquids. Different measuring principle from CleverLevel; do not assume equivalent performance on sticky, pasty or changing media.",
+    },
+}
