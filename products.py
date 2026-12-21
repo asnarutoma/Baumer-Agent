@@ -906,7 +906,7 @@ BAUMER_PRODUCTS = {
             "Sampling interval": "≤200 ms",
             "Turndown ratio": "1:1000",
             "Damping": "0.2–1000 s",
-            "Process temperature": "Selectable continuous family options: 0 to +60, 0 to +70, −5 to +80, −20 to +100 or −20 to +150 °C (configuration-dependent)",
+            "Process temperature": "Selectable continuous family options: 0 to +60 °C; 0 to +70 °C; −5 to +80 °C; −20 to +100 °C; −20 to +150 °C (configuration-dependent)",
             "Process pressure": "PN16–PN40 (available classes PN16, PN25 or PN40; maximum class depends on DN and process connection)",
             "Nominal diameter": "DN3–DN400",
             "Process connection": "DIN 228-1 male thread; NPT male thread; EN 1092-1; ASME B16.5 Class 150",
