@@ -440,7 +440,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     <p class="relationship-line"><strong>Comparison relationship:</strong> {escape(relationship)}</p>
     <span class="baumer-tag">BAUMER UK &amp; IRELAND</span>
   </header>
-  <div class="data-warning"><strong>Evidence:</strong> Values link to the recorded manufacturer source. Ranges and options can vary by product variant; confirm the exact order code before quotation.</div>
+  <div class="data-warning"><strong>Evidence:</strong> Where a family has multiple variants, published ranges show the overall envelope achievable across that family; one configuration may not cover every endpoint. Confirm the exact order code and its limits before quotation.</div>
   <div class="products">{card_a}{card_b}</div>
   <section class="specs-section">
     <h3>Side-by-side technical comparison</h3>
