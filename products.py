@@ -443,7 +443,7 @@ BAUMER_PRODUCTS = {
             "The sensor is a mV/V bridge device and requires suitable excitation, signal conditioning and a measurement input."
         ],
         "specs": {
-            "Measuring range": "DLM20 family portfolio: 50–1000 N (available force steps and design are variant-dependent)",
+            "Measuring range": "DLM20 family portfolio: 50–2000 N across variants (available force steps and design are variant-dependent)",
             "Design variants": "BU button; SO screw-on; IN inline",
             "BU dimensions": "Ø19 × 11 mm",
             "SO dimensions": "Ø25.8 × 10 mm",
