@@ -23,9 +23,9 @@ st.markdown(
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
       :root {
-        --baumer-blue: #004b93;
-        --baumer-blue-dark: #00366d;
-        --baumer-blue-light: #eaf3fb;
+        --baumer-blue: #0045A5;
+        --baumer-blue-dark: #003B86;
+        --baumer-blue-light: #EEF5FB;
         --ink: #15263a;
         --muted: #68788b;
         --line: #e4eaf1;
@@ -34,20 +34,20 @@ st.markdown(
       }
 
       html, body, [class*="css"] {
-        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-family: Arial, Helvetica, sans-serif;
         color: var(--ink);
       }
-      .stApp { background: #ffffff; }
+      .stApp { background: #f5f7f9; }
       [data-testid="stHeader"] { background: rgba(255,255,255,.92); }
       [data-testid="stToolbar"] { right: 1rem; }
-      .block-container { max-width: 1320px; padding-top: 1.25rem; padding-bottom: 2.5rem; }
+      .block-container { max-width: 1180px; padding-top: 1.1rem; padding-bottom: 2.5rem; }
 
       .topbar {
         display:flex; align-items:center; justify-content:space-between;
         padding: .35rem 0 1.15rem; border-bottom:1px solid var(--line); margin-bottom:1.65rem;
       }
       .brand-lockup { display:flex; align-items:center; gap:11px; }
-      .brand-logo { display:block; width:190px; height:auto; object-fit:contain; }
+      .brand-logo { display:block; width:145px; height:auto; object-fit:contain; }
       .brand-tagline { color:#8290a0; font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; margin-top:4px; }
       .topbar-right { color:#6b7b8e; font-size:.78rem; font-weight:600; letter-spacing:.04em; }
 
@@ -59,7 +59,7 @@ st.markdown(
       }
       .eyebrow-dot { width:7px; height:7px; background:#1786c9; border-radius:50%; display:inline-block; }
       .hero h1 {
-        font-family:'Space Grotesk',sans-serif; font-size:2.65rem; line-height:1.08;
+        font-family: Arial, Helvetica, sans-serif; font-size:2.65rem; line-height:1.08;
         letter-spacing:-.075em; color:#132b45; font-weight:700; margin:0 0 .55rem;
       }
       .hero p { color:#66778a; font-size:1rem; margin:0; max-width:700px; }
@@ -103,13 +103,13 @@ st.markdown(
       }
 
       div.stButton > button[kind="primary"] {
-        background:linear-gradient(135deg,#07549a,#0879bd); color:white;
+        background:#0045A5; color:white;
         border:0; border-radius:11px; min-height:48px; font-weight:700;
-        box-shadow:0 5px 14px rgba(0,75,147,.16);
+        box-shadow:none;
       }
       div.stButton > button[kind="primary"]:hover {
-        background:linear-gradient(135deg,#003f7b,#056ba9); border:0;
-        box-shadow:0 7px 18px rgba(0,75,147,.22);
+        background:#003B86; border:0;
+        box-shadow:none;
       }
       .stDownloadButton button {
         border-radius:10px !important; border-color:#cbdced !important;
@@ -236,7 +236,7 @@ with left_card:
         st.markdown(f'<div class="product-name">{baumer_product["name"]}</div>', unsafe_allow_html=True)
         st.markdown(f'<div class="product-family">{baumer_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
         if baumer_product.get("image"):
-            st.image(baumer_product["image"], width=250)
+            st.image(baumer_product["image"], width=145)
         else:
             st.caption("Product photograph not yet sourced.")
         if baumer_product.get("image_source"):
@@ -249,7 +249,7 @@ with right_card:
         st.markdown(f'<div class="product-name">{competitor_product["name"]}</div>', unsafe_allow_html=True)
         st.markdown(f'<div class="product-family">{competitor_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
         if competitor_product.get("image"):
-            st.image(competitor_product["image"], width=250)
+            st.image(competitor_product["image"], width=145)
         else:
             st.caption("Product photograph not yet sourced.")
         if competitor_product.get("image_source"):
