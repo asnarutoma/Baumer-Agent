@@ -417,6 +417,15 @@ class CatalogueTests(unittest.TestCase):
                 self.assertIn(competitor, BAUMER_PRODUCTS[baumer]["competitors"])
                 self.assertIn((baumer, competitor), COMPARISON_RELATIONSHIPS)
 
+    def test_pft23_is_a_distinct_baumer_family_with_glycol_competitor_matches(self):
+        product = BAUMER_PRODUCTS["PFT23"]
+        self.assertIn("Glycol Smart Adaptation", product["specs"])
+        self.assertIn("ifm SA5000", product["competitors"])
+        self.assertIn("IFM SI5000", product["competitors"])
+        self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["ifm SA5000"])
+        self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["IFM SI5000"])
+        self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["Siemens SITRANS FM100"])
+
     def test_pf75s_uses_official_baumer_product_image(self):
         product = BAUMER_PRODUCTS["PF75S"]
         self.assertIn("media.baumer.com", product["image"])
