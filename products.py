@@ -11,7 +11,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LBFS-2",
         "family": "Level",
         "part": "Product family — select exact article number for application",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Distributor product photograph of Baumer LBFS-2; standard compact probe without cooling neck.",
         "summary": "Point-level detection using Baumer CleverLevel frequency-sweep technology.",
         "points": [
             "The LBFS-2 datasheet publishes connection-specific process limits: the 150 °C and 100 bar maxima are not valid for every connection or at the same time.",
@@ -234,7 +234,7 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PF20",
         "family": "Flow",
         "part": "Family entry — select exact article number",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Official Baumer PF20H hygienic FlexFlow product image; representative PF20 family variant.",
         "summary": "Flow-rate sensor family for aqueous media in closed systems, for hygienic and industrial applications.",
         "points": [
             "Baumer describes PF20 for aqueous media in closed systems, independent of conductivity.",
@@ -430,7 +430,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiPress PFMN",
         "family": "Pressure",
         "part": "Family format: PFMN-##.###.####.####.####",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Distributor product photograph explicitly identified as Baumer PFMN.",
         "summary": "Fully welded pressure transmitter with flush membrane and touchscreen.",
         "points": [
             "Baumer's datasheet identifies a flush-membrane design and cavity-free process connection.",
@@ -552,7 +552,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer PBMN flush-membrane pressure sensor",
         "family": "Pressure",
         "part": "Product family — select pressure range, pressure type, process connection and output",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Official Baumer flush-membrane pressure sensor product image; representative PBMN flush family.",
         "summary": "Hygienic pressure sensor family with flush diaphragm and configurable pressure ranges and process connections.",
         "points": [
             "Baumer lists PBMN Flush family measuring ranges from −1…0 bar through 0…400 bar.",
@@ -589,7 +589,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer PP56H hygienic pressure sensor",
         "family": "Pressure",
         "part": "Product family — select pressure range, pressure type, hygienic connection and output",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Official Baumer PP56H hygienic pressure sensor product image.",
         "summary": "Fully welded hygienic pressure sensor family with flush diaphragm and touchscreen display.",
         "points": [
             "Baumer lists the PP56H family pressure measuring range as −1…60 bar and precision class ≤0.3 % FS.",
@@ -682,7 +682,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiLyz AFI4 conductivity sensor",
         "family": "Liquid analysis",
         "part": "AFI4 family — select exact configuration",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Distributor product photograph explicitly identified as Baumer AFI4 CombiLyz.",
         "summary": "Inductive conductivity and concentration measurement for liquid process analysis.",
         "points": [
             "Baumer's AFI4 datasheet lists 14 selectable conductivity ranges, from a minimum measurable conductivity of 50 µS/cm to a maximum measuring span of 1000 mS/cm.",
@@ -739,7 +739,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiTemp TCR6",
         "family": "Temperature",
         "part": "Product family — select sensor element, insert, connection and transmitter configuration",
-        "image_source": "No verified family image stored; display the catalogue placeholder rather than an unrelated product image",
+        "image_source": "Product image for Baumer TCR6 from its operating-instructions listing.",
         "summary": "Industrial RTD temperature sensor with DIN form B housing, configurable Pt100/Pt1000 elements and optional integrated transmitter.",
         "points": [
             "Baumer specifies a DIN form B housing and sensor lengths from 20 mm to 3000 mm.",
@@ -1184,7 +1184,7 @@ COMPETITOR_PRODUCTS = {
     "IFM SI5000": {
         "name": "ifm SI5000 flow monitor",
         "manufacturer": "ifm",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Automation24 product photograph for ifm SI5000 flow monitor.",
         "family": "Thermal flow monitor",
         "points": [
             "ifm lists SI5000 for monitoring liquids and gases in pipes.",
@@ -1340,7 +1340,7 @@ COMPETITOR_PRODUCTS = {
     "ifm LMT104": {
         "name": "ifm LMT104 hygienic point-level sensor",
         "manufacturer": "ifm",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Automation24 product photograph for ifm LMT104 hygienic level sensor.",
         "family": "Capacitive hygienic point-level sensor (LMT series)",
         "points": [
             "ifm identifies LMT104 as a hygienic point-level sensor for liquids, viscous media and powders, with deposit and foam suppression.",
@@ -1557,7 +1557,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Cerabar PMP23": {
         "name": "Endress+Hauser Cerabar PMP23 pressure transmitter",
         "manufacturer": "Endress+Hauser",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Automation24 product photograph for Endress+Hauser Cerabar PMP23.",
         "family": "Hygienic pressure transmitter",
         "points": [
             "Endress+Hauser describes PMP23 as a compact absolute or gauge pressure transmitter for hygienic applications.",
@@ -1636,7 +1636,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser iTHERM TM311": {
         "name": "Endress+Hauser iTHERM CompactLine TM311",
         "manufacturer": "Endress+Hauser",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser iTHERM TM311.",
         "family": "Hygienic compact temperature sensor",
         "points": [
             "Endress+Hauser identifies TM311 as a process temperature sensor for hygienic and sterile applications.",
@@ -1710,7 +1710,7 @@ COMPETITOR_PRODUCTS = {
     "ifm SM6001": {
         "name": "ifm SM6001 magnetic-inductive flow meter",
         "manufacturer": "ifm",
-        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
+        "image_source": "RS product photograph for ifm SM6001 magnetic-inductive flow meter.",
         "family": "Magnetic-inductive flow meter",
         "points": [
             "ifm describes SM6001 as measuring flow, consumption and medium temperature.",
@@ -1926,7 +1926,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Liquicap FMI21": {
         "name": "Endress+Hauser Liquicap FMI21",
         "manufacturer": "Endress+Hauser",
-        "image_source": "No verified product image stored; display the catalogue placeholder",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquicap FMI21.",
         "family": "Capacitive continuous level probe for conductive liquids",
         "points": [
             "Liquicap FMI21 is a rod probe for continuous level measurement of conductive liquids.",
@@ -1955,7 +1955,7 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGACAL 63": {
         "name": "VEGA VEGACAL 63",
         "manufacturer": "VEGA",
-        "image_source": "No verified product image stored; display the catalogue placeholder",
+        "image_source": "DirectIndustry product photograph for VEGA VEGACAL 63 capacitance level sensor.",
         "family": "Capacitive continuous level rod probe",
         "points": [
             "VEGACAL 63 is a fully insulated capacitive rod probe for continuous level measurement in conductive and non-conductive liquids.",
