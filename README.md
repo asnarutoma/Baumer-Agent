@@ -1,78 +1,73 @@
 # Baumer Product Battlecard Generator
 
-Generates HTML comparison battlecards from a manually maintained product database. Select the Baumer product and competitor explicitly where more than one competitor is mapped. Open the generated HTML file in any browser.
+A local Python tool for creating source-linked HTML battlecards for Baumer UK & Ireland sales conversations.
 
-## Features
+The project is deliberately evidence-led: Baumer family data, exact-article data and competitor data are distinguished; unknown values remain unknown; and the generator does not declare a winner.
 
-- **14 Baumer product lines** across level, pressure, temperature, flow, force, encoder, and proximity
-- Competitor suggestions from the local mapping, with explicit selection when multiple options exist
-- Side-by-side product comparison with spec tables
-- Baumer blue brand styling (#003366)
-- Product images where an image URL has been supplied in the database
-- Database notes clearly labelled for verification, plus practical discovery questions
-- Concise, bullet-point format — no pricing, no "winner" column
+## Current catalogue
+
+The starter catalogue contains source-linked Baumer entries covering:
+
+- **Level:** CleverLevel LBFS-2, LBFI, LFFS and PL20; CombiLevel PLP70
+- **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
+- **Temperature:** CombiTemp TE2 example article
+- **Pressure:** CombiPress PBMH autoclavable and PFMN
+- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
+
+These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
+
+The initial competitor catalogue includes two source-linked point-level comparison candidates: Endress+Hauser Liquiphant FTL31 and VEGA VEGAPOINT 21. These are candidates for application-specific comparison, not blanket equivalents. Other product families are intentionally not assigned competitor models until the exact competitor model and supporting manufacturer data have been checked.
 
 ## Setup
 
-```bash
-uv sync
-```
+Requires Python 3.12 or later. There are no third-party runtime dependencies.
 
-No API key required — this tool uses a local product database.
+```bash
+python battlecard.py --list
+```
 
 ## Usage
 
+Generate a battlecard by specifying both products:
+
 ```bash
-# List products and mapped competitor options first
-python battlecard.py --list
-
-# Generate a comparison by specifying the competitor
-python battlecard.py "LBFS-2" "E+H Liquiphant"
-python battlecard.py "PBMN" "WIKA A-10"
-python battlecard.py "PT20" "IFM TN"
-
-# Specify competitor explicitly
-python battlecard.py "LBFS-2" "E+H Liquiphant"
-
-# List all products and competitors
-python battlecard.py --list
+python battlecard.py "LBFS-2" "VEGAPOINT 21"
+python battlecard.py "LBFS-2" "E+H Liquiphant FTL31"
 ```
 
-The generated HTML file is saved to `output/` — open it in any browser.
+The tool rejects ambiguous product matches. If a Baumer product has no sourced competitor candidates, it will tell you rather than invent a comparison.
 
-## Baumer product lines
+Generated HTML files are saved to `output/`.
 
-| Family | Products |
-|--------|----------|
-| **Level** | LBFS-2, LBFI, LFFS, PAD20 |
-| **Pressure** | PBMN, PBMH, PDR |
-| **Temperature** | PT20, FlexTop |
-| **Flow** | Calorimetric Flow Switch |
-| **Force** | DLM20 Strain Sensor |
-| **Encoder** | EIL580P, BHF |
-| **Proximity** | Inductive, Photoelectric |
+## Evidence rules
 
-## Competitor products
-
-IFM (LK3124, PN7094, TN, SB), Endress+Hauser (Liquiphant, Cerabar, iTHerm), VEGA (VEGAPOINT), WIKA (A-10, TR21), Sick, Turck, Balluff, Pepperl+Fuchs, Omron, Banner, HBM, Interface, Flintec.
-
-## Adding new products
-
-Edit `BAUMER_PRODUCTS` or `COMPETITOR_PRODUCTS` in `products.py`. Add only product-specific details that can be checked against current manufacturer documentation. When multiple competitors are mapped, the generator asks you to choose rather than silently selecting the first.
-
-## Output
-
-Generated battlecards include:
-- Product cards with images, part numbers, and key points
-- Specification comparison table (Baumer column highlighted)
-- Product database notes (explicitly marked unverified) for review before sales use
-- Discovery questions for customer interviews
-
-## Evidence and limitations
-
-- The product database is a draft, manually maintained dataset. Its existing specifications, product notes, part numbers and competitor mappings have **not** been independently validated by this generator.
-- The battlecard labels those notes as unverified and includes a reminder to confirm current manufacturer datasheets and exact configured article numbers before using a claim with a customer.
+- Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
+- Exact article data is labelled as exact-article data; family data is labelled as family-level data.
+- Competitor specifications are included only where a manufacturer source has been recorded.
 - A blank or “Not listed in database” specification means the database has no value recorded. It does not mean the product lacks that feature.
-- The generator does not declare a winner or infer that one product is superior from missing data.
-- Product images are optional and are shown only where an image URL has been supplied.
-- The product database is maintained in `products.py`.
+- Candidate competitor models are not automatically treated as technically equivalent. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
+- Do not quote a product configuration from a family-level entry. Confirm the complete article number and current manufacturer documentation first.
+
+## Tests
+
+Run the catalogue and rendering tests locally:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs the same tests on pushes to `main` and pull requests.
+
+## Maintaining the database
+
+Edit `products.py`.
+
+For each new Baumer or competitor entry, add:
+- exact product or family name and category;
+- article number or an explicit note that the entry is family-level;
+- manufacturer source URL and source label;
+- evidence status;
+- only specifications supported by that source;
+- application notes that distinguish facts from sales hypotheses.
+
+Do not add generic placeholder families, guessed article numbers, competitor weaknesses without evidence, or unsupported claims. Where a comparison is not yet researched, leave the competitor mapping empty.
