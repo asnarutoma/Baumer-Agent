@@ -800,6 +800,12 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
         "source_label": "Endress+Hauser UK — Liquiphant FTL33 product page and specifications",
         "evidence_status": "Manufacturer UK product page and published specification table checked",
+        "spec_sources": {
+            "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Surface roughness": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33"
+        },
         "comparison_note": "A strong hygienic point-level competitor candidate for CleverLevel. Its vibronic principle is deliberately insensitive to many media-property changes, while CleverLevel uses frequency sweep and can target sticky, pasty and solid media. Compare the actual medium, build-up behaviour, density, CIP/SIP regime, hygienic approvals, connection and switching delay.",
     },
     "E+H Liquiphant FTL50H": {
@@ -831,6 +837,13 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
         "source_label": "Endress+Hauser UK — Liquiphant FTL50H",
         "evidence_status": "Manufacturer UK product page and detailed specification table checked",
+        "spec_sources": {
+            "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Hygienic approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H"
+        },
         "comparison_note": "High-end competitor candidate where hygienic design, high pressure, hazardous-area certification or SIL are decisive. It is a vibronic point-level device, not a like-for-like replacement for every CleverLevel application. Confirm the selected electronics, connection and certificates.",
     },
     "ifm LMH610": {
@@ -875,6 +888,18 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.ifm.com/gb/en/product/LMH610",
         "source_label": "ifm GB — LMH610 product page; LM family comparison",
         "evidence_status": "Manufacturer product page and family comparison checked; several exact electrical/connection fields intentionally left for order-code confirmation",
+        "spec_sources": {
+            "Maximum medium temperature": "https://www.ifm.com/gb/en/product/LMH610",
+            "Process pressure": "https://www.ifm.com/gb/en/product/LMH610",
+            "Temperature measurement range": "https://www.ifm.com/gb/en/product/LMH610",
+            "Temperature accuracy": "https://www.ifm.com/gb/en/product/LMH610",
+            "Response time": "https://www.ifm.com/gb/en/product/LMH610",
+            "Supply voltage": "https://www.ifm.com/gb/en/product/LMH610",
+            "Output / signal": "https://www.ifm.com/gb/en/product/LMH610",
+            "Communication interface": "https://www.ifm.com/gb/en/product/LMH610",
+            "Ingress protection": "https://www.ifm.com/gb/en/product/LMH610",
+            "Wetted materials": "https://www.ifm.com/gb/en/product/LMH610"
+        },
         "comparison_note": "Particularly relevant to CleverLevel where high-temperature hygienic media or residue/foam suppression matter. The ceramic tip and 250 °C family capability differentiate it from standard LMT/LMC products. Do not assume the maximum family temperature applies to every seal configuration.",
     },
     "VEGA VEGABAR 28": {
@@ -945,6 +970,14 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
         "source_label": "Endress+Hauser UK — Liquiphant FTL31",
         "evidence_status": "Manufacturer product page checked",
+        "spec_sources": {
+            "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31"
+        },
         "comparison_note": "Candidate point-level alternative. Different measuring principle from CleverLevel; suitability depends on media, build-up, density, hygiene and process conditions.",
     },
     "VEGA VEGAPOINT 21": {
@@ -979,6 +1012,14 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
         "source_label": "VEGA UK — VEGAPOINT 21",
         "evidence_status": "Manufacturer product page checked",
+        "spec_sources": {
+            "Process temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Process pressure": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Output": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Protection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Media dielectric constant": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21"
+        },
         "comparison_note": "Candidate point-level alternative for water-based liquids. Different measuring principle from CleverLevel; do not assume equivalent performance on sticky, pasty or changing media.",
     },
     "IFM SI5000": {
@@ -1169,6 +1210,17 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.ifm.com/gb/en/product/LMT104",
         "source_label": "ifm GB — LMT104 product page and linked LMT104-02 datasheet",
         "evidence_status": "Current ifm UK product page and 22.04.2026 datasheet checked",
+        "spec_sources": {
+            "Probe length": "https://www.ifm.com/gb/en/product/LMT104",
+            "Tank pressure": "https://www.ifm.com/gb/en/product/LMT104",
+            "Medium temperature (water / oil)": "https://www.ifm.com/gb/en/product/LMT104",
+            "Operating voltage": "https://www.ifm.com/gb/en/product/LMT104",
+            "Measuring principle": "https://www.ifm.com/gb/en/product/LMT104",
+            "Communication": "https://www.ifm.com/gb/en/product/LMT104",
+            "Response time": "https://www.ifm.com/gb/en/product/LMT104",
+            "Protection": "https://www.ifm.com/gb/en/product/LMT104",
+            "Wetted materials": "https://www.ifm.com/gb/en/product/LMT104"
+        },
         "comparison_note": "Highly relevant hygienic point-level alternative to CleverLevel in food, beverage and life-science process applications. It uses capacitive technology rather than Baumer frequency sweep. Compare exact medium, residue/foam behaviour, switching delay, process connection, insertion length, temperature derating and approval scope. The 3-A/EHEDG/FDA claims must be verified against the exact ordered variant.",
     },
     "ifm LMC502": {
@@ -1208,6 +1260,16 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.ifm.com/gb/en/product/LMC502",
         "source_label": "ifm GB — LMC502",
         "evidence_status": "Manufacturer product page checked",
+        "spec_sources": {
+            "Tank pressure": "https://www.ifm.com/gb/en/product/LMC502",
+            "Medium temperature": "https://www.ifm.com/gb/en/product/LMC502",
+            "Supply voltage": "https://www.ifm.com/gb/en/product/LMC502",
+            "Outputs": "https://www.ifm.com/gb/en/product/LMC502",
+            "Communication": "https://www.ifm.com/gb/en/product/LMC502",
+            "Protection": "https://www.ifm.com/gb/en/product/LMC502",
+            "Wetted materials": "https://www.ifm.com/gb/en/product/LMC502",
+            "Wetted surface finish": "https://www.ifm.com/gb/en/product/LMC502"
+        },
         "comparison_note": "Relevant competitor candidate for CleverLevel point-level discussions. Different sensing technology; validate medium, foam, build-up, conductivity/dielectric behaviour and process connection in the actual application.",
     },
     "SICK LFP Inox": {
