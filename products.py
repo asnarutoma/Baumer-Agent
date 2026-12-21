@@ -2956,8 +2956,7 @@ COMPETITOR_PRODUCTS.update({
         "name": "Yokogawa ADMAG AXG magnetic flowmeter",
         "manufacturer": "Yokogawa",
         "family": "Industrial electromagnetic flowmeter",
-        "image": "https://www.yokogawa.com/library/resources/media-publications/adm ag-axg-magnetic-flowmeter/",
-        "image_source": "Yokogawa manufacturer product imagery; confirm the chosen image resolves to the AXG sensor/transmitter configuration before release.",
+        "image": "https://ueeshop.ly200-cdn.com/u_file/UPBH/UPBH533/2603/19/products/YOKOGAWA-ADMAG-AXG-Magnetic-Flow-Meters-5.jpg",
         "points": [
             "ADMAG AXG is a dual-frequency electromagnetic flowmeter for conductive industrial liquids, including chemical, pulp and paper, food and beverage, and metal/mining duties.",
             "The AXG sensor family spans DN2.5–DN500, but the available size, accuracy and transmitter combination depend on the integral or remote construction and selected transmitter.",
