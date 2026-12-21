@@ -765,14 +765,14 @@ BAUMER_PRODUCTS = {
         "summary": "Industrial RTD temperature sensor with DIN form B housing, configurable Pt100/Pt1000 elements and optional integrated transmitter.",
         "points": [
             "Baumer specifies a DIN form B housing and sensor lengths from 20 mm to 3000 mm.",
-            "Pt100 and Pt1000 elements are available in different accuracy classes; the exact range and response depend on the selected sensor diameter and insert.",
+            "Standard process temperature is −50 to +400 °C; up to +600 °C is only possible with Pt100 element code C and a 142/213 mm cooling neck. Process pressure is connection-dependent (up to 100 bar; sleeve Ø6 connection up to 40 bar). Sensor response depends on diameter and insert.",
             "Output can be direct RTD or 4–20 mA, with HART on supported transmitter configurations; hazardous-area and railway approvals are configuration-dependent."
         ],
         "specs": {
             "Measuring principle": "Resistance temperature detector (RTD)",
             "Sensor elements": "Pt100; Pt1000 configurable",
             "Pt100 accuracy classes": "Class B, Class A, 1/3 B and 1/6 B (available class depends on sensor element)",
-            "Temperature range": "−50 to +400 °C for documented Pt100 article; up to +600 °C with specific Pt100 element code C",
+            "Process temperature": "−50 to +400 °C standard (connection-dependent); up to +600 °C only with Pt100 element code C and 142/213 mm cooling neck (continuous, Tamb ≤70 °C)",
             "Sensor length": "20–3000 mm",
             "Sensor tube diameters": "Ø4–10 mm overall (Ø4 mm fast-response tip; Ø6, Ø8 and Ø10 mm standard tubes)",
             "Thermal response T50": "≤1.5 s (Ø4 mm fast tip); ≤6.1 s (Ø6 mm); ≤7.6 s (Ø8 mm); varies by insert and diameter",
@@ -781,7 +781,9 @@ BAUMER_PRODUCTS = {
             "Output / signal": "Pt100/Pt1000 RTD; or 4–20 mA; HART on supported transmitter versions",
             "Housing": "DIN form B; aluminium",
             "Ingress protection": "IP65",
-            "Process pressure": "Configuration-dependent; check the selected connection and sensor assembly",
+            "Ambient operating temperature": "−40 to +160 °C with Pt100; −40 to +85 °C with transmitter",
+            "Storage temperature": "−40 to +85 °C",
+            "Process pressure": "−1 to +100 bar for threaded process connections; sleeve Ø6 connection: −1 to +40 bar (connection-dependent)",
             "Approvals": "ATEX/IECEx and EN 50155 railway options; exact approval depends on configuration"
         },
         "source_url": "https://www.baumer.com/us/en/tcr6/p/36561",
