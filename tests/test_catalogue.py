@@ -66,6 +66,13 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("3–100 cm/s", si["Liquid greatest sensitivity"])
         self.assertIn("200–800 cm/s", si["Gas greatest sensitivity"])
 
+    def test_flow_velocity_labels_align_for_si5000_comparison(self):
+        from battlecard import _comparison_specs
+        baumer = find_baumer_product("PF20")
+        ifm = find_competitor_product("IFM SI5000")
+        self.assertIn("Flow velocity range (liquids)", _comparison_specs(baumer))
+        self.assertIn("Flow velocity range (liquids)", _comparison_specs(ifm))
+
     def test_ambiguous_partial_baumer_lookup_is_rejected(self):
         self.assertIsNone(find_baumer_product("LBF"))
 
