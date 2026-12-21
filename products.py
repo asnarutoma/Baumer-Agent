@@ -904,7 +904,17 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
         "source_label": "VEGA UK — VEGABAR 28 product page and technical specifications",
-        "evidence_status": "Manufacturer UK product page and technical specification table checked",
+        "evidence_status": "Official VEGA UK product page and technical specification table checked",
+        "spec_sources": {
+            "Pressure range": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Process temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Accuracy": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Process connections": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28"
+        },
         "comparison_note": "Relevant compact pressure alternative for PBMN and PP56 applications, especially where IO-Link or hygienic adapters are requested. Verify pressure type, accuracy definition, measuring range, wetted materials, output and exact hygienic connection before treating it as equivalent.",
     },
     "E+H Liquiphant FTL31": {
@@ -1278,7 +1288,7 @@ COMPETITOR_PRODUCTS = {
         "family": "Pressure sensor with switching function",
         "points": [
             "VEGA's product overview lists VEGABAR 38 with a switching function and a 0.3 % deviation.",
-            "The overview lists −1 to +60 bar measuring range and −40 to +150 °C process temperature.",
+            "The UK product page lists −1 to +60 bar measuring range and −40 to +130 °C process temperature.",
             "Hygienic connections are available; exact output and connection variant must be selected.",
         ],
         "specs": {
@@ -1290,7 +1300,6 @@ COMPETITOR_PRODUCTS = {
             "Outputs": "4–20 mA; PNP/NPN; IO-Link (variant-dependent)",
             "Connections": "Threaded; optional flush and hygienic connections",
             "Measuring cell": "Ceramic",
-            "Supply voltage": "12–35 V DC (two-wire 4–20 mA variant)",
             "Wetted materials": "PVDF; 316L; Duplex 1.4462; ceramic (variant-dependent)",
             "Seal materials": "EPDM; FKM; FFKM",
             "Process connection": "Thread from G 1/4 or 1/4 NPT; multiple hygienic fittings including clamp, DIN 11851, SMS and Varivent",
@@ -1299,9 +1308,19 @@ COMPETITOR_PRODUCTS = {
             "Output options": "4–20 mA; 3-wire PNP/NPN; IO-Link (variant-dependent)",
             "Display": "Backlit graphic display; 360° coloured status indication; 3-button operation",
         },
-        "source_url": "https://trend-event.vega.com/api/sitecore/PdfExport/DownloadPdf?itemid=%7Bd5cd1a2d-c909-4a50-9a71-d4a90cec9147%7D&language=en&siteName=VegaWebsite_EN_AE",
-        "source_label": "VEGA — official product comparison overview (VEGAPULS C 21 and VEGABAR 38)",
-        "evidence_status": "Manufacturer product overview checked",
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+        "source_label": "VEGA UK — VEGABAR 38 product page and technical specifications",
+        "evidence_status": "Official VEGA UK product page and technical specification table checked",
+        "spec_sources": {
+            "Measuring range": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Process temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Deviation": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Process connection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38"
+        },
         "comparison_note": "Candidate compact pressure instrument for PBMN/PP56 discussions. Confirm pressure type, measuring range, accuracy definition, output, hygienic connection and temperature limits against the exact variant.",
     },
     "Endress+Hauser Cerabar PMP23": {
@@ -1356,7 +1375,6 @@ COMPETITOR_PRODUCTS = {
             "Measuring principle": "Piezoresistive pressure switch",
             "Pressure measuring range": "400 mbar to +400 bar (sensor range; configured range varies)",
             "Accuracy": "Up to ±0.3 %",
-            "Turn-down": "Up to 5:1",
             "Supply voltage": "10–30 V DC",
             "Process temperature": "−40 to +100 °C",
             "Ambient temperature": "−20 to +70 °C",
@@ -1369,7 +1387,18 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
         "source_label": "Endress+Hauser UK — IO-Link Fundamental portfolio",
-        "evidence_status": "Manufacturer product page and TI01130P/00/EN/07.23 technical information checked",
+        "evidence_status": "Official Endress+Hauser UK product page checked; exact range and output remain configuration-dependent",
+        "spec_sources": {
+            "Pressure measuring range": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Accuracy": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Supply voltage": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Long-term stability": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Maximum overpressure": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Outputs": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B"
+        },
         "comparison_note": "Useful when the competitor is quoting a pressure switch or threshold function. Do not compare as like-for-like with PBMN/PP56 analogue transmitter applications unless the selected variant provides the required continuous output.",
     },
     "Endress+Hauser iTHERM TM311": {
