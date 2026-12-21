@@ -84,11 +84,20 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.markdown('<div class="hero"><div class="eyebrow">Sales enablement workspace</div></div>', unsafe_allow_html=True)
+title_col, toggle_col = st.columns([5, 2], gap="medium")
+with title_col:
+    st.markdown('<h1 style="font-family:Montserrat,sans-serif;font-size:2.15rem;line-height:1.15;letter-spacing:-.045em;color:#0045A5;font-weight:700;margin:0 0 .4rem">Product battlecard generator</h1>', unsafe_allow_html=True)
+with toggle_col:
+    competitor_first = st.toggle(
+        "Competitor-first selection",
+        value=False,
+        key="competitor_first_mode",
+        help="Switch this on to select a competitor first and automatically load its mapped Baumer equivalent.",
+    )
 st.markdown(
     f"""
-    <div class="hero">
-      <div class="eyebrow">Sales enablement workspace</div>
-      <h1>Product battlecard generator</h1>
+    <div class="hero" style="padding-top:0">
       <p>Build clear, evidence-led comparisons between Baumer instruments and competitor products. Select the two products below to prepare a source-linked battlecard for your next customer conversation.</p>
       <div class="stats">
         <span class="stat-pill"><strong>{len(BAUMER_PRODUCTS)}</strong> Baumer product families</span>
@@ -101,7 +110,7 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="section-heading"><span class="section-number">01</span><span class="section-title">Choose your products</span><span class="section-hint">Start with the Baumer instrument you are positioning</span></div>',
+    '<div class="section-heading"><span class="section-number">01</span><span class="section-title">Choose your products</span><span class="section-hint">Select either a Baumer product or a competitor first</span></div>',
     unsafe_allow_html=True,
 )
 
@@ -137,32 +146,72 @@ competitor_labels = {
     for key in COMPETITOR_PRODUCTS
 }
 
+# Build the reverse relationship once so either side can be the starting point.
+baumer_by_competitor = {}
+for baumer_key, product in BAUMER_PRODUCTS.items():
+    for competitor_key in product.get("competitors", []):
+        if competitor_key in COMPETITOR_PRODUCTS:
+            baumer_by_competitor.setdefault(competitor_key, []).append(baumer_key)
+
 left_select, right_select = st.columns(2, gap="large")
-with left_select:
-    selected_baumer = st.selectbox(
-        "BAUMER PRODUCT",
-        options=baumer_keys,
-        format_func=lambda key: baumer_labels[key],
-    )
+if competitor_first:
+    with left_select:
+        selected_competitor = st.selectbox(
+            "COMPETITOR PRODUCT — SELECT FIRST",
+            options=list(COMPETITOR_PRODUCTS),
+            format_func=lambda key: competitor_labels[key],
+            key="competitor_first_competitor",
+        )
+
+    automatically_mapped_baumer = baumer_by_competitor.get(selected_competitor, [])
+    if automatically_mapped_baumer:
+        selected_baumer = automatically_mapped_baumer[0]
+        with right_select:
+            st.selectbox(
+                "BAUMER EQUIVALENT — AUTOMATICALLY SELECTED",
+                options=[selected_baumer],
+                format_func=lambda key: baumer_labels[key],
+                disabled=True,
+                key="competitor_first_baumer_display",
+            )
+        is_mapped = True
+    else:
+        with right_select:
+            selected_baumer = st.selectbox(
+                "BAUMER PRODUCT — NO MAPPED EQUIVALENT",
+                options=baumer_keys,
+                format_func=lambda key: baumer_labels[key],
+                key="competitor_first_baumer_manual",
+            )
+        is_mapped = False
+else:
+    with left_select:
+        selected_baumer = st.selectbox(
+            "BAUMER PRODUCT — SELECT FIRST",
+            options=baumer_keys,
+            format_func=lambda key: baumer_labels[key],
+            key="baumer_first_product",
+        )
+
+    baumer_mapping = [
+        key for key in BAUMER_PRODUCTS[selected_baumer].get("competitors", [])
+        if key in COMPETITOR_PRODUCTS
+    ]
+    other_keys = [key for key in COMPETITOR_PRODUCTS if key not in baumer_mapping]
+    competitor_keys = baumer_mapping + other_keys
+
+    with right_select:
+        selected_competitor = st.selectbox(
+            "COMPETITOR PRODUCT",
+            options=competitor_keys,
+            format_func=lambda key: competitor_labels[key]
+            + ("  ·  mapped" if key in baumer_mapping else "  ·  catalogue"),
+            key="baumer_first_competitor",
+        )
+    is_mapped = selected_competitor in baumer_mapping
 
 baumer_product = {**BAUMER_PRODUCTS[selected_baumer], "key": selected_baumer}
-mapped_keys = [
-    key for key in baumer_product.get("competitors", [])
-    if key in COMPETITOR_PRODUCTS
-]
-other_keys = [key for key in COMPETITOR_PRODUCTS if key not in mapped_keys]
-competitor_keys = mapped_keys + other_keys
-
-with right_select:
-    selected_competitor = st.selectbox(
-        "COMPETITOR PRODUCT",
-        options=competitor_keys,
-        format_func=lambda key: competitor_labels[key]
-        + ("  ·  mapped" if key in mapped_keys else "  ·  catalogue"),
-    )
-
 competitor_product = COMPETITOR_PRODUCTS[selected_competitor]
-is_mapped = selected_competitor in mapped_keys
 
 st.markdown(
     '<div class="section-heading"><span class="section-number">02</span><span class="section-title">Product overview</span><span class="section-hint">Check the selected models before generating</span></div>',
