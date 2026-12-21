@@ -1642,11 +1642,6 @@ COMPETITOR_PRODUCTS = {
             "Maximum medium temperature depends on the required sealing set: up to +250 °C industrial, or +150 to +240 °C with hygienic accessories.",
             "Two configurable PNP/NPN outputs and IO-Link 1.1; temperature is available as an additional process value."
         ],
-            "LMH610 is part of ifm's LMH family for hygienic level control in liquids, viscous media and bulk materials.",
-            "The family uses impedance spectroscopy and a robust ceramic measuring tip; manufacturer literature highlights deposit and foam suppression.",
-            "The LMH family is designed for high-temperature service up to 250 °C; confirm exact temperature limits and seal set for the selected installation.",
-            "IO-Link provides parameterisation and an additional temperature process value on supported variants.",
-        ],
         "specs": {
             "Measuring principle": "Capacitive point-level detection",
             "Application": "Liquids, viscous media and powder; deposit/foam suppression",
