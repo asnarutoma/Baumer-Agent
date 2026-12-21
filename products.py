@@ -2177,7 +2177,7 @@ COMPETITOR_PRODUCTS.update({
         "points": [
             "EJA530E is an in-line-mounted gauge pressure transmitter for industrial process pressure measurement.",
             "Yokogawa publishes ±0.055 % accuracy, 90 ms response time and a local indicator option.",
-            "This is an industrial process-pressure alternative, not a flush-diaphragm hygienic equivalent; its local indicator is not a touchscreen."
+            "This is an industrial process-pressure alternative, not a flush-diaphragm hygienic equivalent; its local indicator is not a touchscreen.",
         ],
         "specs": {
             "Measuring principle": "DPharp resonant silicon pressure sensor",
@@ -2185,7 +2185,7 @@ COMPETITOR_PRODUCTS.update({
             "Accuracy": "±0.055 % (manufacturer headline specification)",
             "Response time": "90 ms",
             "Display": "Optional local indicator; programmable display of process values and diagnostics",
-            "Output / communication": "4–20 mA HART (variant-dependent)"
+            "Output / communication": "4–20 mA HART (variant-dependent)",
             "Pressure measuring range": "Capsule A: −1 to +2 bar; B: −1 to +20 bar; C: −1 to +100 bar; D: −1 to +500 bar (capsule-dependent)",
             "Measuring span": "Capsule A: 0.1–2 bar; B: 0.2–20 bar; C: 1–100 bar; D: 5–500 bar",
             "Stability": "±0.1 % of URL over 10 years (normal operating conditions)",
@@ -2198,7 +2198,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/",
         "source_label": "Yokogawa UK — EJA530E product page",
         "evidence_status": "Official Yokogawa UK product page checked",
-        "comparison_note": "A credible industrial pressure-transmitter alternative for PBMN/PFMN where a process transmitter, accuracy and local indication matter. It is not a hygienic flush-diaphragm sensor and should not be positioned as a direct replacement for PFMN or PP56H without checking process connection and wetted design."
+        "comparison_note": "A credible industrial pressure-transmitter alternative for PBMN/PFMN where a process transmitter, accuracy and local indication matter. It is not a hygienic flush-diaphragm sensor and should not be positioned as a direct replacement for PFMN or PP56H without checking process connection and wetted design.",
         "spec_sources": {
             "Pressure measuring range": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
             "Measuring span": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
@@ -2228,7 +2228,7 @@ COMPETITOR_PRODUCTS.update({
             "Measuring principle": "Ceramic measuring cell",
             "Application": "Gauge / process pressure measurement in gases, vapours and liquids",
             "Measuring cell feature": "Abrasion-resistant ceramic; resistant to temperature shocks",
-            "System capability": "Can be combined with other VEGABAR Series 80 sensors for electronic differential-pressure measurement"
+            "System capability": "Can be combined with other VEGABAR Series 80 sensors for electronic differential-pressure measurement",
             "Pressure measuring range": "−1 to +100 bar",
             "Process pressure": "−1 to +100 bar",
             "Process temperature": "−40 to +150 °C",
@@ -2374,7 +2374,7 @@ COMPETITOR_PRODUCTS.update({
             "Application": "Water abstraction, treatment, distribution, irrigation and wastewater",
             "System architecture": "FMS500 sensor paired with SITRANS FMT020 transmitter",
             "Key capability": "Low-flow sensitivity for water-network leak detection",
-            "Liner / approvals": "Liner and drinking-water approvals are configuration-dependent"
+            "Liner / approvals": "Liner and drinking-water approvals are configuration-dependent",
             "Nominal diameter": "Coned sensor DN15–DN300; full-bore sensor DN350–DN2000",
             "Flow velocity range (liquids)": "0–10 m/s",
             "Accuracy": "Standard ±0.4 % of rate; optional high-accuracy calibration up to ±0.2 % of rate",
@@ -2467,7 +2467,7 @@ COMPETITOR_PRODUCTS.update({
             "Display / operation": "Four-line backlit display with touch control",
             "Ingress protection": "Compact / remote sensor IP66/IP67; IP68 option for remote sensor",
             "Outputs": "4–20 mA HART and pulse/frequency/switch options (configuration-dependent)",
-            "Digital communication": "HART, PROFIBUS DP, EtherNet/IP and Modbus RS485 options"
+            "Digital communication": "HART, PROFIBUS DP, EtherNet/IP and Modbus RS485 options",
             "Flow rate range": "0.5 m³/h to 263000 m³/h",
             "Maximum measuring error": "±0.5 % of reading ±1 mm/s standard; optional ±0.2 % of reading ±2 mm/s",
             "Process temperature": "Hard rubber liner: 0 to +80 °C; polyurethane: −20 to +50 °C; PTFE: −20 to +90 °C",
@@ -2506,7 +2506,7 @@ COMPETITOR_PRODUCTS.update({
             "Installation": "For use with additional thermowell / protection tube",
             "Measuring insert": "Spring-loaded, replaceable",
             "Transmitter": "Optional analogue or digital head-mounted transmitter",
-            "Approvals": "Explosion-protected versions available; exact approval depends on configuration"
+            "Approvals": "Explosion-protected versions available; exact approval depends on configuration",
             "Sensor accuracy class": "Pt100 class B: −196 to +600 °C; class A: −50 to +500 °C; class AA: −100 to +450 °C (element / wiring dependent)",
             "Connection method": "Single or dual element; 2-wire, 3-wire or 4-wire options",
             "Measuring current": "0.1–1.0 mA",
@@ -2541,7 +2541,7 @@ COMPETITOR_PRODUCTS.update({
             "Output": "Direct sensor signal; optional 4–20 mA, HART or PROFIBUS PA transmitter",
             "Display": "Optional local indicator via selected connection head",
             "Ingress protection": "IP54…IP68 depending on head and cable gland",
-            "Approvals": "ATEX, IECEx, cCSAus and SIL2/3 options (variant-dependent)"
+            "Approvals": "ATEX, IECEx, cCSAus and SIL2/3 options (variant-dependent)",
             "Sensor range": "Pt100 basic: −50 to +400 °C; Pt100 extended: −196 to +600 °C; thermocouple: −40 to +1250 °C (thermocouple / thermowell dependent)",
             "Output / signal": "Direct sensor signal; optional 4–20 mA, HART or PROFIBUS PA transmitter",
             "Ambient temperature": "Connection head −40 to +100 °C; +85 °C with transmitter",
@@ -2577,7 +2577,7 @@ COMPETITOR_PRODUCTS.update({
             "Process connection": "G 1/2 external thread with sealing cone",
             "Output": "Analogue output, 4–20 mA (family product category)",
             "Application": "Hygienic process temperature measurement",
-            "Factory setting": "0…+200 °C (listed article configuration)"
+            "Factory setting": "0…+200 °C (listed article configuration)",
             "Accuracy": "±0.3 K + ±0.1 % of measuring span (analogue output)",
             "Response time": "T05 <0.5 s; T09 <2 s",
             "Output / signal": "4–20 mA analogue output; IO-Link (configurable)",
@@ -2706,7 +2706,7 @@ COMPETITOR_PRODUCTS.update({
             "Measuring range": "Up to 30 m",
             "Media": "Liquids and solids",
             "Applications": "Open basins, river monitoring, pump stations, IBCs, storage tanks and silos",
-            "Commissioning / communication": "Guided setup; Bluetooth connectivity and Heartbeat Technology"
+            "Commissioning / communication": "Guided setup; Bluetooth connectivity and Heartbeat Technology",
             "Frequency": "W-band, approximately 80 GHz",
             "Accuracy": "Liquids ±2 mm; solids ±4 mm",
             "Process temperature": "−40 to +80 °C",
