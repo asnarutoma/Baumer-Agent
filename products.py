@@ -37,6 +37,7 @@ BAUMER_PRODUCTS = {
         "family": "Level",
         "part": "Family entry — see official product selector for article variants",
         "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfi-21.010.g07020.1.0000.0.png",
+        "image_source": "Distributor product photograph; exact LBFI family variant",
         "summary": "CleverLevel point-level sensor variant for applications with frequent media changes.",
         "points": [
             "Baumer's official product page identifies LBFI under the CleverLevel point-level range.",
@@ -200,6 +201,7 @@ BAUMER_PRODUCTS = {
         "family": "Flow",
         "part": "PF20S-11.010.T447.23.0.0000.0",
         "image": "https://media.baumer.com/mamfile_1520792_720Wx540H_retina.png",
+        "image_source": "Official Baumer FlexFlow PF20S product photograph",
         "summary": "Specific FlexFlow PF20S article with published flow, temperature, connection and output data.",
         "points": [
             "Official Baumer GB article page lists a 10–400 cm/s flow measuring range.",
@@ -282,7 +284,8 @@ BAUMER_PRODUCTS = {
         "name": "CombiPress PFMN",
         "family": "Pressure",
         "part": "Family format: PFMN-##.###.####.####.####",
-        "image": "https://www.instronline.com/product_image/1786.jpg",
+        "image": "https://img.directindustry.com/images_di/photo-g/179-19475781.jpg",
+        "image_source": "DirectIndustry product photograph of Baumer CombiPress PFMN; product family image",
         "summary": "Fully welded pressure transmitter with flush membrane and touchscreen.",
         "points": [
             "Baumer's datasheet identifies a flush-membrane design and cavity-free process connection.",
@@ -488,6 +491,7 @@ COMPETITOR_PRODUCTS = {
         "name": "Endress+Hauser Liquiphant FTL31",
         "manufacturer": "Endress+Hauser",
         "image": "https://static-eu-data.manualslib.com/product-images/563/183464/endress-hauser-liquiphant-ftl31-switch.jpg",
+        "image_source": "ManualsLib product photograph of Endress+Hauser Liquiphant FTL31",
         "family": "Vibronic point-level switch",
         "points": [
             "Endress+Hauser describes FTL31 as a vibronic point-level switch for liquids.",
@@ -517,6 +521,7 @@ COMPETITOR_PRODUCTS = {
         "name": "VEGA VEGAPOINT 21",
         "manufacturer": "VEGA",
         "image": "https://www.vega.com/-/media/images/products/sensors/p-vegapoint-21-ab-m.png?hash=0B3464529A1C3642BD0F8C20328A80A9&mh=800&mw=800",
+        "image_source": "Official VEGA VEGAPOINT 21 product image",
         "family": "Capacitive point-level switch",
         "points": [
             "VEGA describes VEGAPOINT 21 as a compact capacitive limit switch for water-based liquids.",
