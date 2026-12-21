@@ -7,7 +7,7 @@ import re
 import streamlit as st
 import streamlit.components.v1 as components
 
-from battlecard import generate_html
+from battlecard import generate_html, get_comparison_relationship
 from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
 
 
@@ -237,6 +237,15 @@ is_mapped = selected_competitor in [
 baumer_product = {**BAUMER_PRODUCTS[selected_baumer], "key": selected_baumer}
 competitor_product = COMPETITOR_PRODUCTS[selected_competitor]
 
+comparison_relationship = get_comparison_relationship(baumer_product, competitor_product)
+
+# Never leave a previous export available after either product selection changes.
+selection_signature = (selected_baumer, selected_competitor)
+if st.session_state.get("battlecard_selection_signature") != selection_signature:
+    st.session_state.pop("battlecard_html", None)
+    st.session_state.pop("battlecard_filename", None)
+    st.session_state["battlecard_selection_signature"] = selection_signature
+
 st.markdown(
     '<div class="section-heading"><span class="section-number">02</span><span class="section-title">Product overview</span><span class="section-hint">Check the selected models before generating</span></div>',
     unsafe_allow_html=True,
@@ -294,6 +303,8 @@ with st.expander("Source evidence and product notes"):
     if competitor_product.get("comparison_note"):
         st.caption(f"Comparison note: {competitor_product['comparison_note']}")
 
+st.caption(f"Comparison relationship: {comparison_relationship}")
+
 st.markdown(
     '<div class="section-heading"><span class="section-number">03</span><span class="section-title">Generate your battlecard</span><span class="section-hint">HTML export · printable · source-linked</span></div>',
     unsafe_allow_html=True,
@@ -305,6 +316,7 @@ if st.button("Generate battlecard  →", type="primary", use_container_width=Tru
     safe_b = re.sub(r"[^A-Za-z0-9_-]+", "_", competitor_product["name"]).strip("_")
     st.session_state["battlecard_html"] = html
     st.session_state["battlecard_filename"] = f"Baumer_Battlecard_{safe_a}_vs_{safe_b}.html"
+    st.session_state["battlecard_selection_signature"] = selection_signature
 
 if "battlecard_html" in st.session_state:
     st.divider()
