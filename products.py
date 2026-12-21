@@ -3114,7 +3114,7 @@ COMPETITOR_PRODUCTS.update({
         ],
         "specs": {
             "Measuring principle": "Piezoresistive",
-            "Measuring range": "UPT-21 gauge ranges up to 600 bar; exact range depends on configuration",
+            "Measuring range": "Absolute: 0–0.4 to 0–40 bar; gauge: 0–0.4 to 0–600 bar; vacuum: −0.2…+0.2 to −1…+40 bar",
             "Accuracy": "0.15 % of span standard; 0.1 % and 0.2 % options listed in family literature",
             "Turndown": "Up to 5:1 while maintaining stated specifications; higher turndown may restrict basic accuracy",
             "Process connection": "Flush diaphragm; G 1/2 B and G 1 options, including hygienic connection",
@@ -3125,6 +3125,8 @@ COMPETITOR_PRODUCTS.update({
             "Wetted material / seals": "Stainless steel; UPT-21 seal options include NBR, EPDM and FKM",
             "Pressure type": "Gauge, absolute and vacuum ranges; UPT-21 is the flush-diaphragm version",
             "Power supply": "12–36 V DC or 14–30 V DC, depending on electronics",
+            "Hazardous-area approvals": "ATEX II 1/2G Ex ia IIC T3–T6; other approvals are variant-dependent",
+            "Housing": "Precision-cast stainless steel; electropolished finish optional",
         },
         "source_url": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
         "source_label": "WIKA UK — UPT-20 / UPT-21 product page and PE 86.05 datasheet",
@@ -3135,13 +3137,15 @@ COMPETITOR_PRODUCTS.update({
             "Display": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
             "Ingress protection": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
             "Measuring principle": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
-            "Measuring range": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Measuring range": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
             "Accuracy": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Turndown": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Process connection": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Process temperature": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Wetted material / seals": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
-            "Pressure type": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA"
+            "Pressure type": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Hazardous-area approvals": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
+            "Housing": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
         },
         "comparison_note": "Primary PBMN candidate: UPT-21 shares the flush-diaphragm pressure-transmitter architecture and offers hygienic G 1 connections. Its range can extend beyond PBMN's 400 bar family maximum, but compare the selected range, seal, process temperature and accuracy. The optional LCD is not a touchscreen."
     },
@@ -3379,7 +3383,6 @@ COMPETITOR_PRODUCTS.update({
             "Communication interface": "HART or Modbus, depending on IFC 050 converter option",
             "Design": "Compact C or remote wall-mounted W version; bidirectional measurement",
             "Diagnostics": "Basic process/device diagnostics; on-site verification with OPTICHECK tool",
-            "Ingress protection": "Verify IP rating against the selected compact or remote converter and sensor order code"
         },
         "source_url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
         "source_label": "KROHNE — OPTIFLUX 1050 manufacturer product page",
@@ -3400,7 +3403,6 @@ COMPETITOR_PRODUCTS.update({
             "Process connection": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
             "Design": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
             "Diagnostics": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
-            "Ingress protection": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050"
         }
     },
     "KROHNE OPTIFLUX 4300": {
