@@ -71,6 +71,26 @@ selected_competitor = st.selectbox(
 )
 
 competitor_product = COMPETITOR_PRODUCTS[selected_competitor]
+
+# Product photography is shown in the selector view and carried into the exported
+# HTML battlecard by battlecard.py. Missing imagery is disclosed rather than guessed.
+image_left, image_right = st.columns(2)
+with image_left:
+    st.markdown(f"**{baumer_product['name']}**")
+    if baumer_product.get("image"):
+        st.image(baumer_product["image"], width=260)
+        if baumer_product.get("image_source"):
+            st.caption(f"Image: {baumer_product['image_source']}")
+    else:
+        st.caption("Product photograph not yet verified for this catalogue entry.")
+with image_right:
+    st.markdown(f"**{competitor_product['name']}**")
+    if competitor_product.get("image"):
+        st.image(competitor_product["image"], width=260)
+        if competitor_product.get("image_source"):
+            st.caption(f"Image: {competitor_product['image_source']}")
+    else:
+        st.caption("Product photograph not yet verified for this catalogue entry.")
 if selected_competitor not in mapped_keys:
     st.warning(
         "This competitor is not specifically mapped to the selected Baumer entry. "
