@@ -514,5 +514,19 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("±0.5 %", mag["specs"]["Maximum measuring error"])
 
 
+    def test_expanded_electromagnetic_competitor_specs_are_source_linked(self):
+        krohne = COMPETITOR_PRODUCTS["KROHNE OPTIFLUX 4300"]
+        self.assertIn("≥1 µS/cm", krohne["specs"]["Minimum conductivity"])
+        self.assertIn("70 %", krohne["specs"]["Maximum solids content"])
+        self.assertIn("1000:1", krohne["specs"]["Turndown ratio"])
+        self.assertIn("Maximum measuring error", krohne["spec_sources"])
+
+        yokogawa = COMPETITOR_PRODUCTS["Yokogawa ADMAG AXG"]
+        self.assertIn("±0.3 %", yokogawa["specs"]["Accuracy"])
+        self.assertIn("2.5–500 mm", yokogawa["specs"]["Nominal diameter"])
+        self.assertIn("0.1–10 m/s", yokogawa["specs"]["Flow velocity range (liquids)"])
+        self.assertIn("GS01E22A01-01EN.pdf", yokogawa["spec_sources"]["Accuracy"])
+
+
 if __name__ == "__main__":
     unittest.main()
