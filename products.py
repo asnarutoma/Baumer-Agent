@@ -331,6 +331,9 @@ BAUMER_PRODUCTS = {
             "IO-Link baud rate": "38.4 kbaud (COM2)",
             "IO-Link cycle time": "≥6.4 ms",
             "SIO mode": "Yes",
+            "IO-Link device ID": "0x03F3 (decimal 1011)",
+            "IO-Link process data": "24-bit process data: short-circuit flag, quality bit, switch 1 state, switch 2 state and 16-bit measurement value",
+            "IO-Link parameterization": "QTeach and factory reset; independent switch 1/2 window thresholds, switching logic, trigger type, hysteresis, output function, LED colour, damping and adaptive-trigger setpoints/distance/start level; analogue output reverse/zoom where fitted",
             "Voltage drop": "PNP: (+Vs −1.4 V) ±0.5 V; NPN: (−Vs +0.6 V) ±0.3 V (Rload ≥10 kΩ)",
             "Maximum output current": "100 mA",
             "Off-leakage current": "<100 µA",
@@ -376,6 +379,9 @@ BAUMER_PRODUCTS = {
           "IO-Link baud rate": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "IO-Link cycle time": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "SIO mode": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
+          "IO-Link device ID": "https://media.baumer.com/Baumer_PL20x-Adaptive-trigger_IODD_Parameter_and_Process_Data_MA_EN_2010.pdf",
+          "IO-Link process data": "https://media.baumer.com/Baumer_PL20x-Adaptive-trigger_IODD_Parameter_and_Process_Data_MA_EN_2010.pdf",
+          "IO-Link parameterization": "https://media.baumer.com/Baumer_PL20x-Adaptive-trigger_IODD_Parameter_and_Process_Data_MA_EN_2010.pdf",
           "Voltage drop": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "Maximum output current": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "Off-leakage current": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
@@ -394,15 +400,13 @@ BAUMER_PRODUCTS = {
           "Shock": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "Factory settings": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
           "Compliance and approvals": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf",
-          "PL20H process connection limits": "https://media.baumer.com/Baumer_PL20H-Adaptive-trigger_EN_20250929_DS.pdf",
-          "PL20H hygiene approvals": "https://media.baumer.com/Baumer_PL20H-Adaptive-trigger_EN_20250929_DS.pdf"
 },
         "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/c/13561",
         "additional_sources": [
             {"label": "Baumer PL20H Adaptive trigger datasheet (2025-09-29)", "url": "https://media.baumer.com/Baumer_PL20H-Adaptive-trigger_EN_20250929_DS.pdf"},
             {"label": "Baumer PL20S Adaptive trigger datasheet (2025-12-01)", "url": "https://media.baumer.com/Baumer_PL20S-Adaptive-trigger_EN_20251201_DS.pdf"},
             {"label": "Baumer PL20H/S operating instructions", "url": "https://media.baumer.com/Baumer_PL20_EN_DE_FR_11221287.pdf"},
-            {"label": "Baumer PL20x IO-Link parameter and process data", "url": "https://media.baumer.com/Baumer_PL20x_IODD_Parameter_and_Process_Data_MA_EN_1808.pdf"}
+            {"label": "Baumer PL20x IO-Link parameter and process data", "url": "https://media.baumer.com/Baumer_PL20x-Adaptive-trigger_IODD_Parameter_and_Process_Data_MA_EN_2010.pdf"}
         ],
         "source_label": "Baumer GB — CleverLevel family portfolio and current PL20H/PL20S datasheets",
         "evidence_status": "Official Baumer PL20H (2025-09-29) and PL20S (2025-12-01) datasheets checked; pressure/temperature limits depend on connection and O-ring",
