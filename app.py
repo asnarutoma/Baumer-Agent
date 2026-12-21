@@ -164,6 +164,17 @@ def set_baumer_default_for_competitor() -> None:
         st.session_state["competitor_first_baumer"] = mapped[0]
 
 
+def set_competitor_default_for_baumer() -> None:
+    """When the Baumer family changes, reset competitor to its mapped default."""
+    baumer_key = st.session_state.get("baumer_first_product")
+    mapped = [
+        key for key in BAUMER_PRODUCTS.get(baumer_key, {}).get("competitors", [])
+        if key in COMPETITOR_PRODUCTS
+    ]
+    if mapped:
+        st.session_state["baumer_first_competitor"] = mapped[0]
+
+
 left_select, right_select = st.columns(2, gap="large")
 if competitor_first:
     with left_select:
@@ -196,6 +207,7 @@ else:
             options=baumer_keys,
             format_func=lambda key: baumer_labels[key],
             key="baumer_first_product",
+            on_change=set_competitor_default_for_baumer,
         )
 
     baumer_mapping = [
