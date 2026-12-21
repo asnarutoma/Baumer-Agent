@@ -20,9 +20,9 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Roboto Condensed:wght@400;500;600;700;800&display=swap');
       :root { --baumer-blue:#0045A5; --baumer-blue-dark:#003B86; --ink:#263746; --muted:#6F7E8C; --line:#E2E8EF; --pale-blue:#F3F7FB; --radius:14px; --radius-sm:10px; }
-      html, body, [class*="css"], button, input, textarea, [data-baseweb] { font-family:'Montserrat', sans-serif !important; color:var(--ink); }
+      html, body, [class*="css"], button, input, textarea, [data-baseweb] { font-family:'Roboto Condensed', sans-serif !important; color:var(--ink); }
       .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] { background:#FFFFFF !important; }
       [data-testid="stHeader"] { border-bottom:0; }
       [data-testid="stToolbar"] { right:1rem; }
@@ -34,14 +34,14 @@ st.markdown(
       .topbar-right { color:#788795; font-size:.72rem; font-weight:600; letter-spacing:.09em; text-transform:uppercase; }
       .hero { padding:.1rem 0 1.15rem; }
       .eyebrow { color:var(--baumer-blue); font-size:.68rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; margin-bottom:.45rem; }
-      .hero h1 { font-family:'Montserrat', sans-serif; font-size:2.15rem; line-height:1.15; letter-spacing:-.045em; color:var(--baumer-blue); font-weight:700; margin:0 0 .4rem; }
+      .hero h1 { font-family:'Roboto Condensed', sans-serif; font-size:2.15rem; line-height:1.15; letter-spacing:-.045em; color:var(--baumer-blue); font-weight:700; margin:0 0 .4rem; }
       .hero p { color:#687987; font-size:.94rem; margin:0; max-width:760px; line-height:1.55; }
       .stats { display:flex; gap:22px; flex-wrap:wrap; margin-top:.85rem; }
       .stat-pill { color:#71808D; font-size:.72rem; padding:0; border:0; background:transparent; }
       .stat-pill strong { color:var(--baumer-blue); margin-right:4px; font-weight:700; }
       .section-heading { display:flex; align-items:center; gap:10px; margin:1.45rem 0 .75rem; padding-bottom:.5rem; border-bottom:1px solid var(--line); }
       .section-number { color:var(--baumer-blue); font-size:.72rem; font-weight:700; letter-spacing:.06em; }
-      .section-title { font-family:'Montserrat', sans-serif; font-size:1rem; font-weight:700; color:#263746; }
+      .section-title { font-family:'Roboto Condensed', sans-serif; font-size:1rem; font-weight:700; color:#263746; }
       .section-hint { color:#82909B; font-size:.72rem; margin-left:auto; }
       div[data-testid="stSelectbox"] label { color:#4E5F6D; font-size:.73rem; font-weight:700; letter-spacing:.04em; }
       div[data-testid="stSelectbox"] [data-baseweb="select"] > div { border:1px solid #D4DEE8; border-radius:var(--radius-sm); min-height:48px; box-shadow:0 1px 2px rgba(24,48,72,.025); background:#FFFFFF; transition:border-color .18s ease, box-shadow .18s ease; }
@@ -56,9 +56,9 @@ st.markdown(
       [data-testid="stExpander"] { border:1px solid #E2E8EF; border-radius:var(--radius-sm); background:#FFFFFF; overflow:hidden; }
       [data-testid="stExpander"] details { border-radius:var(--radius-sm); }
       [data-testid="stExpander"] summary { font-weight:600; }
-      [data-testid="stMarkdownContainer"] p, [data-testid="stCaptionContainer"] p { font-family:'Montserrat', sans-serif; }
+      [data-testid="stMarkdownContainer"] p, [data-testid="stCaptionContainer"] p { font-family:'Roboto Condensed', sans-serif; }
       .product-kicker { color:#788795; text-transform:uppercase; letter-spacing:.11em; font-size:.64rem; font-weight:700; }
-      .product-name { font-family:'Montserrat', sans-serif; color:var(--baumer-blue); font-size:1.08rem; font-weight:700; margin:.2rem 0 .1rem; letter-spacing:-.02em; }
+      .product-name { font-family:'Roboto Condensed', sans-serif; color:var(--baumer-blue); font-size:1.08rem; font-weight:700; margin:.2rem 0 .1rem; letter-spacing:-.02em; }
       .product-family { color:#71808D; font-size:.76rem; }
       .mapped-chip, .unmapped-chip { display:inline-block; background:var(--pale-blue); color:var(--baumer-blue); border-radius:999px; padding:5px 10px; font-size:.63rem; font-weight:700; margin-top:.4rem; letter-spacing:.035em; }
       .unmapped-chip { background:#F3F4F5; color:#677582; }
@@ -67,7 +67,7 @@ st.markdown(
       .stDownloadButton button { border-radius:var(--radius-sm) !important; border-color:#B8C8D7 !important; color:var(--baumer-blue) !important; font-weight:700 !important; background:#FFFFFF !important; min-height:44px; }
       button[kind="secondary"], [data-testid="stDownloadButton"] button { border-radius:var(--radius-sm) !important; }
       .footer-brand { display:flex; align-items:center; gap:12px; color:#82909B; font-size:.7rem; padding-top:1rem; border-top:1px solid var(--line); margin-top:2rem; background:#FFFFFF; }
-      .footer-brand strong { color:var(--baumer-blue); font-family:'Montserrat', sans-serif; font-size:.95rem; }
+      .footer-brand strong { color:var(--baumer-blue); font-family:'Roboto Condensed', sans-serif; font-size:.95rem; }
       @media (max-width:700px) { .hero h1 { font-size:1.8rem; } .topbar-right,.section-hint { display:none; } .brand-logo { width:125px; } }
     </style>
     """,
@@ -90,7 +90,7 @@ st.markdown(
 st.markdown('<div class="hero"><div class="eyebrow">Sales enablement workspace</div></div>', unsafe_allow_html=True)
 title_col, toggle_col = st.columns([5, 2], gap="medium")
 with title_col:
-    st.markdown('<h1 style="font-family:Montserrat,sans-serif;font-size:2.15rem;line-height:1.15;letter-spacing:-.045em;color:#0045A5;font-weight:700;margin:0 0 .4rem">Product battlecard generator</h1>', unsafe_allow_html=True)
+    st.markdown('<h1 style="font-family:Roboto Condensed,sans-serif;font-size:2.15rem;line-height:1.15;letter-spacing:-.045em;color:#0045A5;font-weight:700;margin:0 0 .4rem">Product battlecard generator</h1>', unsafe_allow_html=True)
 with toggle_col:
     competitor_first = st.toggle(
         "Competitor-first selection",
