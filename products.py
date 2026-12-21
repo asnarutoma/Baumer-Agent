@@ -2242,7 +2242,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
         "source_label": "VEGA UK — VEGABAR 82 manufacturer product page",
         "evidence_status": "Official VEGA UK product page checked",
-        "comparison_note": "Useful broad process-pressure alternative for PBMN/PFMN applications where a ceramic cell is suitable. It is not the closest comparison for the Baumer touchscreen, and the selected process connection, display option, measuring range and wetted materials must be checked against the exact VEGABAR configuration."
+        "comparison_note": "Useful broad process-pressure alternative for PBMN/PFMN applications where a ceramic cell is suitable. It is not the closest comparison for the Baumer touchscreen, and the selected process connection, display option, measuring range and wetted materials must be checked against the exact VEGABAR configuration.",
         "spec_sources": {
             "Pressure measuring range": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
             "Process pressure": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
@@ -2387,7 +2387,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
         "source_label": "Siemens UK — SITRANS FMS500 manufacturer product page",
         "evidence_status": "Official Siemens UK product page checked; use current FMS500 rather than legacy MAG 5100 W",
-        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. FMS500 is a sensor that requires a compatible transmitter; compare the complete configured system, nominal diameter, liner, approvals, accuracy and installation environment."
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. FMS500 is a sensor that requires a compatible transmitter; compare the complete configured system, nominal diameter, liner, approvals, accuracy and installation environment.",
         "spec_sources": {
             "Nominal diameter": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
             "Flow velocity range (liquids)": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
@@ -2477,7 +2477,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
         "source_label": "Endress+Hauser UK — Proline Promag W 400 product page",
         "evidence_status": "Official Endress+Hauser UK product page checked",
-        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. Promag W 400 has touch-control operation on the transmitter, but that does not make it a touchscreen sensor; compare the full configured sensor/transmitter, DN, liner, electrode materials, approvals and installation."
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. Promag W 400 has touch-control operation on the transmitter, but that does not make it a touchscreen sensor; compare the full configured sensor/transmitter, DN, liner, electrode materials, approvals and installation.",
         "spec_sources": {
             "Flow rate range": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
             "Nominal diameter": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
@@ -2515,7 +2515,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.wika.com/en-gb/tr10_b.WIKA",
         "source_label": "WIKA UK — TR10-B manufacturer product page and TE 60.02 datasheet",
         "evidence_status": "Official WIKA UK product page checked",
-        "comparison_note": "A close industrial RTD assembly comparison for TCR6. TR10-B is a modular thermometer designed for an additional thermowell, whereas TCR6 has its own Baumer configuration architecture; compare sensor element, insertion length, thermowell, process connection, transmitter, response time and approvals."
+        "comparison_note": "A close industrial RTD assembly comparison for TCR6. TR10-B is a modular thermometer designed for an additional thermowell, whereas TCR6 has its own Baumer configuration architecture; compare sensor element, insertion length, thermowell, process connection, transmitter, response time and approvals.",
         "spec_sources": {
             "Sensor accuracy class": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Connection method": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
@@ -2550,7 +2550,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
         "source_label": "Siemens UK — SITRANS TS500 product page",
         "evidence_status": "Official Siemens UK product page checked; exact values depend on sensor, head and thermowell",
-        "comparison_note": "A strong modular industrial RTD competitor for TCR6. TS500 offers broader thermocouple and thermowell combinations; compare the selected Pt100 class, insert diameter, immersion length, thermowell, transmitter, local display and hazardous-area approvals."
+        "comparison_note": "A strong modular industrial RTD competitor for TCR6. TS500 offers broader thermocouple and thermowell combinations; compare the selected Pt100 class, insert diameter, immersion length, thermowell, transmitter, local display and hazardous-area approvals.",
         "spec_sources": {
             "Sensor range": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
             "Output / signal": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
@@ -2593,7 +2593,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.ifm.com/gb/en/product/TA2502",
         "source_label": "ifm GB — TA2502 product page and temperature sensor selection guide",
         "evidence_status": "Official ifm GB product page and manufacturer selection guide checked",
-        "comparison_note": "Relevant compact hygienic temperature-transmitter comparison for TE2. It is not a modular RTD assembly like TCR6; compare the selected measuring range, sensor accuracy, process connection, insertion length, output scaling and response time."
+        "comparison_note": "Relevant compact hygienic temperature-transmitter comparison for TE2. It is not a modular RTD assembly like TCR6; compare the selected measuring range, sensor accuracy, process connection, insertion length, output scaling and response time.",
         "spec_sources": {
             "Accuracy": "https://www.ifm.com/gb/en/product/TA2502",
             "Response time": "https://www.ifm.com/gb/en/product/TA2502",
@@ -2723,7 +2723,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
         "source_label": "Endress+Hauser UK — Micropilot FMR20B product page",
         "evidence_status": "Official Endress+Hauser UK product page checked",
-        "comparison_note": "Functional alternative for continuous level measurement where the customer is open to non-contact radar instead of Baumer potentiometric measurement. It does not share PLP70/PLP70S's measuring principle or conductive-media behaviour; compare vessel geometry, dielectric properties, foam, build-up, nozzle and measurement range."
+        "comparison_note": "Functional alternative for continuous level measurement where the customer is open to non-contact radar instead of Baumer potentiometric measurement. It does not share PLP70/PLP70S's measuring principle or conductive-media behaviour; compare vessel geometry, dielectric properties, foam, build-up, nozzle and measurement range.",
         "spec_sources": {
             "Frequency": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
             "Accuracy": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
