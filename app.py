@@ -235,7 +235,7 @@ is_mapped = selected_competitor in [
 ]
 
 baumer_product = {**BAUMER_PRODUCTS[selected_baumer], "key": selected_baumer}
-competitor_product = COMPETITOR_PRODUCTS[selected_competitor]
+competitor_product = {**COMPETITOR_PRODUCTS[selected_competitor], "key": selected_competitor}
 
 comparison_relationship = get_comparison_relationship(baumer_product, competitor_product)
 
