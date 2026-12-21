@@ -1897,7 +1897,7 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser — Indumax CLS54D",
         "evidence_status": "Official manufacturer product page and technical information checked",
         "comparison_note": "Closest same-principle E+H comparison for AFI4. Both use inductive conductivity measurement, but CLS54D is a digital Memosens sensor and has a higher minimum recommended conductivity (100 µS/cm) than the AFI4 family's stated minimum (50 µS/cm). Compare the actual range, concentration function, temperature/pressure envelope, hygienic connection and transmitter."
-    },,
+    },
 
     "Endress+Hauser Liquicap FMI21": {
         "name": "Endress+Hauser Liquicap FMI21",
