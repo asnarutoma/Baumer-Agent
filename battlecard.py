@@ -89,6 +89,8 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
 .evidence-status { color:var(--muted); font-size:10px; margin:5px 0; }
 .comparison-note { color:#536373; font-size:11px; margin:9px 0 0; }
   .relationship-line { color:#526170; font-size:11px; margin:10px 0 0; padding:9px 11px; background:#F3F7FB; border-left:3px solid var(--baumer-blue-mid); border-radius:6px; }
+  .spec-detail { margin-top:4px; font-size:10px; color:var(--muted); }
+  .spec-detail summary { cursor:pointer; color:var(--baumer-blue); font-weight:600; }
 .footer { text-align:center; color:#82909D; font-size:10px; padding:20px 0 0; }
 .footer .baumer-name { color:var(--baumer-blue); font-weight:700; }
 @media (max-width:700px) {
@@ -305,6 +307,19 @@ def _compact_value(label: str, value: str) -> str:
     return str(value).strip()
 
 
+def _render_spec_value(label: str, value: str) -> str:
+    """Keep the visible table concise while retaining variant-specific detail."""
+    text = _compact_value(label, value)
+    if label == "Process temperature" and ";" in text:
+        headline, detail = text.split(";", 1)
+        return (
+            f'{escape(headline.strip())}'
+            f'<details class="spec-detail"><summary>variant conditions</summary>'
+            f'{escape(detail.strip())}</details>'
+        )
+    return escape(text)
+
+
 def get_comparison_relationship(product_a: dict, product_b: dict) -> str:
     """Return a pair-specific relationship without implying unreviewed equivalence."""
     pair = (product_a.get("key", ""), product_b.get("key", ""))
@@ -352,8 +367,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         b_value = _compact_value(name, specs_b[name])
         rows.append(
             f'<tr><th scope="row">{escape(name)}</th>'
-            f'<td class="baumer-col">{escape(a_value)}{_spec_source_link(product_a, name)}</td>'
-            f'<td>{escape(b_value)}{_spec_source_link(product_b, name)}</td></tr>'
+            f'<td class="baumer-col">{_render_spec_value(name, a_value)}{_spec_source_link(product_a, name)}</td>'
+            f'<td>{_render_spec_value(name, b_value)}{_spec_source_link(product_b, name)}</td></tr>'
         )
     if not rows:
         rows.append('<tr><td colspan="3">No directly comparable specifications have been captured yet.</td></tr>')
