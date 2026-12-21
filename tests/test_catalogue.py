@@ -553,6 +553,8 @@ class CatalogueTests(unittest.TestCase):
                 self.assertGreaterEqual(words, 60, f"{key} specification detail is too sparse")
                 self.assertLessEqual(words, 300, f"{key} specification detail is too verbose")
                 self.assertTrue(all(str(value).strip() for value in specs.values()))
+                missing_sources = set(specs) - set(product.get("spec_sources", {}))
+                self.assertFalse(missing_sources, f"{key} has unreferenced specifications: {sorted(missing_sources)}")
 
 
 if __name__ == "__main__":
