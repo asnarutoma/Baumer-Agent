@@ -11,8 +11,8 @@ The starter catalogue contains source-linked Baumer entries covering:
 - **Level:** CleverLevel LBFS-2, LBFI, LFFS and PL20; CombiLevel PLP70
 - **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
 - **Temperature:** CombiTemp TE2 example article
-- **Pressure:** CombiPress PBMH autoclavable and PFMN
-- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
+- **Pressure:** PBMN flush-membrane exact article, PP56 exact article, CombiPress PBMH autoclavable and PFMN
+- **Liquid analysis:** PAD20H/S bubble detector and CombiLyz AFI4 conductivity sensor\n- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
 
 These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
 
