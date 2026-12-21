@@ -488,5 +488,31 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Polyurethane", competitor["Wetted materials"])
 
 
+    def test_expanded_competitor_specs_include_current_manufacturer_values(self):
+        ta = COMPETITOR_PRODUCTS["ifm TA2502"]
+        self.assertIn("T05 <0.5 s", ta["specs"]["Response time"])
+        self.assertIn("IO-Link 1.1", ta["specs"]["Communication interface"])
+        self.assertIn("IP69K", ta["specs"]["Ingress protection"])
+
+        radar = COMPETITOR_PRODUCTS["Endress+Hauser Micropilot FMR20B"]
+        self.assertIn("±2 mm", radar["specs"]["Accuracy"])
+        self.assertIn("−1 to +3 bar", radar["specs"]["Process pressure"])
+        self.assertIn("30 m", radar["specs"]["Maximum measuring distance"])
+
+        pressure = COMPETITOR_PRODUCTS["Yokogawa EJA530E"]
+        self.assertIn("−1 to +500 bar", pressure["specs"]["Pressure measuring range"])
+        self.assertIn("90 ms", pressure["specs"]["Response time"])
+        self.assertIn("GS01C31F01-01EN.pdf", pressure["spec_sources"]["Pressure measuring range"])
+
+        flow = COMPETITOR_PRODUCTS["Siemens SITRANS FMS500"]
+        self.assertIn("DN15–DN300", flow["specs"]["Nominal diameter"])
+        self.assertIn("0–10 m/s", flow["specs"]["Flow velocity range (liquids)"])
+        self.assertIn("±0.4 %", flow["specs"]["Accuracy"])
+
+        mag = COMPETITOR_PRODUCTS["Endress+Hauser Promag W 400"]
+        self.assertIn("263000 m³/h", mag["specs"]["Flow rate range"])
+        self.assertIn("±0.5 %", mag["specs"]["Maximum measuring error"])
+
+
 if __name__ == "__main__":
     unittest.main()
