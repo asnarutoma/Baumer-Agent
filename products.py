@@ -2511,7 +2511,6 @@ COMPETITOR_PRODUCTS.update({
             "Connection method": "Single or dual element; 2-wire, 3-wire or 4-wire options",
             "Measuring current": "0.1–1.0 mA",
             "Ingress protection": "Connection-head options up to IP65; complete assembly rating depends on head and cable gland",
-            "Measuring element": "Pt100 or Pt1000",
         },
         "source_url": "https://www.wika.com/en-gb/tr10_b.WIKA",
         "source_label": "WIKA UK — TR10-B manufacturer product page and TE 60.02 datasheet",
@@ -2522,7 +2521,6 @@ COMPETITOR_PRODUCTS.update({
             "Connection method": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Measuring current": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Ingress protection": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
-            "Measuring element": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
         },
     },
     "Siemens SITRANS TS500": {
