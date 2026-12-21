@@ -54,8 +54,11 @@ Generated HTML files are saved to `output/`.
 
 - Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
 - Exact article data is labelled as exact-article data; family data is labelled as family-level data.
-- Competitor specifications are included only where a manufacturer source has been recorded.
+- Competitor specifications are included only where a manufacturer source has been recorded. Where practical, individual displayed specifications carry their own manufacturer-source link; the product-level source list remains the evidence index.
 - The main comparison aligns equivalent specification labels and shows directly comparable values. Additional manufacturer specifications retain useful one-sided data; an em dash means the cited source does not state a matching value, not that the product lacks the feature. For flow devices, distinguish flow velocity from volumetric flow and a sensor setting range from a calibrated flowmeter range.
+- The current competitor audit priority is every mapped competitor against PF20/PF20S, LBFS-2 and PP56H. Treat each candidate as unverified until its current manufacturer page or datasheet has been checked. Do not infer equivalence from the product category alone.
+- A manufacturer-published range, setting range, sensitivity range, repeatability, switch-point accuracy and measurement accuracy are separate parameters. Keep their original definitions and test conditions; do not merge them into a generic “accuracy” or “measuring range” row.
+- Product-family entries are the catalogue units. Article numbers may appear only as clearly labelled examples where they are necessary to explain a variant-specific value; they must not become separate Baumer selector entries.
 - Candidate competitor models are not automatically treated as technically equivalent. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
 - Do not quote a product configuration from a family-level entry. Confirm the complete article number and current manufacturer documentation first.
 
