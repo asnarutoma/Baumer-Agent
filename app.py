@@ -164,34 +164,32 @@ st.markdown(
 
 left_card, right_card = st.columns(2, gap="large")
 with left_card:
-    with st.container(border=True):
-        st.markdown('<div class="product-kicker">Baumer instrument</div>', unsafe_allow_html=True)
-        st.markdown(f'<div class="product-name">{baumer_product["name"]}</div>', unsafe_allow_html=True)
-        st.markdown(f'<div class="product-family">{baumer_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
-        if baumer_product.get("image"):
-            st.image(baumer_product["image"], width=145)
-        else:
-            st.caption("Product photograph not yet sourced.")
-        if baumer_product.get("image_source"):
-            st.caption(f"Image: {baumer_product['image_source']}")
-        st.markdown('<span class="mapped-chip">BAUMER PRODUCT</span>', unsafe_allow_html=True)
+    st.markdown('<div class="product-kicker">Baumer instrument</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="product-name">{baumer_product["name"]}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="product-family">{baumer_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
+    if baumer_product.get("image"):
+        st.image(baumer_product["image"], width=112)
+    else:
+        st.caption("Product photograph not yet sourced.")
+    if baumer_product.get("image_source"):
+        st.caption(f"Image: {baumer_product['image_source']}")
+    st.markdown('<span class="mapped-chip">BAUMER PRODUCT</span>', unsafe_allow_html=True)
 
 with right_card:
-    with st.container(border=True):
-        st.markdown('<div class="product-kicker">Selected competitor</div>', unsafe_allow_html=True)
-        st.markdown(f'<div class="product-name">{competitor_product["name"]}</div>', unsafe_allow_html=True)
-        st.markdown(f'<div class="product-family">{competitor_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
-        if competitor_product.get("image"):
-            st.image(competitor_product["image"], width=145)
-        else:
-            st.caption("Product photograph not yet sourced.")
-        if competitor_product.get("image_source"):
-            st.caption(f"Image: {competitor_product['image_source']}")
-        st.markdown(
-            '<span class="mapped-chip">MAPPED CANDIDATE</span>' if is_mapped
-            else '<span class="unmapped-chip">ADDITIONAL CATALOGUE OPTION</span>',
-            unsafe_allow_html=True,
-        )
+    st.markdown('<div class="product-kicker">Selected competitor</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="product-name">{competitor_product["name"]}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="product-family">{competitor_product.get("family", "Product family")}</div>', unsafe_allow_html=True)
+    if competitor_product.get("image"):
+        st.image(competitor_product["image"], width=112)
+    else:
+        st.caption("Product photograph not yet sourced.")
+    if competitor_product.get("image_source"):
+        st.caption(f"Image: {competitor_product['image_source']}")
+    st.markdown(
+        '<span class="mapped-chip">MAPPED CANDIDATE</span>' if is_mapped
+        else '<span class="unmapped-chip">ADDITIONAL CATALOGUE OPTION</span>',
+        unsafe_allow_html=True,
+    )
 
 if not is_mapped:
     st.warning(
