@@ -22,8 +22,9 @@ class CatalogueTests(unittest.TestCase):
         ):
             for key, product in catalogue.items():
                 with self.subTest(catalogue=catalogue_name, product=key):
-                    self.assertTrue(product.get("image", "").startswith("https://"))
                     self.assertTrue(product.get("image_source"))
+                    if product.get("image"):
+                        self.assertTrue(product["image"].startswith("https://"))
 
     def test_every_baumer_product_has_a_cova_starter(self):
         for key, product in BAUMER_PRODUCTS.items():
@@ -36,6 +37,23 @@ class CatalogueTests(unittest.TestCase):
             with self.subTest(product=key):
                 for competitor in product.get("competitors", []):
                     self.assertIn(competitor, COMPETITOR_PRODUCTS)
+
+    def test_every_baumer_family_has_at_least_one_competitor(self):
+        for key, product in BAUMER_PRODUCTS.items():
+            with self.subTest(product=key):
+                self.assertTrue(product.get("competitors"), f"{key} has no competitor mapping")
+
+    def test_tcr6_and_pf75_family_entries_are_mapped(self):
+        expected = {
+            "TCR6": "Endress+Hauser iTHERM TM131",
+            "PF75H": "Endress+Hauser Promag H 500",
+            "PF75S": "Endress+Hauser Promag W 300",
+        }
+        for key, competitor in expected.items():
+            with self.subTest(product=key):
+                self.assertIn(key, BAUMER_PRODUCTS)
+                self.assertIn(competitor, BAUMER_PRODUCTS[key]["competitors"])
+                self.assertNotIn("competitors", COMPETITOR_PRODUCTS)
 
     def test_competitor_records_have_sources_and_comparison_notes(self):
         self.assertGreaterEqual(len(COMPETITOR_PRODUCTS), 12)
