@@ -2469,8 +2469,8 @@ COMPETITOR_PRODUCTS.update({
         "name": "Endress+Hauser Cerabar PMP43 hygienic pressure transmitter",
         "manufacturer": "Endress+Hauser",
         "family": "Hygienic compact pressure transmitter with touch display",
-        "image": "https://bdih-download.endress.com/file/1ca3cbd0bbd6f27b24dbaabe5735c421/TI01758PEN_0425-00.pdf",
-        "image_source": "Official Endress+Hauser technical information PDF; product photograph on page 1",
+        "image": "https://www.endress.com/__image/a/9856795/k/ed297b989959ace295cf0481f005aeeeda15b4e8/ar/1-1/w/448/t/jpg/b/ffffff/n/true/fn/Cerabar_PMP43_PP_03.jpg",
+        "image_source": "Official Endress+Hauser product photograph: Cerabar_PMP43_PP_03.jpg",
         "points": [
             "Compact hygienic pressure transmitter for absolute and gauge pressure measurement in liquids and gases, including pipeline pressure and hydrostatic tank level.",
             "Integrated colour display with backlight and touch operation; guided commissioning and Heartbeat Technology.",
