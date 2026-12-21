@@ -178,7 +178,7 @@ with left_card:
         if baumer_product.get("image"):
             st.image(baumer_product["image"], width=112)
         else:
-            st.caption("Product photograph not yet sourced.")
+            st.caption("Manufacturer image not yet verified.")
         if baumer_product.get("image_source"):
             st.caption(f"Image: {baumer_product['image_source']}")
         st.markdown('<span class="mapped-chip">BAUMER PRODUCT</span>', unsafe_allow_html=True)
