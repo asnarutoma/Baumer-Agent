@@ -64,7 +64,7 @@ class CatalogueTests(unittest.TestCase):
         lbfs = BAUMER_PRODUCTS["LBFS-2"]
         self.assertIn("PEEK Natura", lbfs["specs"]["Wetted materials"])
         self.assertIn("AISI 316L", lbfs["specs"]["Wetted materials"])
-        self.assertIn("Ra ≤ 0.8 µm", lbfs["specs"]["Wetted surface finish"])
+        self.assertIn("Ra ≤ 0.8 µm", lbfs["specs"]["Wetted surface finish"])\n        self.assertEqual("−40 to +150 °C (family maximum)", lbfs["specs"]["Process temperature"])
         self.assertIn("Connection-specific continuous process limits", lbfs["specs"])
         html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("ifm LMC502"))
         self.assertIn("PEEK Natura", html)
