@@ -15,8 +15,8 @@ BAUMER_PRODUCTS = {
         "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Point-level detection using Baumer CleverLevel frequency-sweep technology.",
         "points": [
-            "Baumer lists process temperatures up to 150 °C and process pressure up to 100 bar for the LBFS-2 family.",
-            "Baumer lists 3-A and EHEDG hygiene approvals and ATEX, IECEx and CCC explosion-protection approvals for the family.",
+            "The LBFS-2 datasheet publishes connection-specific process limits: the 150 °C and 100 bar maxima are not valid for every connection or at the same time.",
+            "Hygiene and Ex approvals are configuration-dependent; verify the exact connection and order code against the current approval section.",
             "Baumer describes detection across liquid, pasty, sticky and solid media, including applications involving adherence, foam and changing media.",
         ],
         "specs": {
@@ -57,6 +57,9 @@ BAUMER_PRODUCTS = {
         "spec_sources": {
             "Measuring principle": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
             "Wetted materials": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
+            "Process temperature envelope": "https://www.profess.cz/resource/1533196441924/pci/849/852/100521/files/baumer_lbfs-2-next-generation_en_20250424_ds.pdf",
+            "Process pressure envelope": "https://www.profess.cz/resource/1533196441924/pci/849/852/100521/files/baumer_lbfs-2-next-generation_en_20250424_ds.pdf",
+            "Connection-specific continuous process limits": "https://www.profess.cz/resource/1533196441924/pci/849/852/100521/files/baumer_lbfs-2-next-generation_en_20250424_ds.pdf",
             "Wetted surface finish": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
             "Trigger modes": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
             "Media dielectric constant": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
