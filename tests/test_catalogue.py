@@ -120,9 +120,24 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"])
         self.assertIn("KROHNE OPTIFLUX 4300", BAUMER_PRODUCTS["PF75S"]["competitors"])
         self.assertIn("Yokogawa ISC40", BAUMER_PRODUCTS["PAC50S"]["competitors"])
-        self.assertIn("touchscreen", COMPETITOR_PRODUCTS[]["comparison_note"].casefold())
+        self.assertIn("touchscreen", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP43"]["comparison_note"].casefold())
         self.assertIn("not a touchscreen", COMPETITOR_PRODUCTS["ifm PI2799"]["comparison_note"].casefold())
         self.assertIn("separate", COMPETITOR_PRODUCTS["Yokogawa ISC40"]["comparison_note"].casefold())
+
+    def test_level_sensor_mappings_are_application_specific(self):
+        self.assertEqual("VEGA VEGAPOINT 24", BAUMER_PRODUCTS["LBFS-2"]["competitors"][0])
+        self.assertEqual("ifm LMH610", BAUMER_PRODUCTS["LFFS"]["competitors"][0])
+        self.assertNotEqual(
+            BAUMER_PRODUCTS["LBFS-2"]["competitors"][0],
+            BAUMER_PRODUCTS["LFFS"]["competitors"][0],
+        )
+        for key in ("PLP70", "PLP70S"):
+            self.assertNotIn("SICK LFP Inox", BAUMER_PRODUCTS[key]["competitors"])
+        self.assertIn("SICK LFP Inox", BAUMER_PRODUCTS["RR30"]["competitors"])
+        self.assertIn("free-space radar", BAUMER_PRODUCTS["RR30"]["points"][2].casefold())
+        self.assertIn("guided-wave radar", COMPETITOR_PRODUCTS["SICK LFP Inox"]["comparison_note"].casefold())
+        self.assertIn("VEGA VEGAPOINT 24", COMPETITOR_PRODUCTS)
+        self.assertIn("impedance spectroscopy", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
 
     def test_exact_baumer_lookup(self):
         self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
