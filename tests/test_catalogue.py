@@ -472,5 +472,21 @@ class CatalogueTests(unittest.TestCase):
         )
 
 
+    def test_pf75s_and_promag_comparison_aligns_shared_flowmeter_specs(self):
+        from battlecard import _comparison_specs
+        baumer = _comparison_specs(BAUMER_PRODUCTS["PF75S"])
+        competitor = _comparison_specs(COMPETITOR_PRODUCTS["Endress+Hauser Promag W 300"])
+        for label in ("Flow rate range", "Process temperature", "Process pressure",
+                      "Process connection", "Wetted materials", "Output / signal",
+                      "Communication interface"):
+            with self.subTest(label=label):
+                self.assertIn(label, baumer)
+                self.assertIn(label, competitor)
+        self.assertIn("0–4500 m³/h", baumer["Flow rate range"])
+        self.assertIn("263000 m³/h", competitor["Flow rate range"])
+        self.assertIn("PTFE", baumer["Wetted materials"])
+        self.assertIn("Polyurethane", competitor["Wetted materials"])
+
+
 if __name__ == "__main__":
     unittest.main()
