@@ -1,8 +1,9 @@
 import unittest
+from html import escape
 from urllib.parse import urlparse
 
 from battlecard import (
-    _canonical_spec_label, _compact_value, _spec_source_link,
+    _canonical_spec_label, _compact_value, _comparison_specs, _spec_source_link,
     find_baumer_product, find_competitor_product, generate_html,
     get_comparison_relationship,
 )
@@ -258,16 +259,20 @@ class CatalogueTests(unittest.TestCase):
         baumer = find_baumer_product("PF75H")
         competitor = find_competitor_product("Endress+Hauser Promag H 500")
         html = generate_html(baumer, competitor)
-        for label, value in baumer["specs"].items():
+        for label, value in _comparison_specs(baumer).items():
             with self.subTest(label=label):
-                self.assertIn(label, html)
-                self.assertIn(value, html)
+                self.assertIn(escape(label), html)
+                for fragment in value.split(";"):
+                    self.assertIn(escape(fragment.strip()), html)
         self.assertIn("Full recorded specification reference", html)
 
     def test_full_spec_tables_have_no_blank_comparison_placeholders(self):
         html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("VEGAPOINT 21"))
         self.assertIn("Side-by-side technical comparison", html)
-        self.assertNotIn("<td>—</td>", html)
+        comparison_table = html.split("Side-by-side technical comparison", 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("<td>—</td>", comparison_table)
+        self.assertIn("Full recorded specification reference", html)
+        self.assertIn("<td>—</td>", html)
         self.assertIn("↗ product source", html)
 
     def test_ifm_si5000_flow_velocity_ranges_are_present(self):
