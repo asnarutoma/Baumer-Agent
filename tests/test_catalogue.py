@@ -422,6 +422,12 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("media.baumer.com", product["image"])
         self.assertIn("Official Baumer product image", product["image_source"])
 
+    def test_lbfI_and_tcr6_use_official_baumer_product_images(self):
+        for key in ("LBFI", "TCR6"):
+            with self.subTest(product=key):
+                self.assertIn("baumer.com", BAUMER_PRODUCTS[key]["image"])
+                self.assertIn("Official Baumer", BAUMER_PRODUCTS[key]["image_source"])
+
     def test_flow_comparison_prioritises_flow_ranges_before_secondary_specs(self):
         baumer = {
             "key": "FLOW-A", "name": "Baumer flow", "family": "Flow",
