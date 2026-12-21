@@ -23,7 +23,9 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The starter catalogue contains source-linked Baumer entries covering:
+The catalogue currently contains 16 Baumer entries and 15 competitor entries. All 31 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+
+The Baumer catalogue contains source-linked entries covering:
 
 - **Level:** CleverLevel LBFS-2, LBFI, LFFS and PL20; CombiLevel PLP70
 - **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
@@ -34,7 +36,7 @@ The starter catalogue contains source-linked Baumer entries covering:
 
 These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
 
-The competitor catalogue contains 14 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21 and VEGABAR 38; ifm SI5000, LMC502 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
+The competitor catalogue contains 15 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21 and VEGABAR 38; ifm LMT104 (LMT series), LMC502, SI5000 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
 
 ## Local command-line setup
 
