@@ -516,7 +516,7 @@ class CatalogueTests(unittest.TestCase):
 
     def test_expanded_electromagnetic_competitor_specs_are_source_linked(self):
         krohne = COMPETITOR_PRODUCTS["KROHNE OPTIFLUX 4300"]
-        self.assertIn("≥1 µS/cm", krohne["specs"]["Minimum conductivity"])
+        self.assertIn("Greater than 1 µS/cm", krohne["specs"]["Minimum conductivity"])
         self.assertIn("70 %", krohne["specs"]["Maximum solids content"])
         self.assertIn("1000:1", krohne["specs"]["Turndown ratio"])
         self.assertIn("Maximum measuring error", krohne["spec_sources"])
