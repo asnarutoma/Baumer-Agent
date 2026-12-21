@@ -158,6 +158,10 @@ BAUMER_PRODUCTS = {
             "Humidity": "<98 % RH, condensing",
             "Vibration": "1.6 mm p-p (2–25 Hz); 4 g (25–100 Hz); 1 octave/min",
             "Factory settings": "Output polarity AUTO; switching logic SW1 PNP; switching range <75.3 % (DC >2); trigger level 80.4 %; range hysteresis 2.4 %; damping 0.1 s",
+            "CIP/SIP resistance": "Resistant to CIP and SIP agents. For CIP/SIP: media temperature max. 140 °C, ambient max. 60 °C, duration max. 1 h",
+            "Explosion protection": "Variant-specific: LFFS-1xx.x ATEX II 1G Ex ia IIC T5 (gas, barrier required); LFFS-2xx.x ATEX II 1D Ex ta IIIC T200 106 °C Da (dust, no barrier); LFFS-3xx.x ATEX II 3G Ex ec IIC T5 (gas Zone 2, no barrier)",
+            "ATEX supply and barrier limits": "Ex ia gas: 24–30 V DC, Li <10 µH, Ci <33 nF, barrier U <30 V DC / I <0.1 A / P <0.75 W. Ex ta dust and Ex ec gas: 12.5–30 V DC, load I <0.1 A",
+            "ATEX ambient/media temperature limits": "Ex ia variants: G 1/2 hygienic −40…+85 °C ambient / +85 °C media; BHC 3A DN38 −40…+60 °C / +95 °C or −40…+40 °C / +115 °C; 100 mm sliding −40…+85 °C / +85 °C, −40…+60 °C / +150 °C or −40…+40 °C / +175 °C; 250 mm sliding −40…+85 °C / +85 °C, −40…+60 °C / +195 °C or −40…+40 °C / +200 °C (sensor tip only in contact with media)",
             "Compliance and approvals": "EN 61326 EMC (installed in a closed metal tank); food-contact regulations (EC) 1935/2004, (EC) 2023/2006 and (EU) 10/2011; 3-A 74-07; EHEDG EL Class I; FDA 21 CFR 177.2415; WHG overfill/leakage",
             "Approvals by connection": "USP Class VI applies to the G 1/2 A hygienic variant only; 3-A and EHEDG require the appropriate mounting accessories. Approval matrix varies by connection."
         },
@@ -194,12 +198,16 @@ BAUMER_PRODUCTS = {
           "Reverse-polarity protection": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf",
           "Factory settings": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf",
           "Compliance and approvals": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf",
-          "Approvals by connection": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf"
+          "Approvals by connection": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf",
+          "CIP/SIP resistance": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf",
+          "Explosion protection": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf",
+          "ATEX supply and barrier limits": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf",
+          "ATEX ambient/media temperature limits": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf"
 },
         "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-high-temperature-applications/lffs-022-0/p/45803",
         "additional_sources": [
             {"label": "Baumer LFFS-022.0 datasheet (2024-09-16)", "url": "https://media.baumer.com/Baumer_LFFS-022.0_EN_20240916_DS.pdf"},
-            {"label": "Baumer CleverLevel LFFS operating instructions", "url": "https://media.baumer.com/Baumer_LFFS_OI_EN_20240916.pdf"}
+            {"label": "Baumer CleverLevel LFFS operating instructions", "url": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf"}
         ],
         "source_label": "Baumer GB — CleverLevel LFFS-022.0 product page and datasheet",
         "evidence_status": "Official Baumer LFFS-022.0 product page and 2024 datasheet checked; family process limits and approval applicability are explicitly connection-specific",
