@@ -38,13 +38,6 @@ BAUMER_PRODUCTS = {
         "competitors": ["IFM LK3124", "E+H Liquiphant"],
     },
     # === LEVEL: Continuous ===
-    "Radiometric": {
-        "name": "Radiometric Level Sensor", "family": "Level",
-        "part": "LBR...", "image": "",
-        "points": ["Non-contact gamma measurement", "For aggressive media", "No process contact", "Up to 20m range"],
-        "specs": {"Principle": "Gamma radiation", "Contact": "Non-contact", "Range": "Up to 20 m"},
-        "competitors": ["E+H Gammapilot", "Berthold LB 480"],
-    },
     "Ultrasonic Level": {
         "name": "Ultrasonic Level Sensor", "family": "Level",
         "part": "UM...", "image": "",
@@ -159,13 +152,6 @@ BAUMER_PRODUCTS = {
         "points": ["Ultrasonic transit-time", "Clamp-on option", "Liquids and gases", "Bidirectional"],
         "specs": {"Principle": "Ultrasonic", "Installation": "In-line or clamp-on", "Output": "4-20 mA, pulse"},
         "competitors": ["E+H Prosonic", "Krohne", "Siemens"],
-    },
-    "Vortex Flow": {
-        "name": "Vortex Flowmeter", "family": "Flow",
-        "part": "FV...", "image": "",
-        "points": ["Vortex shedding principle", "Liquids, gases, steam", "No moving parts", "Wide turndown"],
-        "specs": {"Principle": "Vortex shedding", "Media": "Liquids, gases, steam", "Output": "4-20 mA"},
-        "competitors": ["E+H Prowirl", "Siemens", "Yokogawa"],
     },
     # === FORCE ===
     "DLM20": {
