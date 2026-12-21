@@ -2021,7 +2021,7 @@ COMPETITOR_PRODUCTS = {
             "Maximum operating force": "120–200 % of nominal force, variant-dependent",
             "Breaking force": ">400 % of nominal force",
             "Nominal displacement": "0.009–0.075 mm, nominal-force-dependent",
-                    "Measuring principle": "Strain-gauge bridge force transducer; 4-wire mV/V output",
+            "Measuring principle": "Strain-gauge bridge force transducer; 4-wire mV/V output",
         },
         "source_url": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
         "source_label": "HBM datasheet — C9C",
@@ -2050,8 +2050,8 @@ COMPETITOR_PRODUCTS = {
             "Storage temperature": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
             "Maximum operating force": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
             "Breaking force": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
-            "Nominal displacement": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf"
-                    "Measuring principle": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf"
+            "Nominal displacement": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
+            "Measuring principle": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf"
         },
         "comparison_note": "Candidate 100 N force-transducer comparison for DLM20-BU.101. Compare mounting, load direction, dimensions, overload, fatigue life and signal conditioning before proposing a replacement.",
     },
