@@ -1,88 +1,60 @@
-# Baumer Product Selector Agent
+# Baumer Product Battlecard Generator
 
-An AI agent that recommends Baumer products based on application descriptions, using the official Baumer website as the source of truth.
+Generates visually appealing HTML battlecards comparing Baumer products against competitors. Open the generated HTML file in any browser.
 
 ## Features
 
-- Describe an industrial application in natural language
-- Get product recommendations from Baumer's portfolio
-- Every recommendation cites the official Baumer product page or datasheet
-- Covers core product families: level, pressure, temperature, flow, force, and encoders
+- Side-by-side product comparison with spec tables
+- Baumer blue brand styling (#003366)
+- Real product images from RS Components CDN
+- Key talking points and discovery questions
+- Concise, bullet-point format
+- No pricing, no "winner" column — just facts
 
 ## Setup
 
-### Prerequisites
-
-- Python 3.12+
-- [uv](https://docs.astral.sh/uv/) package manager
-- A Mistral API key from [Mistral Studio](https://console.mistral.ai/api-keys)
-
-### Installation
-
-1. Install dependencies:
-
-   ```bash
-   uv sync
-   ```
-
-2. Set your Mistral API key:
-
-   ```bash
-   export MISTRAL_API_KEY="your-api-key-here"
-   ```
-
-   Or create a `.env` file:
-
-   ```
-   MISTRAL_API_KEY=your-api-key-here
-   ```
-
-### Running the agent
-
-Describe your application as a command argument:
-
 ```bash
-uv run python main.py "I need to measure pressure in a hygienic food processing tank"
+uv sync
 ```
 
-Or run interactively:
+No API key required — this tool uses a local product database.
+
+## Usage
 
 ```bash
-uv run python main.py
+python battlecard.py "LBFS-2" "IFM LK3124"
+python battlecard.py "PBMN" "WIKA A-10"
 ```
 
-The agent will search Baumer's website and recommend suitable products with source citations.
+The generated HTML file is saved to `output/` — open it in any browser.
 
-## Example queries
+## Available products
 
-- "Point level detection in a chemical storage tank"
-- "Temperature monitoring for a data centre cooling circuit"
-- "Hygienic pressure measurement for pharmaceutical production"
-- "Flow switch for cooling water monitoring"
-- "Strain gauge for force measurement in a welding application"
+| Key | Product | Manufacturer |
+|-----|---------|--------------|
+| LBFS-2 | CleverLevel LBFS-2 | Baumer |
+| IFM LK3124 | IFM LK3124 | IFM |
+| PBMN | PBMN Pressure Sensor | Baumer |
+| WIKA A-10 | WIKA A-10 | WIKA |
 
-## Product families covered
+## Adding new products
 
-- **Level**: CleverLevel LBFS, LBFI, capacitive level sensors
-- **Pressure**: PBMN, PBMH, PDR, PP56, mechanical gauges
-- **Temperature**: PT20, FlexTop, head-mounted transmitters
-- **Flow**: Calorimetric flow switches, flow monitors
-- **Force**: DLM20 strain sensors, PA418 displays
-- **Encoders**: Incremental, absolute, programmable
+Edit `PRODUCTS` in `battlecard.py` to add new product data. Each product needs:
+- `name`, `part`, `manufacturer`
+- `image` (URL or empty string)
+- `points` (list of key differentiators)
+- `specs` (dict of specification name to value)
 
-## Accuracy
+## Output
 
-The agent only recommends products it can verify on Baumer's official website. Every recommendation includes a link to the source product page or configurator. If no suitable product is found, the agent says so honestly.
+Generated battlecards include:
+- Product cards with images, part numbers, and key points
+- Specification comparison table
+- Key talking points for sales conversations
+- Discovery questions for customer interviews
 
-## How it works
+## Notes
 
-The agent uses Mistral's Agents SDK with web search capabilities. When you describe an application:
-
-1. The agent analyses your requirements
-2. It searches Baumer's website for relevant product families
-3. It opens product pages to verify specifications
-4. It recommends products with source citations
-
-## Deployment
-
-To deploy this agent to Mistral Studio (managed or self-hosted), see the [Agents SDK deployment documentation](https://docs.mistral.ai/studio/agents/getting-started/deploy-it).
+- Product images are sourced from RS Components' CDN where available
+- Always verify specifications on baumer.com before quoting to customers
+- The product database is manually maintained — add new products as needed

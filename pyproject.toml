@@ -1,12 +1,9 @@
 [project]
-name = "baumer-product-selector"
+name = "baumer-battlecard-generator"
 version = "0.1.0"
-description = "AI agent for selecting Baumer products based on application descriptions"
+description = "Generate HTML battlecards comparing Baumer products against competitors"
 requires-python = ">=3.12"
-dependencies = [
-    "mistralai-agents>=1.2.1,<1.3",
-    "python-dotenv>=1.0.0",
-]
+dependencies = []
 
 [build-system]
 requires = ["hatchling"]
