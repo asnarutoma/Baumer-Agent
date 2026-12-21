@@ -2558,9 +2558,9 @@ COMPETITOR_PRODUCTS.update({
 })
 
 
-// Relationship labels are deliberately pair-specific. Unlisted mappings remain
-// candidates, not implied equivalents, until their exact application relationship
-// has been reviewed and recorded.
+# Relationship labels are deliberately pair-specific. Unlisted mappings remain
+# candidates, not implied equivalents, until their exact application relationship
+# has been reviewed and recorded.
 COMPARISON_RELATIONSHIPS = {
     ("LBFS-2", "VEGA VEGAPOINT 24"): "Functional alternative — combined capacitive/conductive sensing rather than Baumer frequency sweep.",
     ("RR30", "SICK LFP Inox"): "Different radar architecture — RR30 is free-space FMCW; LFP Inox is guided-wave radar (TDR). Not a drop-in equivalent.",
