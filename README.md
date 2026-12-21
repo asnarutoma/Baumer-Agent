@@ -16,7 +16,7 @@ The starter catalogue contains source-linked Baumer entries covering:
 
 These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
 
-The initial competitor catalogue includes two source-linked point-level comparison candidates: Endress+Hauser Liquiphant FTL31 and VEGA VEGAPOINT 21. These are candidates for application-specific comparison, not blanket equivalents. Other product families are intentionally not assigned competitor models until the exact competitor model and supporting manufacturer data have been checked.
+The initial competitor catalogue includes source-linked comparison candidates: Endress+Hauser Liquiphant FTL31, VEGA VEGAPOINT 21, ifm SI5000, WIKA TR21-A and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. The database includes explicit caveats where the competitor measures a different variable or uses a different principle. Other product families are intentionally not assigned competitor models until the exact competitor model and supporting manufacturer data have been checked.
 
 ## Setup
 
