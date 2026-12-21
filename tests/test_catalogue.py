@@ -50,13 +50,21 @@ class CatalogueTests(unittest.TestCase):
     def test_competitor_lookup(self):
         self.assertEqual(find_competitor_product("VEGAPOINT 21")["name"], "VEGA VEGAPOINT 21")
 
+
+    def test_comparison_normalises_equivalent_specification_labels(self):
+        from battlecard import _comparison_specs
+        baumer = {"family": "Temperature", "specs": {"Process temperature": "−50 to +125 °C"}}
+        competitor = {"family": "Temperature", "specs": {"Temperature range": "−30 to +250 °C"}}
+        self.assertIn("Process / medium temperature", _comparison_specs(baumer))
+        self.assertIn("Process / medium temperature", _comparison_specs(competitor))
+
     def test_generated_battlecard_shows_sources_and_unknown_values(self):
         baumer = find_baumer_product("LBFS-2")
         competitor = find_competitor_product("VEGAPOINT 21")
         html = generate_html(baumer, competitor)
         self.assertIn(baumer["source_url"], html)
         self.assertIn(competitor["source_url"], html)
-        self.assertIn("Not listed in database", html)
+        self.assertIn("Not specified in cited source", html)
         self.assertIn("Evidence check", html)
         self.assertIn("comparison-note", html)
 
