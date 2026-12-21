@@ -1,7 +1,11 @@
 import unittest
 from urllib.parse import urlparse
 
-from battlecard import (\n    _canonical_spec_label, _compact_value, _spec_source_link,\n    find_baumer_product, find_competitor_product, generate_html,\n    get_comparison_relationship,\n)
+from battlecard import (
+    _canonical_spec_label, _compact_value, _spec_source_link,
+    find_baumer_product, find_competitor_product, generate_html,
+    get_comparison_relationship,
+)
 from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS
 
 
