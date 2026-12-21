@@ -25,6 +25,12 @@ class CatalogueTests(unittest.TestCase):
                     self.assertTrue(product.get("image", "").startswith("https://"))
                     self.assertTrue(product.get("image_source"))
 
+    def test_every_baumer_product_has_a_cova_starter(self):
+        for key, product in BAUMER_PRODUCTS.items():
+            with self.subTest(product=key):
+                self.assertTrue(product.get("cova_starter"))
+                self.assertTrue(product["cova_starter"].endswith("?"))
+
     def test_competitor_mappings_resolve(self):
         for key, product in BAUMER_PRODUCTS.items():
             with self.subTest(product=key):
@@ -66,6 +72,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn(competitor["source_url"], html)
         self.assertIn("Additional manufacturer specifications", html)
         self.assertIn("Evidence check", html)
+        self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
 
 
