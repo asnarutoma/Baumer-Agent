@@ -1589,7 +1589,15 @@ COMPETITOR_PRODUCTS = {
             "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
             "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
             "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
-            "Surface roughness": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33"
+            "Surface roughness": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Application": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Process connections": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Supply / communication": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Protection / cleaning": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
+            "Approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33"
         },
         "comparison_note": "A strong hygienic point-level competitor candidate for CleverLevel. Its vibronic principle is deliberately insensitive to many media-property changes, while CleverLevel uses frequency sweep and can target sticky, pasty and solid media. Compare the actual medium, build-up behaviour, density, CIP/SIP regime, hygienic approvals, connection and switching delay.",
     },
@@ -1627,7 +1635,15 @@ COMPETITOR_PRODUCTS = {
             "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
-            "Hygienic approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H"
+            "Hygienic approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Application": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Process connections": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Supply / communication": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Safety approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Hazardous-area approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Surface finish": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H"
         },
         "comparison_note": "High-end competitor candidate where hygienic design, high pressure, hazardous-area certification or SIL are decisive. It is a vibronic point-level device, not a like-for-like replacement for every CleverLevel application. Confirm the selected electronics, connection and certificates.",
     },
@@ -1677,7 +1693,15 @@ COMPETITOR_PRODUCTS = {
             "Response time": "https://www.ifm.com/gb/en/product/LMH610",
             "Wetted materials": "https://www.ifm.com/gb/en/product/LMH610",
             "Wetted surface finish": "https://www.ifm.com/gb/en/product/LMH610",
-            "Ingress protection": "https://www.ifm.com/gb/en/product/LMH610"
+            "Ingress protection": "https://www.ifm.com/gb/en/product/LMH610",
+            "Application": "https://www.ifm.com/gb/en/product/LMH610",
+            "Probe length": "https://www.ifm.com/gb/en/product/LMH610",
+            "Process connection": "https://www.ifm.com/gb/en/product/LMH610",
+            "Temperature drift": "https://www.ifm.com/gb/en/product/LMH610",
+            "Ambient temperature": "https://www.ifm.com/gb/en/product/LMH610",
+            "Electrical connection": "https://www.ifm.com/gb/en/product/LMH610",
+            "Housing": "https://www.ifm.com/gb/en/product/LMH610",
+            "Approvals": "https://www.ifm.com/gb/en/product/LMH610"
         },
         "comparison_note": "Relevant functional alternative to Baumer CleverLevel for high-temperature point-level detection. LMH610 is capacitive, not impedance spectroscopy; its ceramic probe, temperature process value and IO-Link differ from Baumer frequency-sweep sensing. Select the correct sealing kit before using the headline +250 °C limit.",
     },
@@ -1717,7 +1741,11 @@ COMPETITOR_PRODUCTS = {
             "Process connections": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
             "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
-            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28"
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Seal materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Approvals": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28",
+            "Display / setup": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-28"
         },
         "comparison_note": "Relevant compact pressure alternative for PBMN and PP56 applications, especially where IO-Link or hygienic adapters are requested. Verify pressure type, accuracy definition, measuring range, wetted materials, output and exact hygienic connection before treating it as equivalent.",
     },
@@ -1753,7 +1781,14 @@ COMPETITOR_PRODUCTS = {
             "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
             "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
             "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
-            "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31"
+            "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Application": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Process connection": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Surface roughness": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Supply voltage": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Communication": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
+            "Approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31"
         },
         "comparison_note": "Candidate point-level alternative. Different measuring principle from CleverLevel; suitability depends on media, build-up, density, hygiene and process conditions.",
         "image": "https://image.made-in-china.com/2f0j00JKkqVmEWlQcC/New-Original-Endress-Hauser-Tuning-Fork-Level-Switch-Ftl31-AA4u2aawbj-11u4-1102-Ftl20-Ftl260-0020.webp",
@@ -1797,7 +1832,18 @@ COMPETITOR_PRODUCTS = {
             "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
             "Output": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
             "Protection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
-            "Media dielectric constant": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21"
+            "Media dielectric constant": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Application": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Hygiene approvals": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Process connection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Seal materials": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Supply voltage / outputs": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Switching time": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Maximum load current": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Display / setup": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21",
+            "Approvals": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-21"
         },
         "comparison_note": "Candidate point-level alternative for water-based liquids. Different measuring principle from CleverLevel; do not assume equivalent performance on sticky, pasty or changing media.",
     },
@@ -1866,7 +1912,22 @@ COMPETITOR_PRODUCTS = {
             "Wetted materials": "https://www.ifm.com/gb/en/product/SI5000",
             "Ingress protection": "https://www.ifm.com/gb/en/product/SI5000",
             "Ambient temperature": "https://www.ifm.com/gb/en/product/SI5000",
-            "Electrical connection": "https://www.ifm.com/gb/en/product/SI5000"
+            "Electrical connection": "https://www.ifm.com/gb/en/product/SI5000",
+            "Temperature gradient": "https://www.ifm.com/gb/en/product/SI5000",
+            "Switch-point setting": "https://www.ifm.com/gb/en/product/SI5000",
+            "Current consumption": "https://www.ifm.com/gb/en/product/SI5000",
+            "Output / signal": "https://www.ifm.com/gb/en/product/SI5000",
+            "Maximum switching-output voltage drop": "https://www.ifm.com/gb/en/product/SI5000",
+            "Short-circuit protection": "https://www.ifm.com/gb/en/product/SI5000",
+            "Overload protection": "https://www.ifm.com/gb/en/product/SI5000",
+            "Power-on delay": "https://www.ifm.com/gb/en/product/SI5000",
+            "Probe length": "https://www.ifm.com/gb/en/product/SI5000",
+            "Probe diameter": "https://www.ifm.com/gb/en/product/SI5000",
+            "Storage temperature": "https://www.ifm.com/gb/en/product/SI5000",
+            "Housing dimensions": "https://www.ifm.com/gb/en/product/SI5000",
+            "Vibration resistance": "https://www.ifm.com/gb/en/product/SI5000",
+            "Shock resistance": "https://www.ifm.com/gb/en/product/SI5000",
+            "MTTF": "https://www.ifm.com/gb/en/product/SI5000"
         },
         "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy.",
         "image": "https://media.automation24.com/Artikelbilder/Shop800px/100589_1.jpg",
@@ -2040,7 +2101,21 @@ COMPETITOR_PRODUCTS = {
             "Communication": "https://www.ifm.com/gb/en/product/LMT104",
             "Response time": "https://www.ifm.com/gb/en/product/LMT104",
             "Protection": "https://www.ifm.com/gb/en/product/LMT104",
-            "Wetted materials": "https://www.ifm.com/gb/en/product/LMT104"
+            "Wetted materials": "https://www.ifm.com/gb/en/product/LMT104",
+            "Application": "https://www.ifm.com/gb/en/product/LMT104",
+            "Process connection": "https://www.ifm.com/gb/en/product/LMT104",
+            "Short-time medium temperature": "https://www.ifm.com/gb/en/product/LMT104",
+            "Current consumption": "https://www.ifm.com/gb/en/product/LMT104",
+            "Outputs": "https://www.ifm.com/gb/en/product/LMT104",
+            "Output technology": "https://www.ifm.com/gb/en/product/LMT104",
+            "Wetted surface finish": "https://www.ifm.com/gb/en/product/LMT104",
+            "Ambient temperature": "https://www.ifm.com/gb/en/product/LMT104",
+            "Electrical connection": "https://www.ifm.com/gb/en/product/LMT104",
+            "Dimensions": "https://www.ifm.com/gb/en/product/LMT104",
+            "Approvals": "https://www.ifm.com/gb/en/product/LMT104",
+            "Factory setting": "https://www.ifm.com/gb/en/product/LMT104",
+            "Additional LMT variants": "https://www.ifm.com/gb/en/product/LMT104",
+            "LMT family variants": "https://www.ifm.com/gb/en/product/LMT104"
         },
         "comparison_note": "Highly relevant hygienic point-level alternative to CleverLevel in food, beverage and life-science process applications. It uses capacitive technology rather than Baumer frequency sweep. Compare exact medium, residue/foam behaviour, switching delay, process connection, insertion length, temperature derating and approval scope. The 3-A/EHEDG/FDA claims must be verified against the exact ordered variant.",
         "image": "https://media.automation24.com/Artikelbilder/Shop800px/101609_2.jpg",
@@ -2091,7 +2166,20 @@ COMPETITOR_PRODUCTS = {
             "Communication": "https://www.ifm.com/gb/en/product/LMC502",
             "Protection": "https://www.ifm.com/gb/en/product/LMC502",
             "Wetted materials": "https://www.ifm.com/gb/en/product/LMC502",
-            "Wetted surface finish": "https://www.ifm.com/gb/en/product/LMC502"
+            "Wetted surface finish": "https://www.ifm.com/gb/en/product/LMC502",
+            "Measuring principle": "https://www.ifm.com/gb/en/product/LMC502",
+            "Application": "https://www.ifm.com/gb/en/product/LMC502",
+            "Features": "https://www.ifm.com/gb/en/product/LMC502",
+            "Model": "https://www.ifm.com/gb/en/product/LMC502",
+            "Order designation": "https://www.ifm.com/gb/en/product/LMC502",
+            "Process connection": "https://www.ifm.com/gb/en/product/LMC502",
+            "Probe length": "https://www.ifm.com/gb/en/product/LMC502",
+            "Current consumption": "https://www.ifm.com/gb/en/product/LMC502",
+            "Output technology": "https://www.ifm.com/gb/en/product/LMC502",
+            "Output current": "https://www.ifm.com/gb/en/product/LMC502",
+            "Ambient temperature": "https://www.ifm.com/gb/en/product/LMC502",
+            "Electrical connection": "https://www.ifm.com/gb/en/product/LMC502",
+            "Dimensions / weight": "https://www.ifm.com/gb/en/product/LMC502"
         },
         "comparison_note": "Relevant competitor candidate for CleverLevel point-level discussions. Different sensing technology; validate medium, foam, build-up, conductivity/dielectric behaviour and process connection in the actual application.",
     },
@@ -2241,7 +2329,14 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Outputs": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "Protection": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
-            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38"
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Function": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Connections": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Measuring cell": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Seal materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Output options": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
+            "Display": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38"
         },
         "comparison_note": "Candidate compact pressure instrument for PBMN/PP56 discussions. Confirm pressure type, measuring range, accuracy definition, output, hygienic connection and temperature limits against the exact variant.",
         "image": "https://antletstech.com/cdn/shop/files/VEGA_VEGABAR_38_Pressure_sensor_with_switching_functionAedbfdb5ffd424fabb4c332b3eb32b0c04_1024x1024.webp?v=1730282037",
@@ -2336,7 +2431,14 @@ COMPETITOR_PRODUCTS = {
             "Long-term stability": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
             "Maximum overpressure": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
             "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
-            "Outputs": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B"
+            "Outputs": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Measuring task": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Device type": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Media": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Communication": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B",
+            "Operation": "https://www.uk.endress.com/en/field-instruments-overview/pressure/Absolute-gauge-Ceraphant-PTP31B"
         },
         "comparison_note": "Useful when the competitor is quoting a pressure switch or threshold function. Do not compare as like-for-like with PBMN/PP56 analogue transmitter applications unless the selected variant provides the required continuous output.",
         "image": "https://www.quicktimeonline.com/assets/images/products/endress-hauser-ptp31b.jpg",
@@ -2554,7 +2656,16 @@ COMPETITOR_PRODUCTS = {
         "spec_sources": {
             "Sensor element options": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
             "Transmitter options": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
-            "Thermowell / protection tube": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131"
+            "Thermowell / protection tube": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Measuring principle": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Temperature range": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Accuracy": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Response time": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Maximum process pressure": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Maximum immersion length": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Process connection": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Transmitter": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Approvals": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131"
         },
         "comparison_note": "Closest industrial RTD/protection-tube comparison to TCR6, not a drop-in equivalent. Both are configurable RTD assemblies, but TM131 also offers thermocouples and a broader modular protection-tube/thermowell architecture. Compare the exact insert, sensor diameter, process connection, transmitter, response time and hazardous-area approval.",
         "image": "https://www.fr.endress.com/__image/a/10131987/ar/1-1/w/512/t/jpg/b/ffffff/n/true/fn/TM131%20DIN%20threaded%20lagging%20TA30A.jpg",
@@ -2646,7 +2757,18 @@ COMPETITOR_PRODUCTS = {
         "spec_sources": {
             "Flow velocity range (liquids)": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
             "Ingress protection": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
-            "Application limits": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b"
+            "Application limits": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Measuring range": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Medium conductivity": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Maximum measuring error": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Maximum process pressure": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Liner": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Electrodes": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Process connection": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Outputs": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Communication": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b"
         },
         "comparison_note": "Direct electromagnetic-flow competitor for PF75S in industrial liquid services, especially water and wastewater. Promag W 300 covers a much larger DN range; compare the actual line size, liner, electrode material, temperature, pressure class, accuracy option and transmitter I/O rather than comparing family maximum flow figures."
     },
@@ -2684,7 +2806,18 @@ COMPETITOR_PRODUCTS = {
             "Optical wavelength": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
             "Window material": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
             "Lamp": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
-            "Transmitter / cable": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf"
+            "Transmitter / cable": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Measuring principle": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Application": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "System architecture": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Optical path lengths": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Line size": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Output": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Process connections": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Maximum process pressure": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Process temperature": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Wetted materials": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Cleaning": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf"
         },
         "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor.",
         "image": "https://i.machineryhost.com/81c8727c62e800be708dbf37c4695dff/bb4b3e72f9aa24d80840c75313767788/large-used-endress-hauser-ousaf-13-a0-a-bubble-detection-sensor-w-wedgewood-sensor.jpg",
@@ -2724,7 +2857,16 @@ COMPETITOR_PRODUCTS = {
             "Temperature measurement": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
             "Temperature response time": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
             "Sensor dimensions": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
-            "Wetted materials": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e"
+            "Wetted materials": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Measuring principle": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Measuring range": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Maximum measuring error": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Conductivity response time": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Process temperature": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Process pressure": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Communication": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Application": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Hygiene approvals": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e"
         },
         "comparison_note": "Functional alternative only, not a same-principle equivalent. CLS82E uses contacting four-electrode conductive measurement, whereas PAC50S uses inductive measurement. The published conductivity ranges overlap at the low end, but compare the actual medium, fouling risk, conductivity range, installation, temperature/pressure limits and transmitter architecture before treating them as alternatives."
     },
@@ -2765,7 +2907,18 @@ COMPETITOR_PRODUCTS = {
             "Temperature element": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
             "Ingress protection": "https://bdih-download.endress.com/file/005056A5E3831EDBB8F5C58988C38EEB/LR21224778TA-02_E%2BH_CLD18_2021-06-24.pdf",
             "Wetted materials": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
-            "Hygienic surface finish": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d"
+            "Hygienic surface finish": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Measuring principle": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Measuring range": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Maximum measuring error": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Repeatability": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Conductivity response time": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Process temperature": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Process pressure": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Wetted material": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Wetted surface roughness": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Communication": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Hygiene approvals": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d"
         },
         "comparison_note": "Closest same-principle E+H comparison for AFI4. Both use inductive conductivity measurement, but CLS54D is a digital Memosens sensor and has a higher minimum recommended conductivity (100 µS/cm) than the AFI4 family's stated minimum (50 µS/cm). Compare the actual range, concentration function, temperature/pressure envelope, hygienic connection and transmitter."
     },
@@ -2864,7 +3017,17 @@ COMPETITOR_PRODUCTS = {
             "Supply voltage": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
             "Output / communication": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
             "Ambient temperature": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
-            "Functional safety": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016"
+            "Functional safety": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Application": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Measuring range": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Process temperature": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Process pressure": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Probe insulation": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Process connection": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Output / signal": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+            "Protection": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63"
         },
         "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications.",
         "image": "https://img.directindustry.fr/images_di/photo-g/14882-15488579.jpg",
@@ -2915,7 +3078,17 @@ COMPETITOR_PRODUCTS.update({
             "Response time": "https://media.ifm.com/dam/ec087da5-dddd-428e-b479-98b35135e2f0/Original/PI2799-01_EN-GB.pdf",
             "Ingress protection": "https://www.ifm.com/gb/en/product/PI2799",
             "Ambient temperature": "https://www.ifm.com/gb/en/product/PI2799",
-            "Wetted surface finish": "https://www.ifm.com/gb/en/product/PI2799"
+            "Wetted surface finish": "https://www.ifm.com/gb/en/product/PI2799",
+            "Measuring principle": "https://www.ifm.com/gb/en/product/PI2799",
+            "Measuring range": "https://www.ifm.com/gb/en/product/PI2799",
+            "Display": "https://www.ifm.com/gb/en/product/PI2799",
+            "Process connection": "https://www.ifm.com/gb/en/product/PI2799",
+            "Process temperature": "https://www.ifm.com/gb/en/product/PI2799",
+            "Pressure rating": "https://www.ifm.com/gb/en/product/PI2799",
+            "Outputs": "https://www.ifm.com/gb/en/product/PI2799",
+            "Communication": "https://www.ifm.com/gb/en/product/PI2799",
+            "Wetted materials": "https://www.ifm.com/gb/en/product/PI2799",
+            "Pressure type": "https://www.ifm.com/gb/en/product/PI2799"
         },
         "comparison_note": "Closer functional match to PFMN/PBMN than a basic compact pressure transmitter because PI2799 combines a flush hygienic installation, local display and configurable outputs. It is not a touchscreen, and the cited PI2799 article is limited to −1…+1 bar; compare the actual pressure range, connection, accuracy and temperature before treating it as a candidate."
     },
@@ -2952,7 +3125,15 @@ COMPETITOR_PRODUCTS.update({
             "Power supply": "https://shop.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Output / communication": "https://shop.wika.com/en-gb/upt_20_upt_21.WIKA",
             "Display": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
-            "Ingress protection": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf"
+            "Ingress protection": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
+            "Measuring principle": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Measuring range": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Accuracy": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Turndown": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Process connection": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Process temperature": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Wetted material / seals": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Pressure type": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA"
         },
         "comparison_note": "Primary PBMN candidate: UPT-21 shares the flush-diaphragm pressure-transmitter architecture and offers hygienic G 1 connections. Its range can extend beyond PBMN's 400 bar family maximum, but compare the selected range, seal, process temperature and accuracy. The optional LCD is not a touchscreen."
     },
@@ -2999,6 +3180,9 @@ COMPETITOR_PRODUCTS.update({
             "Damping": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
             "Safety approval": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
             "Display": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
+            "Measuring principle": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/",
+            "Pressure type": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/",
+            "Output / communication": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/"
         },
     },
     "VEGA VEGABAR 82": {
@@ -3041,6 +3225,10 @@ COMPETITOR_PRODUCTS.update({
             "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
             "Process connection": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
             "Seal material": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
+            "Application": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
+            "Measuring cell feature": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
+            "System capability": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82"
         },
     },
     "Siemens SITRANS P320/P420": {
@@ -3089,7 +3277,11 @@ COMPETITOR_PRODUCTS.update({
             "Safety integrity": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/",
             "Diagnostics": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/",
             "Data logging": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/",
-            "Approvals": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/"
+            "Approvals": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/",
+            "Measuring principle": "https://cache.industry.siemens.com/dl/files/271/109955271/att_1267094/v2/A5E50228627en_P320P420_PAFF_OI_en-US.pdf",
+            "Pressure types": "https://cache.industry.siemens.com/dl/files/271/109955271/att_1267094/v2/A5E50228627en_P320P420_PAFF_OI_en-US.pdf",
+            "Display / operation": "https://cache.industry.siemens.com/dl/files/271/109955271/att_1267094/v2/A5E50228627en_P320P420_PAFF_OI_en-US.pdf",
+            "Application limits": "https://cache.industry.siemens.com/dl/files/271/109955271/att_1267094/v2/A5E50228627en_P320P420_PAFF_OI_en-US.pdf"
         }
     },
     "ifm SA5000": {
@@ -3141,7 +3333,16 @@ COMPETITOR_PRODUCTS.update({
             "Output / signal": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
             "Communication interface": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
             "Wetted materials": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
-            "Process connection": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf"
+            "Process connection": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Measuring principle": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Media": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Process temperature": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Ingress protection": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Ambient temperature": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Display / operation": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Electrical connection": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Mechanical dimensions": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf",
+            "Approvals": "https://media.ifm.com/dam/8042f5be-06c6-4205-8821-c1777a743e59/Original/SA5000-01_EN-US.pdf"
         }
     },
     "KROHNE OPTIFLUX 1050": {
@@ -3185,7 +3386,13 @@ COMPETITOR_PRODUCTS.update({
             "Process pressure": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
             "Liner material": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
             "Output / signal": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
-            "Communication interface": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050"
+            "Communication interface": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Measuring principle": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Application": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Process connection": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Design": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Diagnostics": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+            "Ingress protection": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050"
         }
     },
     "KROHNE OPTIFLUX 4300": {
@@ -3232,6 +3439,12 @@ COMPETITOR_PRODUCTS.update({
             "Diagnostics": "https://www.krohne.com/en-es/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
             "Approvals": "https://www.krohne.com/en-es/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
             "Design": "https://www.krohne.com/en-es/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Measuring principle": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Nominal diameter": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Process temperature": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Accuracy": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Liner / electrodes": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+            "Outputs / communication": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300"
         },
     },
     "Siemens SITRANS FMS500": {
@@ -3274,6 +3487,10 @@ COMPETITOR_PRODUCTS.update({
             "Wetted materials": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
             "Sensor tube material": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
             "System architecture": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
+            "Measuring principle": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
+            "Application": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
+            "Key capability": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
+            "Liner / approvals": "https://www.siemens.com/en-gb/products/sitrans/fms500/"
         },
     },
     "ABB ProcessMaster FEP300": {
@@ -3318,7 +3535,14 @@ COMPETITOR_PRODUCTS.update({
             "Liner material": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
             "Electrode materials": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
             "Output / signal": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
-            "Communication interface": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf"
+            "Communication interface": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Measuring principle": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Process connection": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Power supply": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Ingress protection": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Explosion protection": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Transmitter": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
+            "Application": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf"
         }
     },
     "Yokogawa ADMAG AXG": {
@@ -3380,7 +3604,13 @@ COMPETITOR_PRODUCTS.update({
             "Power supply": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Ingress protection": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Functional safety": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
-            "Explosion protection": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
+            "Explosion protection": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Measuring principle": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Application": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Construction": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Diagnostics": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Verification": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
+            "Wetted materials": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
         }
     },
 
@@ -3421,6 +3651,11 @@ COMPETITOR_PRODUCTS.update({
             "Process pressure": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
             "Wetted materials": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
             "Ingress protection": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+            "Application": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+            "Display / operation": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+            "Outputs": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+            "Digital communication": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c"
         },
     },
     "WIKA TR10-B": {
@@ -3463,6 +3698,12 @@ COMPETITOR_PRODUCTS.update({
             "Temperature range": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Measuring insert": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Connection head": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
+            "Measuring principle": "https://www.wika.com/en-gb/tr10_b.WIKA",
+            "Sensor element": "https://www.wika.com/en-gb/tr10_b.WIKA",
+            "Sensor range": "https://www.wika.com/en-gb/tr10_b.WIKA",
+            "Installation": "https://www.wika.com/en-gb/tr10_b.WIKA",
+            "Transmitter": "https://www.wika.com/en-gb/tr10_b.WIKA",
+            "Approvals": "https://www.wika.com/en-gb/tr10_b.WIKA"
         },
     },
     "Siemens SITRANS TS500": {
@@ -3510,6 +3751,11 @@ COMPETITOR_PRODUCTS.update({
             "Transmitter options": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
             "Maintenance": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
             "Hazardous-area approvals": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+            "Measuring principle": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+            "Pt100 range": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+            "Thermocouple range": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+            "Output": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+            "Display": "https://www.siemens.com/en-gb/products/sitrans/ts500/"
         },
     },
     "ifm TA2502": {
@@ -3558,6 +3804,12 @@ COMPETITOR_PRODUCTS.update({
             "Probe length": "https://www.ifm.com/gb/en/product/TA2502",
             "Probe diameter": "https://www.ifm.com/gb/en/product/TA2502",
             "Electrical connection": "https://www.ifm.com/gb/en/product/TA2502",
+            "Measuring principle": "https://www.ifm.com/gb/en/product/TA2502",
+            "Measuring range": "https://www.ifm.com/gb/en/product/TA2502",
+            "Process connection": "https://www.ifm.com/gb/en/product/TA2502",
+            "Output": "https://www.ifm.com/gb/en/product/TA2502",
+            "Application": "https://www.ifm.com/gb/en/product/TA2502",
+            "Factory setting": "https://www.ifm.com/gb/en/product/TA2502"
         },
     },
     "Endress+Hauser Liquiphant FTL51B": {
@@ -3603,7 +3855,13 @@ COMPETITOR_PRODUCTS.update({
             "Output / signal": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
             "Communication interface": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
             "Safety integrity": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
-            "Hazardous-area approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B"
+            "Hazardous-area approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Application": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Diagnostics": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Other approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+            "Installation": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B"
         }
     },
     "VEGA VEGASWING 63": {
@@ -3653,7 +3911,14 @@ COMPETITOR_PRODUCTS.update({
             "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/switching/vibration/vegaswing-63",
             "Output / signal": "https://www.vega.com/en-uk/products/product-catalog/switching/vibration/vegaswing-63",
             "Supply voltage": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
-            "Ingress protection": "https://www.vega.com/en-uk/products/product-catalog/switching/vibration/vegaswing-63"
+            "Ingress protection": "https://www.vega.com/en-uk/products/product-catalog/switching/vibration/vegaswing-63",
+            "Measuring principle": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Application": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Switching delay": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Ambient temperature": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Approvals": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Hygienic approvals": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019",
+            "Overfill protection": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4081&documentGroupId=34667&fileExtension=pdf&languageId=2&version=06-06-2019"
         }
     },
     "VEGA VEGAPOINT 24": {
@@ -3692,7 +3957,17 @@ COMPETITOR_PRODUCTS.update({
             "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
             "Output / communication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
             "Process connection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
-            "Housing / indication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24"
+            "Housing / indication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Measuring principle": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Application": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Process temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Process pressure": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Wetted materials": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Process connections": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Output": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Protection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Adjustment / indication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Approvals": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24"
         },
         "comparison_note": "Best current VEGA candidate for LBFS-2 where the process involves sticky or adhesive liquids and a compact flush-mounted point switch. It is not a same-principle replacement: VEGAPOINT 24 combines capacitive and conductive sensing, while LBFS-2 uses CleverLevel frequency sweep. The VEGAPOINT 24 is rated to 115 °C, below the LBFS-2 family maximum, and its published application focus is adhesive/pasty media rather than the full LBFS range including dry solids."
     },
@@ -3744,6 +4019,12 @@ COMPETITOR_PRODUCTS.update({
             "Ingress protection": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
             "Maximum measuring distance": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
             "Approvals": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Measurement type": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Measuring range": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Media": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Applications": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+            "Commissioning / communication": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B"
         },
     },
     "Yokogawa ISC40": {
@@ -3787,7 +4068,11 @@ COMPETITOR_PRODUCTS.update({
             "Maximum process flow": "https://web-material3.yokogawa.com/GS12D06B01-01E_072.pdf",
             "Wetted materials": "https://web-material3.yokogawa.com/ISC40_GS_21.pdf",
             "Temperature element": "https://web-material3.yokogawa.com/GS12D06B01-01E_072.pdf",
-            "Compatible electronics": "https://web-material3.yokogawa.com/GS12D06B01-01E_072.pdf"
+            "Compatible electronics": "https://web-material3.yokogawa.com/GS12D06B01-01E_072.pdf",
+            "Measuring principle": "https://web-material3.yokogawa.com/ISC40_GS_21.pdf",
+            "System architecture": "https://web-material3.yokogawa.com/ISC40_GS_21.pdf",
+            "Installation": "https://web-material3.yokogawa.com/ISC40_GS_21.pdf",
+            "Application": "https://web-material3.yokogawa.com/ISC40_GS_21.pdf"
         }
     },
     "Siemens SITRANS FM100": {
@@ -3841,7 +4126,14 @@ COMPETITOR_PRODUCTS.update({
             "Supply voltage": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
             "Output / signal": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
             "Communication interface": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
-            "Wetted materials": "https://www.siemens.com/en-gb/products/sitrans/fm100/"
+            "Wetted materials": "https://www.siemens.com/en-gb/products/sitrans/fm100/",
+            "Measuring principle": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Media": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Ingress protection": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Display / operation": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Installation": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Ambient temperature": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Mechanical resistance": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf"
         }
     },
     "Endress+Hauser Smartec CLD18": {
@@ -3882,7 +4174,17 @@ COMPETITOR_PRODUCTS.update({
             "Power supply": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
             "Accuracy": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
             "Repeatability": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
-            "Ingress protection": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18"
+            "Ingress protection": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Measuring principle": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Measuring range": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Process temperature": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Process pressure": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Temperature sensor": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Response time": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Outputs / communication": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Wetted material": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Hygienic approvals": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Application": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18"
         },
         "comparison_note": "Primary PAC50S functional comparison: both are compact integrated inductive conductivity systems for hygienic process monitoring. CLD18 has the same broad sensing principle and integrated transmitter architecture, but its 200 µS/cm lower limit is far above PAC50S's 1 µS/cm; its standard process-temperature limit is also lower. Check the actual medium, concentration curve, process fitting and IO-Link option."
     },
@@ -3930,7 +4232,17 @@ COMPETITOR_PRODUCTS.update({
             "Long-term stability": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Supply voltage": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
             "Ambient temperature": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
-            "Vacuum resistance": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43"
+            "Vacuum resistance": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Measuring principle": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Measuring range": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Accuracy": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Display / operation": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Process temperature": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Process membrane": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Process connections": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Outputs / communication": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Ingress protection": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Hygienic approvals": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43"
         },
         "comparison_note": "Strongest mainstream Endress+Hauser comparison for Baumer PFMN: both combine a compact hygienic pressure transmitter, metal flush membrane, integrated touch display and CIP/SIP-oriented design. Important differences: PMP43's measuring cell range is 400 mbar…100 bar (not PFMN's up to 400 bar); its process connection, accuracy class, process temperature and output options depend on configuration. The PMP43 is a strong functional/application equivalent, not a universal drop-in replacement."
     }
