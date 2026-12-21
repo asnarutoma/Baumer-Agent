@@ -451,5 +451,26 @@ class CatalogueTests(unittest.TestCase):
         self.assertLess(comparison.index("Flow velocity range (liquids)"), comparison.index("Process temperature"))
 
 
+    def test_pf75_family_specs_include_datasheet_operating_and_io_details(self):
+        pf75h = BAUMER_PRODUCTS["PF75H"]
+        self.assertIn("−1 to +16 bar", pf75h["specs"]["Process pressure"])
+        self.assertIn("−20 to +150 °C", pf75h["specs"]["Process temperature"])
+        self.assertIn("≤200 ms", pf75h["specs"]["Sampling interval"])
+        self.assertIn("4–20 mA", pf75h["specs"]["Analogue output"])
+        self.assertIn("documented configuration", pf75h["evidence_status"].casefold())
+        self.assertIn("Process pressure", pf75h["spec_sources"])
+
+        pf75s = BAUMER_PRODUCTS["PF75S"]
+        self.assertIn("−20 to +100 °C", pf75s["specs"]["Process temperature"])
+        self.assertIn("PN16–PN40", pf75s["specs"]["Process pressure"])
+        self.assertIn("−20 to +150 °C", pf75s["specs"]["Process temperature"])
+        self.assertIn("≤200 ms", pf75s["specs"]["Sampling interval"])
+        self.assertIn("18–30 V DC", pf75s["specs"]["Supply voltage"])
+        self.assertEqual(
+            "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            pf75s["spec_sources"]["Process temperature"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
