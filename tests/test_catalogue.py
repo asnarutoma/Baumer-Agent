@@ -254,6 +254,16 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("FKM", html)
         self.assertIn("Baumer LBFS-2 Next Generation datasheet", html)
 
+    def test_full_spec_reference_displays_all_recorded_fields_for_selected_products(self):
+        baumer = find_baumer_product("PF75H")
+        competitor = find_competitor_product("Endress+Hauser Promag H 500")
+        html = generate_html(baumer, competitor)
+        for label, value in baumer["specs"].items():
+            with self.subTest(label=label):
+                self.assertIn(label, html)
+                self.assertIn(value, html)
+        self.assertIn("Full recorded specification reference", html)
+
     def test_full_spec_tables_have_no_blank_comparison_placeholders(self):
         html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("VEGAPOINT 21"))
         self.assertIn("Side-by-side technical comparison", html)
