@@ -512,6 +512,10 @@ BAUMER_PRODUCTS = {
             "Process pressure": "≤ 25 bar",
             "Wetted material": "PEEK Natura",
             "Surface roughness": "Ra ≤ 0.8 µm",
+            "Conductivity ranges": "14 selectable ranges: 0–500 µS/cm; 0–1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500 and 1000 mS/cm",
+            "Output": "2 × 4–20 mA and IO-Link on the cited output variant",
+            "Communication interface": "IO-Link 1.1 on the cited output variant",
+            "Media examples": "Ultra-pure/process water, drinking water, beer, milk, juices, acids and sodium hydroxide (conductivity-dependent)",
         },
         "source_url": "https://www.baumer.com/ve/en/product-overview/process-sensors/liquid-analysis/conductivity-measurement/performance-conductivity-sensor-with-display/afi4/p/36581",
         "source_label": "Baumer — CombiLyz AFI4",
@@ -548,6 +552,71 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official Baumer article page checked",
         "article_number_status": "Exact article number",
         "competitors": []
+    },,
+    "LBFS-2.01112.0": {
+        "name": "CleverLevel LBFS-2.01112.0",
+        "family": "Level",
+        "part": "LBFS-2.01112.0",
+        "image": "https://static-data2.manualslib.com/product-images/905/2001990/baumer-cleverlevel-lbfs-series.jpg",
+        "image_source": "Representative LBFS family product photograph; exact article confirmed by Baumer product page",
+        "summary": "Exact LBFS-2 article with frequency-sweep point-level detection and configurable switching behaviour.",
+        "points": [
+            "Exact article page publishes a typical T90 step response of 0.1 s and maximum 0.2 s.",
+            "The article specifies NPN and PWM outputs; do not assume PNP or IO-Link for this variant.",
+            "The article lists PEEK Natura and AISI 304 wetted materials."
+        ],
+        "specs": {
+            "Measuring principle": "CleverLevel frequency sweep",
+            "Trigger modes": "Single point; two point; window trigger",
+            "Media characteristics": "DC > 1.5",
+            "Hysteresis": "<±1 mm",
+            "Repeatability": "<±1 mm",
+            "Response time": "T90 0.1 s typical; 0.2 s maximum",
+            "Damping": "0–60 s, adjustable",
+            "Output / signal": "NPN; PWM",
+            "Switching logic": "High-active; low-active",
+            "Wetted materials": "PEEK Natura; AISI 304 (1.4301)",
+            "Wetted surface finish": "Ra ≤0.8 µm",
+            "Approvals": "cULus; WHG overfill/leakage approval pending on cited page"
+        },
+        "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2-01112-0/p/94729",
+        "source_label": "Baumer — LBFS-2.01112.0",
+        "evidence_status": "Specific official Baumer article page checked",
+        "article_number_status": "Exact article number",
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"]
+    },
+    "PL20H": {
+        "name": "CleverLevel PL20H",
+        "family": "Level",
+        "part": "PL20H — adaptive trigger variant",
+        "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
+        "image_source": "Official Baumer CleverLevel PL20 family image",
+        "summary": "CleverLevel variant with adaptive trigger, analogue output and IO-Link.",
+        "points": [
+            "Baumer lists adaptive and window trigger modes, with analogue output capability.",
+            "The cited PL20H page lists PNP, NPN, push-pull and 4–20 mA output types.",
+            "Hygiene approvals on the cited PL20H page include 3-A, EHEDG and FDA."
+        ],
+        "specs": {
+            "Measuring principle": "CleverLevel frequency sweep",
+            "Media characteristics": "DC > 1.5",
+            "Trigger modes": "Adaptive; window; analogue output",
+            "Hysteresis": "±1 mm",
+            "Repeatability": "±1 mm",
+            "Response time": "<150 ms",
+            "Damping": "0–10 s, adjustable",
+            "Communication interface": "IO-Link 1.1; Class A; COM2 38.4 kbaud; SIO mode",
+            "Output / signal": "PNP; NPN; digital push-pull; 4–20 mA",
+            "Switching logic": "NO/NC; active high/active low",
+            "Wetted materials": "PEEK Natura; AISI 316L (1.4404)",
+            "Wetted surface finish": "Ra ≤0.8 µm",
+            "Approvals": "3-A 74-07; EHEDG EL Class I; FDA 21 CFR 177.2415; cULus"
+        },
+        "source_url": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-frequent-media-change/pl20h---adaptive-trigger/p/42106",
+        "source_label": "Baumer — CleverLevel PL20H",
+        "evidence_status": "Specific official Baumer product page checked",
+        "article_number_status": "PL20H variant; check exact article number and connection",
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"]
     },
 
 }
