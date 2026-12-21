@@ -179,19 +179,22 @@ class CatalogueTests(unittest.TestCase):
         product["spec_sources"] = {}
         self.assertIn("↗ product source", _spec_source_link(product, "Process pressure"))
 
-    def test_ambiguous_specification_labels_are_not_merged(self):
+    def test_temperature_family_range_labels_are_consolidated_without_merging_ambient_temperature(self):
         from battlecard import _comparison_specs
         product = {
             "family": "Temperature",
             "specs": {
                 "Process temperature": "−20 to +120 °C",
-                "Temperature range": "−10 to +60 °C ambient",
+                "Temperature range": "−10 to +60 °C",
+                "Ambient temperature": "−20 to +60 °C",
             },
         }
         specs = _comparison_specs(product)
         self.assertIn("Process temperature", specs)
-        self.assertIn("Temperature range", specs)
-        self.assertNotEqual(specs["Process temperature"], specs["Temperature range"])
+        self.assertNotIn("Temperature range", specs)
+        self.assertIn("−20 to +120 °C", specs["Process temperature"])
+        self.assertIn("−10 to +60 °C", specs["Process temperature"])
+        self.assertIn("Ambient temperature", specs)
 
         pressure = {"family": "Pressure", "specs": {"Pressure rating": "16 bar"}}
         self.assertIn("Pressure rating", _comparison_specs(pressure))
@@ -200,6 +203,43 @@ class CatalogueTests(unittest.TestCase):
         deviation = {"family": "Pressure", "specs": {"Deviation": "±0.5%"}}
         self.assertIn("Deviation", _comparison_specs(deviation))
         self.assertNotIn("Accuracy", _comparison_specs(deviation))
+
+    def test_te2_and_tm311_temperature_titles_align(self):
+        from battlecard import _comparison_specs
+        te2 = _comparison_specs(BAUMER_PRODUCTS["TE2"])
+        tm311 = _comparison_specs(COMPETITOR_PRODUCTS["Endress+Hauser iTHERM TM311"])
+        self.assertIn("Process temperature", te2)
+        self.assertIn("Process temperature", tm311)
+        self.assertNotIn("Temperature range", tm311)
+        self.assertIn("−50 to +125 °C", te2["Process temperature"])
+        self.assertIn("−50 to +200 °C", tm311["Process temperature"])
+        self.assertIn("Process temperature", generate_html(
+            BAUMER_PRODUCTS["TE2"], COMPETITOR_PRODUCTS["Endress+Hauser iTHERM TM311"]
+        ))
+
+    def test_common_specification_synonyms_are_consolidated(self):
+        from battlecard import _comparison_specs
+        product = {
+            "family": "Flow",
+            "specs": {
+                "Output": "4–20 mA",
+                "Outputs": "PNP",
+                "Output options": "IO-Link",
+                "Communication": "IO-Link",
+                "Communication interface": "IO-Link 1.1",
+                "Supply voltage": "18–30 V DC",
+                "Operating voltage": "24 V DC",
+                "Protection": "IP67",
+                "Ingress protection": "IP69K",
+            },
+        }
+        specs = _comparison_specs(product)
+        self.assertEqual(1, sum(1 for label in specs if label == "Output / signal"))
+        self.assertEqual(1, sum(1 for label in specs if label == "Communication interface"))
+        self.assertEqual(1, sum(1 for label in specs if label == "Supply voltage"))
+        self.assertEqual(1, sum(1 for label in specs if label == "Ingress protection"))
+        self.assertIn("IP67", specs["Ingress protection"])
+        self.assertIn("IP69K", specs["Ingress protection"])
 
     def test_variant_specific_temperature_details_are_preserved(self):
         baumer = {
