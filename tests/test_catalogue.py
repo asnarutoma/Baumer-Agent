@@ -549,6 +549,7 @@ class CatalogueTests(unittest.TestCase):
             with self.subTest(competitor=key):
                 specs = product.get("specs", {})
                 self.assertGreaterEqual(len(specs), 12, f"{key} has too few specification fields")
+                self.assertIn("Measuring principle", specs, f"{key} is missing its measurement principle")
                 words = sum(len(str(value).split()) for value in specs.values())
                 self.assertGreaterEqual(words, 60, f"{key} specification detail is too sparse")
                 self.assertLessEqual(words, 300, f"{key} specification detail is too verbose")
