@@ -85,7 +85,8 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel PL20",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "",
+        "image": "https://static.wixstatic.com/media/1a5f78_883876526692449d8087f9735eaeb2c0~mv2.png/v1/fill/w_720%2Ch_540%2Cal_c%2Cq_90%2Cenc_avif%2Cquality_auto/1a5f78_883876526692449d8087f9735eaeb2c0~mv2.png",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "CleverLevel point-level sensor family for frequent media changes, with IO-Link and analogue-output variants described by Baumer.",
         "points": [
             "Baumer lists two adjustable switching outputs plus IO-Link for the PL20 / LBFx Ex family group.",
@@ -242,7 +243,8 @@ BAUMER_PRODUCTS = {
         "name": "CombiPress PBMH autoclavable",
         "family": "Pressure",
         "part": "Product code family: PBMH-2############200#",
-        "image": "",
+        "image": "https://img.directindustry.com/images_di/photo-g/179-12707881.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Fully autoclavable pressure transmitter for hygienic applications and common sterilisation processes.",
         "points": [
             "Baumer's datasheet describes the product as fully autoclavable.",
@@ -323,7 +325,8 @@ BAUMER_PRODUCTS = {
         "name": "DLM20-SO force sensor",
         "family": "Force",
         "part": "DLM20-SO family",
-        "image": "",
+        "image": "https://media.baumer.com/mamfile_1640363_720Wx540H_c.png",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Screw-on DLM20 force sensor variant, with a published 0–1000 N measuring range for the cited article page.",
         "points": [
             "Baumer's GB product page lists 0–1000 N for the DLM20-SO article.",
@@ -376,7 +379,8 @@ BAUMER_PRODUCTS = {
         "name": "PBMN-24B19RA21448202000 pressure sensor",
         "family": "Pressure",
         "part": "PBMN-24B19RA21448202000",
-        "image": "",
+        "image": "https://www.instronline.com/product_image/1786.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Specific Baumer hygienic flush-membrane pressure sensor article.",
         "points": [
             "Baumer GB lists this exact article with a 0–4 bar relative measuring range.",
@@ -404,7 +408,8 @@ BAUMER_PRODUCTS = {
         "name": "PP56H-2.BB81R.D214.812021.0010 pressure sensor",
         "family": "Pressure",
         "part": "PP56H-2.BB81R.D214.812021.0010",
-        "image": "",
+        "image": "https://www.willsensors.com/web/image/product.template/7208/image_1024?unique=fac1633",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Specific PP56 pressure sensor article with flush diaphragm and touchscreen.",
         "points": [
             "Baumer GB lists this exact article with a −1 to 15 bar relative measuring range.",
@@ -747,7 +752,8 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGABAR 38": {
         "name": "VEGA VEGABAR 38 pressure sensor",
         "manufacturer": "VEGA",
-        "image": "",
+        "image": "https://antletstech.com/cdn/shop/files/VEGA_VEGABAR_38_Pressure_sensor_with_switching_functionAedbfdb5ffd424fabb4c332b3eb32b0c04_1024x1024.webp?v=1730282037",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Pressure sensor with switching function",
         "points": [
             "VEGA's product overview lists VEGABAR 38 with a switching function and a 0.3 % deviation.",
@@ -819,7 +825,8 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser iTHERM TM311": {
         "name": "Endress+Hauser iTHERM CompactLine TM311",
         "manufacturer": "Endress+Hauser",
-        "image": "",
+        "image": "https://www.digikey.com/-/media/Images/Product%20Highlights/E/Endress%20Hauser/iTHERM%20CompactLine%20TM311%20Series%20Transmitters/Endress-Hauser-TM311-Temperature-Transmitters-large.jpg?la=en&ts=22c49367-435b-481c-997b-e9a21afd91a0",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Hygienic compact temperature sensor",
         "points": [
             "Endress+Hauser identifies TM311 as a process temperature sensor for hygienic and sterile applications.",
@@ -841,7 +848,8 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Picomag": {
         "name": "Endress+Hauser Picomag electromagnetic flowmeter",
         "manufacturer": "Endress+Hauser",
-        "image": "",
+        "image": "https://www.se.endress.com/__image/a/4396107/ar/16-9/w/800/t/jpg/b/ffffff/n/true/fn/Picomag%20%28DMA%29%20The%20economical%20flowmeter%20for%20process%20quality%20control%20and%20monitoring%20-%20PP01.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Compact electromagnetic flowmeter",
         "points": [
             "Endress+Hauser describes Picomag as a compact electromagnetic flowmeter for conductive liquids in secondary circuits.",
