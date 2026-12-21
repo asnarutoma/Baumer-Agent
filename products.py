@@ -224,7 +224,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you struggle to measure continuous level in foaming, pasty or adhering conductive products, could potentiometric measurement at conductivities above 5 µS/cm give you a more stable level signal?",
-        "competitors": ["SICK LFP Inox", "VEGA VEGAPULS C 21"],
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21"],
     },
     "PF20": {
         "name": "FlexFlow PF20",
@@ -906,7 +906,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family datasheet checked; variant-specific output details labelled",
         "article_number_status": "Family entry; exact rod length, housing and outputs to be configured",
         "cova_starter": "If you need continuous level measurement in a short tank containing low-conductivity or adhering homogeneous media, could the PLP70S’s potentiometric principle and defined empty registration improve measurement reliability?",
-        "competitors": ["SICK LFP Inox", "VEGA VEGAPULS C 21"]
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21"]
     },
 
 }
@@ -1897,5 +1897,60 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser — Indumax CLS54D",
         "evidence_status": "Official manufacturer product page and technical information checked",
         "comparison_note": "Closest same-principle E+H comparison for AFI4. Both use inductive conductivity measurement, but CLS54D is a digital Memosens sensor and has a higher minimum recommended conductivity (100 µS/cm) than the AFI4 family's stated minimum (50 µS/cm). Compare the actual range, concentration function, temperature/pressure envelope, hygienic connection and transmitter."
+    },,
+
+    "Endress+Hauser Liquicap FMI21": {
+        "name": "Endress+Hauser Liquicap FMI21",
+        "manufacturer": "Endress+Hauser",
+        "image_source": "No verified product image stored; display the catalogue placeholder",
+        "family": "Capacitive continuous level probe for conductive liquids",
+        "points": [
+            "Liquicap FMI21 is a rod probe for continuous level measurement of conductive liquids.",
+            "The manufacturer specifies use from liquid conductivity of 30 µS/cm and measuring distances up to 2.5 m.",
+            "It is a functional alternative to PLP70/PLP70S, not a same-principle equivalent: FMI21 is capacitive while Baumer PLP70 uses potentiometric measurement."
+        ],
+        "specs": {
+            "Measuring principle": "Capacitive",
+            "Application": "Continuous level measurement in conductive liquids",
+            "Measuring range": "Up to 2.5 m",
+            "Minimum medium conductivity": "30 µS/cm",
+            "Accuracy": "<1%",
+            "Process temperature": "−40 to +100 °C",
+            "Process pressure": "Vacuum to +10 bar",
+            "Wetted materials": "316L stainless steel; PP probe options",
+            "Process connection": "Threaded",
+            "Output / signal": "4–20 mA/HART (configuration-dependent)"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/level-measurement/Capacitance-level-Liquicap-FMI21",
+        "source_label": "Endress+Hauser — Liquicap FMI21",
+        "evidence_status": "Official manufacturer product page checked",
+        "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses capacitance and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold. Compare conductivity, probe length, process pressure/temperature, build-up behaviour and required output."
+    },
+    "VEGA VEGACAL 63": {
+        "name": "VEGA VEGACAL 63",
+        "manufacturer": "VEGA",
+        "image_source": "No verified product image stored; display the catalogue placeholder",
+        "family": "Capacitive continuous level rod probe",
+        "points": [
+            "VEGACAL 63 is a fully insulated capacitive rod probe for continuous level measurement in conductive and non-conductive liquids.",
+            "The manufacturer lists measuring distances up to 6 m, process temperatures from −50 to +200 °C and process pressures from −1 to +64 bar.",
+            "It is a functional alternative to PLP70/PLP70S, not a same-principle equivalent: VEGACAL 63 uses capacitance while Baumer PLP70 uses potentiometric measurement."
+        ],
+        "specs": {
+            "Measuring principle": "Capacitive",
+            "Application": "Continuous level measurement in conductive and non-conductive liquids",
+            "Measuring range": "Up to 6 m",
+            "Process temperature": "−50 to +200 °C",
+            "Process pressure": "−1 to +64 bar",
+            "Probe insulation": "Fully PE or PTFE insulated",
+            "Wetted materials": "PTFE; 316L; Alloy C22; Alloy 400; PE (configuration-dependent)",
+            "Process connection": "Threads from G½ / ½ NPT; flanges from DN25",
+            "Output / signal": "4–20 mA/HART; PROFIBUS PA; FOUNDATION Fieldbus (variant-dependent)",
+            "Protection": "IP66/IP67; IP68 options"
+        },
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
+        "source_label": "VEGA UK — VEGACAL 63",
+        "evidence_status": "Official manufacturer product page checked",
+        "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications."
     },
 }
