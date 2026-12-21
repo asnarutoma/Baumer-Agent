@@ -23,7 +23,7 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 21 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 22 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
