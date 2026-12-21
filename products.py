@@ -29,7 +29,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
-        "competitors": ["IFM LK3124", "E+H Liquiphant FTL31", "VEGA VEGAPOINT"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21"],
     },
     "LBFI": {
         "name": "CleverLevel LBFI",
@@ -77,7 +77,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21"],
     },
     "PL20": {
         "name": "CleverLevel PL20",
