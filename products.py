@@ -372,7 +372,8 @@ BAUMER_PRODUCTS = {
         "name": "PAD20H/S bubble detector",
         "family": "Liquid analysis",
         "part": "Family variants: PAD20H (hygienic), PAD20S (industrial)",
-        "image": "",
+        "image": "https://media.baumer.com/mamfile_2095559_720Wx540H_retina.png",
+        "image_source": "Official Baumer PAD20 product photograph",
         "summary": "Analysis sensor for detecting air and gas bubbles in liquid media.",
         "points": [
             "Baumer describes PAD20H/S as suitable for hygienic and industrial applications, including media from liquid to viscous.",
