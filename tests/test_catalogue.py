@@ -147,7 +147,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("free-space radar", BAUMER_PRODUCTS["RR30"]["points"][2].casefold())
         self.assertIn("guided-wave radar", COMPETITOR_PRODUCTS["SICK LFP Inox"]["comparison_note"].casefold())
         self.assertIn("VEGA VEGAPOINT 24", COMPETITOR_PRODUCTS)
-        self.assertIn("impedance spectroscopy", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
+        self.assertIn("capacitive", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
+        self.assertIn("not impedance spectroscopy", COMPETITOR_PRODUCTS["ifm LMH610"]["comparison_note"].casefold())
 
     def test_spec_sources_are_valid_and_match_a_recorded_specification(self):
         for catalogue_name, catalogue in (
