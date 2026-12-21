@@ -519,7 +519,6 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact output and connection configuration required",
         "competitors": [],
     },
-,
     "PAD20H-B01.33A030.213.0030": {
         "name": "Baumer PAD20H-B01.33A030.213.0030 bubble detector",
         "family": "Liquid analysis",
