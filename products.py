@@ -1637,7 +1637,11 @@ COMPETITOR_PRODUCTS = {
         "image": "https://media.ifm.com/dam/019ef143-206a-76c4-89b0-12b6f8831e18/original%2Cf_avif%2Cw_576%2Ch_576%2Cbc_white/LMH610.avif",
         "image_source": "Official ifm LMH610 product image",
         "family": "Capacitive high-temperature point-level sensor",
-        "points": ["LMH610 is a capacitive point-level sensor for liquids, viscous media and powder; ifm highlights suppression of deposits and foam.","The process limit reaches +250 °C with the industrial sealing accessory; hygienic sealing kits reduce the maximum to +150, +200 or +240 °C.","Two configurable PNP/NPN switching outputs, IO-Link 1.1 and an additional temperature process value support local control and diagnostics."],
+        "points": [
+            "Capacitive point-level detection for liquids, viscous media and powder; designed to suppress deposits and foam.",
+            "Maximum medium temperature depends on the required sealing set: up to +250 °C industrial, or +150 to +240 °C with hygienic accessories.",
+            "Two configurable PNP/NPN outputs and IO-Link 1.1; temperature is available as an additional process value."
+        ],
             "LMH610 is part of ifm's LMH family for hygienic level control in liquids, viscous media and bulk materials.",
             "The family uses impedance spectroscopy and a robust ceramic measuring tip; manufacturer literature highlights deposit and foam suppression.",
             "The LMH family is designed for high-temperature service up to 250 °C; confirm exact temperature limits and seal set for the selected installation.",
@@ -1665,7 +1669,7 @@ COMPETITOR_PRODUCTS = {
             "Approvals": "UL E174191; 3-A, FDA, USP Class VI and food-contact conformity depend on sealing accessory"
         },
         "source_url": "https://www.ifm.com/gb/en/product/LMH610",
-        "source_label": "ifm GB — LMH610 product page; LM family comparison",
+        "source_label": "ifm GB — LMH610 product page and LMH610-00 datasheet",
         "evidence_status": "Official ifm LMH610-00 data sheet dated 5 May 2026 checked; capacitive principle and accessory-dependent process limits confirmed.",
         "spec_sources": {
             "Measuring principle": "https://www.ifm.com/gb/en/product/LMH610",
