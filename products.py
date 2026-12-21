@@ -539,7 +539,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer product-family page checked",
         "article_number_status": "Family entry; exact variant and order code required",
         "cova_starter": "If entrained air or gas bubbles are affecting filling, dosing or product quality, could PAD20 detect those bubbles directly in the liquid and give operators an earlier indication of a process problem?",
-        "competitors": [],
+        "competitors": ["Endress+Hauser OUSAF13"],
     },
     "PBMN": {
         "name": "Baumer PBMN flush-membrane pressure sensor",
@@ -667,7 +667,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked",
         "article_number_status": "Family entry; exact probe, display and output configuration required",
         "cova_starter": "If you need to distinguish products or control chemical concentration in-line, could the PAC50S’s 1 µS/cm sensitivity and programmable concentration measurement help you identify media changes earlier?",
-        "competitors": []
+        "competitors": ["Endress+Hauser Memosens CLS82E"]
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
@@ -719,11 +719,116 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official product page and datasheet checked",
         "article_number_status": "Family entry; exact output and connection configuration required",
         "cova_starter": "If you need to monitor both conductivity and concentration across different process fluids, could the AFI4’s 14 selectable conductivity ranges and IO-Link-programmable concentration functions give operators more useful process visibility?",
-        "competitors": [],
+        "competitors": ["Endress+Hauser Indumax CLS54D"],
     },
 
 
 
+
+    "TCR6": {
+        "name": "CombiTemp TCR6",
+        "family": "Temperature",
+        "part": "Product family — select sensor element, insert, connection and transmitter configuration",
+        "image_source": "No verified family image stored; display the catalogue placeholder rather than an unrelated product image",
+        "summary": "Industrial RTD temperature sensor with DIN form B housing, configurable Pt100/Pt1000 elements and optional integrated transmitter.",
+        "points": [
+            "Baumer specifies a DIN form B housing and sensor lengths from 20 mm to 3000 mm.",
+            "Pt100 and Pt1000 elements are available in different accuracy classes; the exact range and response depend on the selected sensor diameter and insert.",
+            "Output can be direct RTD or 4–20 mA, with HART on supported transmitter configurations; hazardous-area and railway approvals are configuration-dependent."
+        ],
+        "specs": {
+            "Measuring principle": "Resistance temperature detector (RTD)",
+            "Sensor elements": "Pt100; Pt1000 configurable",
+            "Pt100 accuracy classes": "Class B; Class A; 1/3 B; 1/6 B (configuration-dependent)",
+            "Temperature range": "Configuration-dependent; a documented Pt100 article covers −50 to +400 °C",
+            "Sensor length": "20–3000 mm",
+            "Sensor tube diameters": "Ø6 mm; Ø8 mm; Ø10 mm (configuration-dependent)",
+            "Thermal response T50": "≤1.5 s (Ø4 mm fast tip); ≤6.1 s (Ø6 mm); ≤7.6 s (Ø8 mm); varies by insert and diameter",
+            "Sensor tube material": "AISI 316L (1.4404)",
+            "Wetted surface roughness": "Ra ≤0.8 µm",
+            "Output / signal": "Pt100/Pt1000 RTD; or 4–20 mA; HART on supported transmitter versions",
+            "Housing": "DIN form B; aluminium",
+            "Ingress protection": "IP65",
+            "Process pressure": "Configuration-dependent; check the selected connection and sensor assembly",
+            "Approvals": "ATEX/IECEx and EN 50155 railway options; exact approval depends on configuration"
+        },
+        "source_url": "https://www.baumer.com/us/en/tcr6/p/36561",
+        "additional_sources": [{"label": "Baumer TCR6 datasheet (24.01.2025)", "url": "https://media.baumer.com/Baumer_TCR6_EN_20250124_DS.pdf"}],
+        "source_label": "Baumer — TCR6 standard RTD temperature sensor",
+        "evidence_status": "Official Baumer family page and 2025 datasheet checked; configuration-dependent values explicitly labelled",
+        "article_number_status": "Family entry; select exact sensor element, insert, connection and transmitter",
+        "cova_starter": "If you need a configurable industrial RTD with a DIN form B head, would the TCR6’s Pt100/Pt1000 options and integrated transmitter choices suit the installation and control system?",
+        "competitors": ["Endress+Hauser iTHERM TM131"]
+    },
+    "PF75H": {
+        "name": "CombiFlow PF75H",
+        "family": "Flow",
+        "part": "Product family — hygienic electromagnetic flowmeter; select DN, connection, liner and transmitter version",
+        "image_source": "No verified family image stored; display the catalogue placeholder rather than an unrelated product image",
+        "summary": "Hygienic electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
+        "points": [
+            "Baumer specifies a hygienic design for media with conductivity of at least 5 µS/cm and nominal diameters DN3–DN100.",
+            "Published family flow-velocity range is 0.1–10 m/s; maximum measuring error is ±0.5% of reading, with ±0.2% optional.",
+            "Process temperature is −20 to +100 °C, with remote versions for water up to +150 °C; SIP/CIP compatibility is stated for less than 30 minutes, generally at medium temperatures up to 130 °C."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measuring range": "0.1–10 m/s; 0–288 m³/h family range",
+            "Minimum measuring span": "0–10.3 l/h",
+            "Medium conductivity": "≥5 µS/cm",
+            "Maximum measuring error": "±0.5% of reading; ±0.2% optional",
+            "Repeatability": "≤0.1% of reading",
+            "Step response time": "≤400 ms",
+            "Turndown ratio": "Up to 1:1000",
+            "Process temperature": "−20 to +100 °C; remote version for water −20 to +150 °C",
+            "SIP/CIP": "Generally <30 min at medium temperatures up to 130 °C",
+            "Nominal diameter": "DN3–DN100",
+            "Process connections": "Including ISO 2852 Tri-Clamp and DIN 11851 dairy pipe connection",
+            "Wetted materials": "PTFE liner; AISI 316L electrodes on documented configurations",
+            "Damping": "0.2–1000 s"
+        },
+        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/flow-measurement/volume-flow-measurement/flow-meters-for-hygienic-applications/pf75h/p/39514",
+        "additional_sources": [{"label": "Baumer PF75H datasheet", "url": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf"}],
+        "source_label": "Baumer GB — CombiFlow PF75H",
+        "evidence_status": "Official Baumer family page and datasheet checked; family-level maxima retained",
+        "article_number_status": "Family entry; select exact DN, connection, liner, transmitter and output configuration",
+        "cova_starter": "If you need accurate hygienic flow measurement without introducing a restriction into the pipe, could the PF75H’s electromagnetic principle and compact hygienic connections suit the process?",
+        "competitors": ["Endress+Hauser Promag H 500"]
+    },
+    "PF75S": {
+        "name": "CombiFlow PF75S",
+        "family": "Flow",
+        "part": "Product family — industrial electromagnetic flowmeter; select DN, liner, electrodes, connection and transmitter version",
+        "image_source": "No verified family image stored; display the catalogue placeholder rather than an unrelated product image",
+        "summary": "Industrial electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
+        "points": [
+            "Baumer specifies a flow-velocity range of 0.1–10 m/s and a family volumetric range up to 4500 m³/h.",
+            "Published maximum measuring error is ±1.0% of reading, with ±0.5% and ±0.2% options depending on configuration.",
+            "Process temperature, liner, electrodes and process connection depend on the selected configuration; do not treat a single temperature or material value as universal."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measuring range": "0.1–10 m/s; 0–4500 m³/h family range",
+            "Minimum measuring span": "0–0.01 m³/h",
+            "Medium conductivity": "≥5 µS/cm",
+            "Maximum measuring error": "±1.0% of reading; ±0.5% or ±0.2% optional",
+            "Repeatability": "≤0.1% of reading",
+            "Step response time": "≤400 ms",
+            "Turndown ratio": "Up to 1:1000",
+            "Process temperature": "Configuration-dependent",
+            "Process connection": "Configuration-dependent",
+            "Wetted liner materials": "PTFE; Accofal 3G54 optional",
+            "Electrode material": "Configuration-dependent",
+            "Damping": "0.2–1000 s"
+        },
+        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/flow-measurement/volume-flow-measurement/flow-meters-for-industrial-applications/pf75s/p/42442",
+        "additional_sources": [{"label": "Baumer PF75H/S operating instructions", "url": "https://media.baumer.com/Baumer_PF75x_OI_US.pdf"}],
+        "source_label": "Baumer GB — CombiFlow PF75S",
+        "evidence_status": "Official Baumer family page and operating instructions checked; configuration-dependent values explicitly labelled",
+        "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
+        "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
+        "competitors": ["Endress+Hauser Promag W 300"]
+    },
     "PL20H": {
         "name": "CleverLevel PL20H",
         "family": "Level",
@@ -1621,5 +1726,175 @@ COMPETITOR_PRODUCTS = {
         "source_label": "ifm GB — SM6001",
         "evidence_status": "Manufacturer product page checked",
         "comparison_note": "Useful competitor candidate for water and cooling-loop flow projects. Not a direct equivalent to PF20/PFT23: compare conductive media requirement, pipe size, flow units, accuracy, temperature measurement and installation constraints.",
+    },,
+
+    "Endress+Hauser iTHERM TM131": {
+        "name": "Endress+Hauser iTHERM ModuLine TM131",
+        "manufacturer": "Endress+Hauser",
+        "image_source": "No verified product image stored; display the catalogue placeholder",
+        "family": "Industrial modular RTD / thermocouple thermometer",
+        "points": [
+            "TM131 is a modular industrial RTD or thermocouple thermometer with a protection tube or installation into an onsite thermowell.",
+            "Pt100 operating ranges depend on sensor technology: thin-film standard up to 400 °C, QuickSens up to 200 °C and wire-wound up to 600 °C.",
+            "The product family supports iTEMP transmitters and hazardous-area approvals; selected sensor, thermowell and transmitter determine the final specification."
+        ],
+        "specs": {
+            "Measuring principle": "RTD (Pt100) or thermocouple",
+            "Temperature range": "Pt100 thin-film −50 to +400 °C; Pt100 wire-wound −200 to +600 °C; other options vary",
+            "Accuracy": "Class AA, A or B to IEC 60751 (sensor-dependent)",
+            "Response time": "Fastest t90 below 10 s with thermowell; configuration-dependent",
+            "Maximum process pressure": "Up to 100 bar, configuration-dependent",
+            "Maximum immersion length": "Up to 4500 mm",
+            "Process connection": "Modular threaded and other protection-tube configurations",
+            "Transmitter": "Optional iTEMP transmitter; output and protocol depend on selected transmitter",
+            "Approvals": "ATEX, IECEx, CSA/C US and NEPSI options"
+        },
+        "source_url": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+        "source_label": "Endress+Hauser — iTHERM ModuLine TM131",
+        "evidence_status": "Official manufacturer product page and 2025 technical information checked",
+        "comparison_note": "Closest industrial RTD/protection-tube comparison to TCR6, not a drop-in equivalent. Both are configurable RTD assemblies, but TM131 also offers thermocouples and a broader modular protection-tube/thermowell architecture. Compare the exact insert, sensor diameter, process connection, transmitter, response time and hazardous-area approval."
+    },
+    "Endress+Hauser Promag H 500": {
+        "name": "Endress+Hauser Proline Promag H 500",
+        "manufacturer": "Endress+Hauser",
+        "image": "https://www.endress.com/__image/a/1580860/k/d7023f7bf2d62add1bcf48785bf54088fd636f0f/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/Proline%20Promag%20H%20500%20%2F%205H5B%20with%20Tri-Clamp%20connections%20for%20the%20food%20%26%20beverages%20and%20life%20sciences%20industries%20-%20PP01.jpg",
+        "image_source": "Official Endress+Hauser product image",
+        "family": "Hygienic electromagnetic flowmeter",
+        "points": [
+            "Promag H 500 is designed for hygienic food, beverage and life-science applications, with CIP/SIP-cleanable wetted materials.",
+            "It uses electromagnetic measurement and requires a minimum liquid conductivity of 5 µS/cm.",
+            "The remote transmitter supports up to four I/Os; the sensor is available with multiple hygienic process connections and liner/electrode options."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measuring range": "0.06 dm³/min to 600 m³/h; nominal diameter DN2–DN150",
+            "Medium conductivity": "Minimum 5 µS/cm",
+            "Maximum measuring error": "±0.5% of reading ±1 mm/s; optional ±0.2% of reading ±2 mm/s",
+            "Process temperature": "−20 to +150 °C",
+            "Maximum process pressure": "PN40; Class 150; 20K",
+            "Liner": "PFA",
+            "Electrodes": "316L; Alloy C22; tantalum; platinum options",
+            "Process connections": "Hygienic connections including Tri-Clamp; other connection materials/options available",
+            "Outputs": "4–20 mA HART; 4–20 mA; pulse/frequency/switch; relay (configuration-dependent)",
+            "Communication": "HART, PROFIBUS DP/PA, FOUNDATION Fieldbus, Modbus RS485/TCP, PROFINET, EtherNet/IP and OPC-UA options",
+            "Ingress protection": "Sensor remote version IP66/IP67 standard; IP69 option"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-h500-5h5b",
+        "source_label": "Endress+Hauser — Proline Promag H 500",
+        "evidence_status": "Official manufacturer product page checked",
+        "comparison_note": "Direct measuring-principle and hygienic-application competitor for PF75H. The Promag H 500 has a wider nominal diameter envelope and a remote transmitter architecture; compare the selected DN, connection, liner, electrode material, accuracy option, process temperature and I/O requirements rather than comparing only the maximum flow rate."
+    },
+    "Endress+Hauser Promag W 300": {
+        "name": "Endress+Hauser Proline Promag W 300",
+        "manufacturer": "Endress+Hauser",
+        "image": "https://www.uk.endress.com/__image/a/6298986/k/c29016f8fd45f864c994f0e597dadfa616ab242b/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/Proline%20Promag%20W%20300%20%205W3B%20with%20flange%20connections%20for%20the%20water%20%26%20wastewater%20industry%20-%20PP01.jpg",
+        "image_source": "Official Endress+Hauser product image",
+        "family": "Industrial electromagnetic flowmeter",
+        "points": [
+            "Promag W 300 is intended for industrial and municipal water and wastewater measurement.",
+            "It uses electromagnetic measurement, with a broad DN25–DN3000 range and liner options selected for the medium and temperature.",
+            "The compact transmitter offers up to three I/Os and a wide range of fieldbus and Ethernet communication options."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measuring range": "0.5 m³/h to 263000 m³/h; nominal diameter DN25–DN3000",
+            "Medium conductivity": "Minimum 5 µS/cm (Promag family requirement)",
+            "Maximum measuring error": "±0.5% of reading ±1 mm/s; optional ±0.2% of reading ±2 mm/s",
+            "Process temperature": "Hard rubber liner 0 to +80 °C; polyurethane −20 to +50 °C; PTFE −20 to +90 °C",
+            "Maximum process pressure": "PN40; Class 300; 20K",
+            "Liner": "Polyurethane; hard rubber; PTFE",
+            "Electrodes": "316L; Alloy C22; tantalum options",
+            "Process connection": "Fixed or lap-joint flanges",
+            "Outputs": "4–20 mA HART; 4–20 mA; pulse/frequency/switch; double pulse; relay (configuration-dependent)",
+            "Communication": "HART, PROFIBUS DP/PA, FOUNDATION Fieldbus, Modbus RS485/TCP, PROFINET, EtherNet/IP and OPC-UA options"
+        },
+        "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+        "source_label": "Endress+Hauser UK — Proline Promag W 300",
+        "evidence_status": "Official manufacturer UK product page checked",
+        "comparison_note": "Direct electromagnetic-flow competitor for PF75S in industrial liquid services, especially water and wastewater. Promag W 300 covers a much larger DN range; compare the actual line size, liner, electrode material, temperature, pressure class, accuracy option and transmitter I/O rather than comparing family maximum flow figures."
+    },
+    "Endress+Hauser OUSAF13": {
+        "name": "Endress+Hauser OUSAF13 bubble detection sensor",
+        "manufacturer": "Endress+Hauser",
+        "image_source": "No verified current product image stored; display the catalogue placeholder",
+        "family": "Optical bubble / foam detection sensor",
+        "points": [
+            "OUSAF13 is documented for detecting bubbles and foam in process liquids and for full/empty pipe detection.",
+            "It uses optical light-transmission measurement in a flow-through cell and requires an OUM611 photometer transmitter.",
+            "This is a functional alternative, not a like-for-like replacement for PAD20: the optical architecture, flow-cell installation and system components are different."
+        ],
+        "specs": {
+            "Measuring principle": "Optical transmission / absorption using visible and near-infrared light",
+            "Application": "Bubble and foam detection; full/empty pipe detection",
+            "System architecture": "Flow-through optical sensor plus OUM611 single-beam photometer transmitter",
+            "Optical path lengths": "10, 30, 40 or 60 mm",
+            "Line size": "1/4–4 in",
+            "Output": "Single microamp current output from detector",
+            "Process connections": "Tri-Clamp, ANSI flange, FNPT, DIN flange and others",
+            "Maximum process pressure": "Up to 100 bar, depending on construction and connection",
+            "Process temperature": "0–90 °C; up to 130 °C for 2 hours with stainless-steel flow cells",
+            "Wetted materials": "316L stainless steel standard; alternative materials include PEEK and others",
+            "Cleaning": "Flow-cell design described as CIP/SIP resilient"
+        },
+        "source_url": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+        "source_label": "Endress+Hauser — OUSAF13 technical information",
+        "evidence_status": "Manufacturer technical information checked; current product-page availability not established",
+        "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor."
+    },
+    "Endress+Hauser Memosens CLS82E": {
+        "name": "Endress+Hauser Memosens CLS82E",
+        "manufacturer": "Endress+Hauser",
+        "image": "https://www.endress.com/__image/a/9315777/k/0c3776a3cee3fab26a8e2f33c68f8501f4f0dbc4/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/CLS82E-conductivity-sensor-12mm.jpg",
+        "image_source": "Official Endress+Hauser product image",
+        "family": "Hygienic 4-electrode conductive conductivity sensor",
+        "points": [
+            "CLS82E is a hygienic four-electrode contacting conductivity sensor for applications with widely varying conductivity.",
+            "Its published range is 1 µS/cm to 500 mS/cm, matching the low-conductivity end of PAC50S more closely than E+H's inductive conductivity sensors.",
+            "It uses Memosens 2.0 digital communication and is intended for hygienic applications including phase separation, fermentation and final rinse."
+        ],
+        "specs": {
+            "Measuring principle": "Conductive, four-electrode",
+            "Measuring range": "1 µS/cm to 500 mS/cm",
+            "Maximum measuring error": "≤2% of reading from 1 µS/cm to 1 mS/cm; ≤4% from 1 to 500 mS/cm",
+            "Conductivity response time": "t95 ≤2 s",
+            "Process temperature": "−5 to +120 °C; sterilisation up to +140 °C for max. 45 min",
+            "Process pressure": "17 bar abs at 20 °C; 9 bar abs at 120 °C",
+            "Communication": "Memosens 2.0 digital",
+            "Application": "Hygienic phase separation, fermentation, chromatography, ultrafiltration and final rinse",
+            "Hygiene approvals": "EHEDG, 3-A and FDA-related compliance listed by manufacturer"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+        "source_label": "Endress+Hauser — Memosens CLS82E",
+        "evidence_status": "Official manufacturer product page and technical information checked",
+        "comparison_note": "Closest E+H contacting-conductivity comparison for PAC50S. Both cover low-conductivity process media, but CLS82E is a four-electrode Memosens sensor while PAC50S provides its own integrated measurement/transmitter and IO-Link/analogue options. Compare the full concentration, temperature, pressure, connection and integration requirements."
+    },
+    "Endress+Hauser Indumax CLS54D": {
+        "name": "Endress+Hauser Indumax CLS54D",
+        "manufacturer": "Endress+Hauser",
+        "image": "https://www.endress.com/__image/a/23679/k/7ba0b6fb7981e557e542210a0dbf777fc1459063/ar/1-1/w/100/t/jpg/b/ffffff/n/true/fn/CLS54D_front.jpg",
+        "image_source": "Official Endress+Hauser product image",
+        "family": "Hygienic inductive conductivity sensor",
+        "points": [
+            "CLS54D is an inductive/toroidal conductivity sensor designed for hygienic and sterile food, beverage and life-science applications.",
+            "Its recommended conductivity range is 100 µS/cm to 2000 mS/cm, so it is a strong same-principle comparison for AFI4 at medium-to-high conductivity.",
+            "It uses Memosens digital technology and a jointless virgin-PEEK wetted body; it does not cover the lowest conductivity range published for AFI4."
+        ],
+        "specs": {
+            "Measuring principle": "Inductive / toroidal",
+            "Measuring range": "100 µS/cm to 2000 mS/cm (recommended)",
+            "Maximum measuring error": "Below 100 °C: ±(10 µS/cm + 0.5% of reading), after calibration",
+            "Repeatability": "0.2% of reading + 3 µS/cm",
+            "Conductivity response time": "t95 ≤2 s",
+            "Process temperature": "−10 to +125 °C; sterilisation at +150 °C for max. 60 min",
+            "Process pressure": "13 bar abs up to 90 °C; 9 bar at 125 °C",
+            "Wetted material": "Virgin PEEK",
+            "Wetted surface roughness": "Ra ≤0.8 µm",
+            "Communication": "Memosens digital",
+            "Hygiene approvals": "EHEDG and 3-A; FDA food-contact material compliance"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+        "source_label": "Endress+Hauser — Indumax CLS54D",
+        "evidence_status": "Official manufacturer product page and technical information checked",
+        "comparison_note": "Closest same-principle E+H comparison for AFI4. Both use inductive conductivity measurement, but CLS54D is a digital Memosens sensor and has a higher minimum recommended conductivity (100 µS/cm) than the AFI4 family's stated minimum (50 µS/cm). Compare the actual range, concentration function, temperature/pressure envelope, hygienic connection and transmitter."
     },
 }
