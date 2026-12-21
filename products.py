@@ -474,6 +474,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer — DLM20-BU.101.CP3.M4",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Exact article number",
+        "cova_starter": "If you need to measure small compression forces in a tight machine fixture, could the DLM20-BU’s compact 19 mm button design and 100 N range make it easier to integrate force feedback directly at the point of contact?",
         "competitors": ["HBM C9C"],
     },
     "DLM20-SO": {
@@ -515,6 +516,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — DLM20-SO",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Check exact suffix on product page",
+        "cova_starter": "If your application needs a higher force range in a compact screw-mounted load cell, could the DLM20-SO’s 1,000 N capacity and M4 mounting option simplify the mechanical installation?",
         "competitors": [],
     },
 "PAD20": {
