@@ -15,7 +15,7 @@ The repository includes a browser interface in `app.py`. To deploy it:
 5. Deploy. Streamlit installs the packages listed in `requirements.txt` and builds the app.
 6. Open the app URL Streamlit provides. Save it as a browser bookmark.
 
-The app lets you select a Baumer product and competitor, inspect their evidence links, generate the comparison, preview it, and download the battlecard as HTML. Open the downloaded HTML in a browser and use **Ctrl+P** to print or save it as PDF.
+The app lets you select a Baumer product and competitor, inspect their evidence links, generate the comparison, preview it, and download the battlecard as HTML. Each Baumer battlecard also includes a provisional product-specific COVA conversation-starter question, intended as a draft for sales use. Open the downloaded HTML in a browser and use **Ctrl+P** to print or save it as PDF.
 
 ### Important company-data note
 
@@ -23,7 +23,7 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 22 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 22 Baumer entries and 19 competitor entries. All 41 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
@@ -55,7 +55,7 @@ Generated HTML files are saved to `output/`.
 - Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
 - Exact article data is labelled as exact-article data; family data is labelled as family-level data.
 - Competitor specifications are included only where a manufacturer source has been recorded.
-- A blank or “Not listed in database” specification means the database has no value recorded. It does not mean the product lacks that feature.
+- The main comparison aligns equivalent specification labels and shows directly comparable values. Additional manufacturer specifications retain useful one-sided data; an em dash means the cited source does not state a matching value, not that the product lacks the feature.
 - Candidate competitor models are not automatically treated as technically equivalent. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
 - Do not quote a product configuration from a family-level entry. Confirm the complete article number and current manufacturer documentation first.
 
