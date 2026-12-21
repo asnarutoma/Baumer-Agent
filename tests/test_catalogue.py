@@ -88,6 +88,35 @@ class CatalogueTests(unittest.TestCase):
                 self.assertTrue(product["source_url"].startswith("https://"))
                 self.assertTrue(product["comparison_note"])
 
+    def test_december_2026_competitor_expansion_adds_twenty_families(self):
+        expected = {
+            "ifm PI2799", "MP-SENSOR P.Touch", "WIKA UPT-21",
+            "Yokogawa EJA530E", "VEGA VEGABAR 82", "Siemens SITRANS P320/P420",
+            "ifm SA5000", "KROHNE OPTIFLUX 1050", "KROHNE OPTIFLUX 4300",
+            "Siemens SITRANS FMS500", "ABB ProcessMaster FEP300",
+            "Yokogawa ADMAG AXG", "Endress+Hauser Promag W 400",
+            "WIKA TR10-B", "Siemens SITRANS TS500", "ifm TA2502",
+            "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63",
+            "Endress+Hauser Micropilot FMR20B", "Yokogawa ISC40",
+        }
+        self.assertEqual(len(expected), 20)
+        self.assertTrue(expected.issubset(COMPETITOR_PRODUCTS))
+        for key in expected:
+            self.assertTrue(COMPETITOR_PRODUCTS[key]["image"].startswith("https://"))
+            self.assertTrue(COMPETITOR_PRODUCTS[key]["image_source"])
+            self.assertTrue(COMPETITOR_PRODUCTS[key]["source_url"].startswith("https://"))
+            self.assertTrue(COMPETITOR_PRODUCTS[key]["comparison_note"])
+
+    def test_expanded_mappings_preserve_important_application_differences(self):
+        self.assertIn("MP-SENSOR P.Touch", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertIn("ifm PI2799", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertIn("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"])
+        self.assertIn("KROHNE OPTIFLUX 4300", BAUMER_PRODUCTS["PF75S"]["competitors"])
+        self.assertIn("Yokogawa ISC40", BAUMER_PRODUCTS["PAC50S"]["competitors"])
+        self.assertIn("touchscreen", COMPETITOR_PRODUCTS["MP-SENSOR P.Touch"]["comparison_note"].casefold())
+        self.assertIn("not a touchscreen", COMPETITOR_PRODUCTS["ifm PI2799"]["comparison_note"].casefold())
+        self.assertIn("separate", COMPETITOR_PRODUCTS["Yokogawa ISC40"]["comparison_note"].casefold())
+
     def test_exact_baumer_lookup(self):
         self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
         self.assertEqual(find_baumer_product("DLM20")["key"], "DLM20")
