@@ -1,6 +1,6 @@
 # Baumer Product Battlecard Generator
 
-An evidence-led battlecard generator for Baumer UK & Ireland sales conversations. It can be used as a command-line tool or through a browser-based Streamlit interface.
+An evidence-led battlecard generator for Baumer UK & Ireland sales conversations designed by Finley Rollo. It can be used as a command-line tool or through a browser-based Streamlit interface.
 
 The project distinguishes Baumer family data, exact-article data and competitor data; equivalent specification labels are normalised across manufacturers; unknown values remain unknown; and the generator does not declare a winner.
 
