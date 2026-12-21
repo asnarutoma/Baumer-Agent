@@ -776,7 +776,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiFlow PF75H",
         "family": "Flow",
         "part": "Product family — hygienic electromagnetic flowmeter; select DN, connection, liner and transmitter version",
-        "image_source": "Manual image showing the Baumer PF75H and PF75S product variants together.",
+        "image_source": "Technical Avenue distributor product photograph of Baumer CombiFlow PF75H.",
         "summary": "Hygienic electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
         "points": [
             "Baumer specifies a hygienic design for media with conductivity of at least 5 µS/cm and nominal diameters DN3–DN100.",
@@ -806,14 +806,14 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter and output configuration",
         "cova_starter": "If you need accurate hygienic flow measurement without introducing a restriction into the pipe, could the PF75H’s electromagnetic principle and compact hygienic connections suit the process?",
         "competitors": ["Endress+Hauser Promag H 500"],
-        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
+        "image": "https://technical-avenue.com/wp-content/uploads/2026/02/Technical-Avenue-Baumer-PF75H.webp",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PF75S": {
         "name": "CombiFlow PF75S",
         "family": "Flow",
         "part": "Product family — industrial electromagnetic flowmeter; select DN, liner, electrodes, connection and transmitter version",
-        "image_source": "Manual image showing the Baumer PF75H and PF75S product variants together.",
+        "image_source": "Technical Avenue distributor product photograph of Baumer CombiFlow PF75S.",
         "summary": "Industrial electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
         "points": [
             "Baumer specifies a flow-velocity range of 0.1–10 m/s and a family volumetric range up to 4500 m³/h.",
@@ -842,7 +842,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
         "competitors": ["Endress+Hauser Promag W 300"],
-        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
+        "image": "https://technical-avenue.com/wp-content/uploads/2026/02/Technical-Avenue-Baumer-PF75S.webp",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PL20H": {
@@ -1840,7 +1840,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser OUSAF13": {
         "name": "Endress+Hauser OUSAF13 bubble detection sensor",
         "manufacturer": "Endress+Hauser",
-        "image_source": "Product datasheet image for Endress+Hauser OUSAF13; image includes the product photograph within the datasheet page.",
+        "image_source": "Equipment Lab product photograph of an Endress+Hauser OUSAF13-A0A bubble detection sensor; used equipment listing.",
         "family": "Optical bubble / foam detection sensor",
         "points": [
             "OUSAF13 is documented for detecting bubbles and foam in process liquids and for full/empty pipe detection.",
@@ -1864,7 +1864,7 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser — OUSAF13 technical information",
         "evidence_status": "Manufacturer technical information checked; current product-page availability not established",
         "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor.",
-        "image": "https://www.yumpu.com/en/image/facebook/34733118.jpg",
+        "image": "https://i.machineryhost.com/81c8727c62e800be708dbf37c4695dff/bb4b3e72f9aa24d80840c75313767788/large-used-endress-hauser-ousaf-13-a0-a-bubble-detection-sensor-w-wedgewood-sensor.jpg",
     },
     "Endress+Hauser Memosens CLS82E": {
         "name": "Endress+Hauser Memosens CLS82E",
