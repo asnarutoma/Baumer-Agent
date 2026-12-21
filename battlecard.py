@@ -285,14 +285,94 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
             </div>"""
 
 
+
+def _canonical_spec_label(product: dict, label: str) -> str:
+    """Align synonymous manufacturer labels without merging technically different metrics."""
+    key = "".join(ch for ch in label.casefold() if ch.isalnum())
+    family = product.get("family", "").casefold()
+
+    aliases = {
+        "processtemperature": "Process / medium temperature",
+        "mediumtemperature": "Process / medium temperature",
+        "maximummediumtemperature": "Process / medium temperature",
+        "temperaturerange": "Process / medium temperature",
+        "processpressure": "Process pressure",
+        "pressurerating": "Process pressure",
+        "tankpressure": "Process pressure",
+        "maximumprocesspressure": "Process pressure",
+        "processconnection": "Process connection",
+        "processconnections": "Process connection",
+        "processconnectionoptions": "Process connection",
+        "connectionvariants": "Process connection",
+        "wettedmaterial": "Wetted materials",
+        "wettedmaterials": "Wetted materials",
+        "wettedpartsmaterial": "Wetted materials",
+        "materialswettedparts": "Wetted materials",
+        "surface roughness": "Wetted surface finish",
+        "surfaceroughness": "Wetted surface finish",
+        "wettedsurfacefinish": "Wetted surface finish",
+        "protection": "Ingress protection",
+        "protectionrating": "Ingress protection",
+        "degreeofprotection": "Ingress protection",
+        "communication": "Communication interface",
+        "iolink": "Communication interface",
+        "ste p response": "Response time",
+        "stepresponse": "Response time",
+        "stepresponsetime": "Response time",
+        "responsetime": "Response time",
+        "ste p response time t90": "Response time",
+        "output": "Output / signal",
+        "outputs": "Output / signal",
+        "outputsignal": "Output / signal",
+        "outputtype": "Output / signal",
+        "outputoptions": "Output / signal",
+        "currentoutput": "Output / signal",
+        "accuracy": "Accuracy",
+        "deviation": "Accuracy",
+        "maximummeasuringerror": "Maximum measuring error",
+        "maxmeasuringerror": "Maximum measuring error",
+        "standarderrorofmeasurement": "Standard error of measurement",
+        "ambienttemperature": "Ambient temperature",
+        "minimummediumdensity": "Minimum medium density",
+    }
+    if key in aliases:
+        return aliases[key]
+    if key == "measuringrange" or key == "pressurerange" or key == "pressuremeasuringrange":
+        if "pressure" in family:
+            return "Pressure measuring range"
+        if "flow" in family:
+            return "Flow measuring range"
+        if "force" in family:
+            return "Force measuring range"
+        if "temperature" in family:
+            return "Temperature range"
+        if "level" in family:
+            return "Level measuring range"
+    if key in {"flowmeasuringrange", "measuringrangeflow"}:
+        return "Flow measuring range"
+    return label
+
+
+def _comparison_specs(product: dict) -> dict:
+    """Return comparison-ready specs, combining only true label synonyms."""
+    result = {}
+    for label, value in product.get("specs", {}).items():
+        canonical = _canonical_spec_label(product, label)
+        if canonical in result and value not in result[canonical]:
+            result[canonical] += "; " + str(value)
+        else:
+            result[canonical] = str(value)
+    return result
+
+
 def generate_html(product_a: dict, product_b: dict) -> str:
-    all_spec_names = list(dict.fromkeys(
-        list(product_a["specs"].keys()) + list(product_b["specs"].keys())
-    ))
+    specs_a = _comparison_specs(product_a)
+    specs_b = _comparison_specs(product_b)
+    all_spec_names = list(dict.fromkeys(list(specs_a) + list(specs_b)))
     spec_rows = ""
     for spec_name in all_spec_names:
-        val_a = escape(str(product_a["specs"].get(spec_name, "Not listed in database")))
-        val_b = escape(str(product_b["specs"].get(spec_name, "Not listed in database")))
+        val_a = escape(specs_a.get(spec_name, "Not specified in cited source"))
+        val_b = escape(specs_b.get(spec_name, "Not specified in cited source"))
         spec_rows += f"""                <tr>
                     <td>{escape(spec_name)}</td>
                     <td class="baumer-col">{val_a}</td>
@@ -333,7 +413,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         <div class="data-warning">
             <strong>Evidence check:</strong> Values shown as manufacturer-sourced are transcribed from the linked
             source for the named family or article. Family-level values may not apply to every configuration.
-            “Not listed in database” means unknown, not absent. Competitor notes are limited to the linked model
+            “Not specified in cited source” means the linked source does not state the value for that model or configuration; it does not mean the product lacks the feature. Competitor notes are limited to the linked model
             and source. Confirm exact article numbers, configuration and approvals before making a customer claim.
         </div>
 
