@@ -11,7 +11,8 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LBFS-2",
         "family": "Level",
         "part": "Product family — select exact article number for application",
-        "image": "",
+        "image": "https://static-data2.manualslib.com/product-images/905/2001990/baumer-cleverlevel-lbfs-series.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Point-level detection using Baumer CleverLevel frequency-sweep technology.",
         "points": [
             "Baumer lists process temperatures up to 150 °C and process pressure up to 100 bar for the LBFS-2 family.",
@@ -134,7 +135,8 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PF20",
         "family": "Flow",
         "part": "Family entry — select exact article number",
-        "image": "",
+        "image": "https://www.profess.cz/resource/1533196441924/pci/849/12393/13651/flexflow-pf20s.webp",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Flow-rate sensor family for aqueous media in closed systems, for hygienic and industrial applications.",
         "points": [
             "Baumer describes PF20 for aqueous media in closed systems, independent of conductivity.",
@@ -212,7 +214,8 @@ BAUMER_PRODUCTS = {
         "name": "CombiTemp TE2 compact temperature transmitter",
         "family": "Temperature",
         "part": "Family entry — example article TE2-1.3.7020.0050.0",
-        "image": "",
+        "image": "https://gtsgauges.com.au/cdn/shop/products/baumer-te2-temperature-transmitter.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "summary": "Compact temperature transmitter with Pt100 sensing and 4–20 mA output in the cited example configuration.",
         "points": [
             "The cited Baumer GB example article specifies a process temperature range of −50 to 125 °C.",
@@ -692,7 +695,8 @@ COMPETITOR_PRODUCTS = {
     "SICK LFP Inox": {
         "name": "SICK LFP Inox level sensor",
         "manufacturer": "SICK",
-        "image": "",
+        "image": "https://cdn.sick.com/media/pim/7/17/417/IM0058417.png",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Guided-wave radar level sensor",
         "points": [
             "SICK describes LFP Inox for hygienic level measurement, with a rod probe that can be cut to length up to 4,000 mm.",
@@ -717,7 +721,8 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGAPULS C 21": {
         "name": "VEGA VEGAPULS C 21 radar level sensor",
         "manufacturer": "VEGA",
-        "image": "",
+        "image": "https://img.directindustry.com/images_di/photo-g/4560054-18519443.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Non-contact radar level sensor",
         "points": [
             "VEGA identifies VEGAPULS C 21 as a wired radar sensor for continuous level measurement.",
@@ -766,7 +771,8 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Cerabar PMP23": {
         "name": "Endress+Hauser Cerabar PMP23 pressure transmitter",
         "manufacturer": "Endress+Hauser",
-        "image": "",
+        "image": "https://media.automation24.com/Artikelbilder/ShopWebP800px/106240_2.webp",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Hygienic pressure transmitter",
         "points": [
             "Endress+Hauser describes PMP23 as a compact absolute or gauge pressure transmitter for hygienic applications.",
@@ -791,7 +797,8 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Ceraphant PTP31B": {
         "name": "Endress+Hauser Ceraphant PTP31B pressure switch",
         "manufacturer": "Endress+Hauser",
-        "image": "",
+        "image": "https://www.quicktimeonline.com/assets/images/products/endress-hauser-ptp31b.jpg",
+        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
         "family": "Electronic pressure switch",
         "points": [
             "Endress+Hauser describes PTP31B as a pressure switch for monitoring absolute and gauge pressure in gases, steam and liquids.",
