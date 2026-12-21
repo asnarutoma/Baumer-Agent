@@ -708,7 +708,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked",
         "article_number_status": "Family entry; exact probe, display and output configuration required",
         "cova_starter": "If you need to distinguish products or control chemical concentration in-line, could the PAC50S’s 1 µS/cm sensitivity and programmable concentration measurement help you identify media changes earlier?",
-        "competitors": ["Endress+Hauser Smartec CLD18", "Endress+Hauser Indumax CLS54D"]
+        "competitors": ["Endress+Hauser Smartec CLD18", "Endress+Hauser Indumax CLS54D", "Endress+Hauser Memosens CLS82E", "Yokogawa ISC40"]
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
@@ -2528,7 +2528,8 @@ COMPETITOR_PRODUCTS.update({
         "name": "Siemens SITRANS FM100 compact electromagnetic flowmeter",
         "manufacturer": "Siemens",
         "family": "Compact electromagnetic flowmeter with integrated temperature measurement",
-        "image_source": "No manufacturer image URL recorded in this comparison entry.",
+        "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/7v0pSGBqJruLabThRoUB38/en-US/sitrans-fm-100-product-tc-1200x600.jpg?auto=format%2Ccompress&crop=faces%2Cedges&fit=crop&h=600&q=60&w=1200",
+        "image_source": "Official Siemens SITRANS FM100 product image from Siemens product page.",
         "points": [
             "FM100 combines electromagnetic flow measurement and an integrated PT1000 temperature sensor in one compact instrument, with IO-Link.",
             "Siemens lists DN15, DN20, DN25 and DN50 sizes, a flow range of 0.015–650 l/min and accuracy below ±0.8 % of reading plus 0.5 % of full scale.",
@@ -2556,7 +2557,8 @@ COMPETITOR_PRODUCTS.update({
         "name": "Endress+Hauser Smartec CLD18 compact conductivity measuring system",
         "manufacturer": "Endress+Hauser",
         "family": "Integrated toroidal / inductive conductivity measuring system",
-        "image_source": "No manufacturer image URL recorded in this comparison entry.",
+        "image": "https://www.endress.com/__image/a/23334/k/cf39921feaa46f8aade68ec242a2005de8b29199/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/CLD18.jpg",
+        "image_source": "Official Endress+Hauser CLD18 product image from the manufacturer product page.",
         "points": [
             "CLD18 combines the inductive conductivity sensor and transmitter in one compact hygienic measuring system, making its overall architecture a closer PAC50S comparison than a sensor-only probe.",
             "It is designed for beverage applications, CIP return monitoring, concentration control, product monitoring and leakage monitoring.",
