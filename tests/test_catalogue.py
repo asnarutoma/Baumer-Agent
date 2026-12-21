@@ -64,7 +64,7 @@ class CatalogueTests(unittest.TestCase):
         html = generate_html(baumer, competitor)
         self.assertIn(baumer["source_url"], html)
         self.assertIn(competitor["source_url"], html)
-        self.assertIn("Not specified in cited source", html)
+        self.assertIn("Additional manufacturer specifications", html)
         self.assertIn("Evidence check", html)
         self.assertIn("comparison-note", html)
 
