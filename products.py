@@ -3563,13 +3563,13 @@ COMPETITOR_PRODUCTS.update({
             "Construction": "Integral or remote sensor/transmitter; transmitter model and sensor combination are order-code dependent",
             "Nominal diameter": "2.5–500 mm (DN2.5–DN500); integral type up to DN400",
             "Flow velocity range (liquids)": "0.1–10 m/s; minimum span 0.5 m/s with option E21",
-            "Accuracy": "±0.3 % of rate standard; ±0.15 % high-grade for DN25–DN200 at 1–10 m/s. Low-velocity accuracy is specified separately in mm/s",
-            "Repeatability": "DN2.5–400: ±0.1 % of rate at ≥1 m/s; ±0.05 % of rate ±0.5 mm/s below 1 m/s",
-            "Minimum fluid conductivity": "Size-dependent: ≥1 µS/cm for DN15–DN125; higher limits apply at the smallest and largest sizes",
+            "Accuracy": "±0.3 % of rate standard (DN2.5–400); DN500 ±0.35 % of rate ±1.0 mm/s below 0.3 m/s; ±0.15 % high-grade for DN25–DN200 at 1–10 m/s",
+            "Repeatability": "DN2.5–400: ±0.1 % of rate at ≥1 m/s; ±0.05 % of rate ±0.5 mm/s below 1 m/s. DN500: ±0.2 % at ≥1 m/s; ±0.1 % ±1 mm/s below 1 m/s",
+            "Minimum fluid conductivity": "DN2.5–10 ≥5 µS/cm; DN15–125 ≥1 µS/cm; DN150–400 ≥3 µS/cm; DN500 ≥20 µS/cm",
             "Liner material": "PFA or 99.8 % alumina ceramic",
             "Electrode materials": "316L, Hastelloy C, platinum-iridium, tantalum, titanium, tungsten carbide; options vary by construction",
             "Process temperature": "PFA remote −40 to +160 °C; integral −40 to +130 °C. Ceramic remote −10 to +180 °C; integral −10 to +130 °C",
-            "Process pressure": "Size-, lining- and connection-dependent; standard and ASME Class 600 high-pressure versions have separate pressure/temperature ratings",
+            "Process pressure": "Size/liner/connection dependent; high-pressure PFA ASME Class 600 option: approx. 9.92 MPa at 37.8 °C, derating to approx. 8.27 MPa at 93.3 °C",
             "Process connections": "Wafer, flanged, threaded/weld union and hygienic clamp/union/butt-weld options; availability depends on size and lining",
             "Outputs": "4–20 mA current, pulse/frequency and status I/O; channel count and active/passive mode depend on transmitter",
             "Communication interface": "HART 7, BRAIN, Modbus, FOUNDATION Fieldbus, PROFIBUS PA or EtherNet/IP; transmitter-dependent",
@@ -3579,7 +3579,7 @@ COMPETITOR_PRODUCTS.update({
             "Verification": "Built-in verification; standard/enhanced verification with FSA130 tool",
             "Functional safety": "IEC 61508: SIL2 simplex or SIL3 redundant configuration, subject to safety manual and ordered option",
             "Explosion protection": "IECEx, ATEX, FM/FMc and other regional approvals; sensor/transmitter pairing is configuration-dependent",
-            "Wetted materials": "PFA or ceramic liner; electrode alloy and gasket materials selected by order code"
+                    "Ambient temperature": "−40 to +60 °C (hazardous-area and process-temperature limits may reduce this)",
         },
         "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/flow-meters/magnetic-flowmeters/admag-total-insight/admag-axg-admagti-magnetic-flowmeters/",
         "source_label": "Yokogawa UK — ADMAG AXG product page",
@@ -3610,7 +3610,7 @@ COMPETITOR_PRODUCTS.update({
             "Construction": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Diagnostics": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Verification": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
-            "Wetted materials": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
+                    "Ambient temperature": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
         }
     },
 
