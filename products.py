@@ -869,6 +869,14 @@ BAUMER_PRODUCTS = {
             "Electrode material": "AISI 316L; Hastelloy C; titanium; tantalum (configuration-dependent)",
             "Damping": "0.2–1000 s"
         },
+        "spec_sources": {
+            "Process temperature": "https://media.baumer.com/mamfile_2196259.pdf",
+            "Process pressure": "https://media.baumer.com/mamfile_2196259.pdf",
+            "Nominal diameter": "https://media.baumer.com/mamfile_2196259.pdf",
+            "Process connection": "https://media.baumer.com/mamfile_2196259.pdf",
+            "Wetted liner materials": "https://media.baumer.com/mamfile_2196259.pdf",
+            "Electrode material": "https://media.baumer.com/mamfile_2196259.pdf"
+        },
         "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/flow-measurement/volume-flow-measurement/flow-meters-for-industrial-applications/pf75s/p/42442",
         "additional_sources": [{"label": "Baumer PF75H/S operating instructions", "url": "https://media.baumer.com/Baumer_PF75x_OI_US.pdf"}, {"label": "Baumer PF75S datasheet (2025-01-10)", "url": "https://media.baumer.com/mamfile_2196259.pdf"}],
         "source_label": "Baumer GB — CombiFlow PF75S",
