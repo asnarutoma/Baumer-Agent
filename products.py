@@ -575,6 +575,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer — PAD20H/S bubble detection",
         "evidence_status": "Baumer product-family page checked",
         "article_number_status": "Family entry; exact variant and order code required",
+        "cova_starter": "If entrained air or gas bubbles are affecting filling, dosing or product quality, could PAD20 detect those bubbles directly in the liquid and give operators an earlier indication of a process problem?",
         "competitors": [],
     },
     "PBMN-24B19RA21448202000": {
@@ -717,7 +718,7 @@ BAUMER_PRODUCTS = {
         "image_source": "Official Baumer PAD20 product photograph",
         "summary": "Hygienic sensor for detecting air and gas bubbles in liquid media using the DC value.",
         "points": ["Measures air and gas bubbles based on the medium DC value; this is not a conductivity measurement.","Baumer lists a step response below 150 ms and minimum flow velocity above 0.1 m/s.","The cited article includes IO-Link 1.1, PNP/NPN/push-pull output options and hygienic approvals."],
-        "specs": {"Measuring principle":"Air and gas bubble detection based on DC value","Media characteristics":"DC > 1.5","Step response time":"<150 ms","Minimum flow velocity":">0.1 m/s","Conductivity limit":"<20 mS/cm","IO-Link":"Version 1.1; Class A; COM2 38.4 kbaud; cycle time ≥6.4 ms; SIO mode","Output type":"PNP; NPN; digital push-pull","Switching logic":"NO/NC; active high/active low","Wetted materials":"PEEK Natura; AISI 316L (1.4404)","Wetted surface finish":"Ra ≤0.8 µm","Approvals":"FDA 21 CFR 177.2415; 3-A 74-07; EHEDG EL Class I; cULus"},
+        "specs": {"Measuring principle":"Air and gas bubble detection based on DC value","Media characteristics":"DC > 1.5","Step response time":"<150 ms","Minimum flow velocity":">0.1 m/s","Conductivity limit":"<20 mS/cm","IO-Link":"Version 1.1; Class A; COM2 38.4 kbaud; cycle time ≥6.4 ms; SIO mode","Output type":"PNP; NPN; digital push-pull","Switching logic":"NO/NC; active high/active low","Wetted materials":"PEEK Natura; AISI 316L (1.4404)","Wetted surface finish":"Ra ≤0.8 µm","Approvals":"FDA 21 CFR 177.2415; 3-A 74-07; EHEDG EL Class I; cULus",},
         "source_url": "https://www.baumer.com/int/en/product-overview/process-sensors/liquid-analysis/detection-of-air-and-gas-bubbles/analysis-sensor-detecting-air-and-gas-bubbles/pad20h-b01-33a030-213-0030/p/45666",
         "source_label": "Baumer — PAD20H-B01.33A030.213.0030",
         "evidence_status": "Specific official Baumer article page checked",
@@ -733,7 +734,7 @@ BAUMER_PRODUCTS = {
         "image_source": "Official Baumer PAD20 product photograph (representative family image)",
         "summary": "Industrial PAD20S sensor for detecting air and gas bubbles in liquid media.",
         "points": ["Measures air and gas bubbles based on the DC value, rather than measuring conductivity.","The cited PAD20S article specifies a step response below 150 ms and IO-Link 1.1.","Output type and hygiene approvals are article-specific; confirm the selected order code."],
-        "specs": {"Measuring principle":"Air and gas bubble detection based on DC value","Media characteristics":"DC > 1.5","Step response time":"<150 ms","Minimum flow velocity":">0.1 m/s","Conductivity limit":"<20 mS/cm","IO-Link":"Version 1.1; Class A; COM2 38.4 kbaud; cycle time ≥6.4 ms; SIO mode","Output type":"PNP","Switching logic":"NO/NC; active high/active low","Wetted materials":"PEEK Natura; AISI 316L (1.4404)","Wetted surface finish":"Ra ≤0.8 µm","Approvals":"FDA 21 CFR 177.2415; cULus"},
+        "specs": {"Measuring principle":"Air and gas bubble detection based on DC value","Media characteristics":"DC > 1.5","Step response time":"<150 ms","Minimum flow velocity":">0.1 m/s","Conductivity limit":"<20 mS/cm","IO-Link":"Version 1.1; Class A; COM2 38.4 kbaud; cycle time ≥6.4 ms; SIO mode","Output type":"PNP","Switching logic":"NO/NC; active high/active low","Wetted materials":"PEEK Natura; AISI 316L (1.4404)","Wetted surface finish":"Ra ≤0.8 µm","Approvals":"FDA 21 CFR 177.2415; cULus",},
         "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/liquid-analysis/detection-of-air-and-gas-bubbles/analysis-sensor-detecting-air-and-gas-bubbles/pad20s-b01-33g070-301-0000/p/45670",
         "source_label": "Baumer — PAD20S-B01.33G070.301.0000",
         "evidence_status": "Specific official Baumer article page checked",
@@ -765,7 +766,7 @@ BAUMER_PRODUCTS = {
             "Switching logic": "High-active; low-active",
             "Wetted materials": "PEEK Natura; AISI 304 (1.4301)",
             "Wetted surface finish": "Ra ≤0.8 µm",
-            "Approvals": "cULus; WHG overfill/leakage approval pending on cited page"
+            "Approvals": "cULus; WHG overfill/leakage approval pending on cited page",
         },
         "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2-01112-0/p/94729",
         "source_label": "Baumer — LBFS-2.01112.0",
@@ -799,7 +800,7 @@ BAUMER_PRODUCTS = {
             "Switching logic": "NO/NC; active high/active low",
             "Wetted materials": "PEEK Natura; AISI 316L (1.4404)",
             "Wetted surface finish": "Ra ≤0.8 µm",
-            "Approvals": "3-A 74-07; EHEDG EL Class I; FDA 21 CFR 177.2415; cULus"
+            "Approvals": "3-A 74-07; EHEDG EL Class I; FDA 21 CFR 177.2415; cULus",
         },
         "source_url": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-frequent-media-change/pl20h---adaptive-trigger/p/42106",
         "source_label": "Baumer — CleverLevel PL20H",
