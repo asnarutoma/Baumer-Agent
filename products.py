@@ -1726,7 +1726,7 @@ COMPETITOR_PRODUCTS = {
         "source_label": "ifm GB — SM6001",
         "evidence_status": "Manufacturer product page checked",
         "comparison_note": "Useful competitor candidate for water and cooling-loop flow projects. Not a direct equivalent to PF20/PFT23: compare conductive media requirement, pipe size, flow units, accuracy, temperature measurement and installation constraints.",
-    },,
+    },
 
     "Endress+Hauser iTHERM TM131": {
         "name": "Endress+Hauser iTHERM ModuLine TM131",
