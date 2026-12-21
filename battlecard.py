@@ -1,21 +1,28 @@
 """Baumer Product Battlecard Generator.
 
 Generates HTML battlecards comparing Baumer products against competitors.
+Competitor is auto-suggested based on the Baumer product selected.
+
 Usage:
-    python battlecard.py "LBFS-2" "IFM LK3124"
-    python battlecard.py "PBMN" "WIKA A-10"
+    python battlecard.py "LBFS-2"              # auto-suggest competitor
+    python battlecard.py "PBMN" "WIKA A-10"    # explicit competitor
+    python battlecard.py --list                # list all products
 """
 
 import sys
 from pathlib import Path
 from html import escape
 
-# Known product data for common comparisons
-PRODUCTS = {
+# ---------------------------------------------------------------------------
+# Product database: Baumer main lines with auto-suggested competitors
+# ---------------------------------------------------------------------------
+
+BAUMER_PRODUCTS = {
+    # --- Level ---
     "LBFS-2": {
         "name": "CleverLevel LBFS-2",
+        "family": "Level",
         "part": "LBFS-2.01111.0",
-        "manufacturer": "Baumer",
         "image": "https://media.rs-online.com/R1871813-01.jpg",
         "points": [
             "Frequency sweep technology — immune to media buildup",
@@ -31,54 +38,324 @@ PRODUCTS = {
             "Media compatibility": "DC > 1.5, all media types",
             "Viscous media": "Auto-compensates for adhesion",
         },
+        "competitors": ["IFM LK3124", "E+H Liquiphant", "VEGA VEGAPOINT"],
     },
-    "IFM LK3124": {
-        "name": "IFM LK3124",
-        "part": "LK3124",
-        "manufacturer": "IFM",
+    "LBFI": {
+        "name": "CleverLevel LBFI",
+        "family": "Level",
+        "part": "LBFI-...",
         "image": "",
         "points": [
-            "Capacitive measuring principle",
-            "Standard IO-Link interface",
-            "Established installed base",
-            "Plastic housing standard",
+            "Interface detection (oil/water, emulsion)",
+            "Frequency sweep technology",
+            "Hygienic and industrial versions",
+            "IO-Link optional",
         ],
         "specs": {
-            "Measuring principle": "Capacitive",
-            "Max process temp": "100°C",
-            "Hysteresis": "±1 mm",
-            "Repeatability": "±1 mm",
-            "Media compatibility": "Liquids",
-            "Viscous media": "May false-trigger from buildup",
+            "Measuring principle": "Frequency sweep",
+            "Application": "Interface detection",
+            "Media": "Two immiscible liquids",
         },
+        "competitors": ["E+H Liquiphant", "IFM LK3124", "VEGA VEGAPOINT"],
     },
+    "LFFS": {
+        "name": "CleverLevel LFFS",
+        "family": "Level",
+        "part": "LFFS-...",
+        "image": "",
+        "points": [
+            "Extended probe for top/side mounting",
+            "Up to 200°C process temperature",
+            "Hygienic sliding connection options",
+            "For viscous and sticky media",
+        ],
+        "specs": {
+            "Measuring principle": "Frequency sweep",
+            "Max process temp": "200°C",
+            "Probe length": "Up to 250 mm adjustable",
+        },
+        "competitors": ["E+H Liquiphant", "VEGA VEGAPOINT"],
+    },
+    "PAD20": {
+        "name": "PAD20 Bubble Detector",
+        "family": "Level",
+        "part": "PAD20-...",
+        "image": "",
+        "points": [
+            "Bubble and foam detection",
+            "For hygienic applications",
+            "Frequency sweep technology",
+            "CIP/SIP capable",
+        ],
+        "specs": {
+            "Application": "Bubble/foam detection",
+            "Media": "Aerated liquids",
+        },
+        "competitors": ["IFM LK3124", "E+H Liquiphant"],
+    },
+    # --- Pressure ---
     "PBMN": {
-        "name": "PBMN Pressure Sensor",
+        "name": "PBMN Pressure Transmitter",
+        "family": "Pressure",
         "part": "PBMN-24B...",
-        "manufacturer": "Baumer",
         "image": "",
         "points": [
             "Piezo-resistive silicon technology",
             "Active temperature compensation",
             "Hygienic flush membrane variants",
             "IO-Link option available",
+            "Accuracy ≤0.1% FS",
         ],
         "specs": {
             "Measuring principle": "Piezo-resistive",
             "Accuracy": "≤0.1% FS",
-            "Process connection": "G1/2, G1, hygienic",
+            "Process connection": "G1/2, G1, hygienic flush",
             "Outputs": "4-20 mA, IO-Link optional",
+            "Ranges": "-0.1...0.1 bar to 0...1600 bar",
+        },
+        "competitors": ["WIKA A-10", "IFM PN7094", "E+H Cerabar"],
+    },
+    "PBMH": {
+        "name": "PBMH Pressure Transmitter",
+        "family": "Pressure",
+        "part": "PBMH-...",
+        "image": "",
+        "points": [
+            "High pressure variants",
+            "Hygienic and industrial versions",
+            "Flush membrane options",
+            "IO-Link available",
+        ],
+        "specs": {
+            "Measuring principle": "Piezo-resistive",
+            "Process connection": "Hygienic, industrial",
+            "Outputs": "4-20 mA, IO-Link",
+        },
+        "competitors": ["WIKA A-10", "IFM PN7094", "E+H Cerabar"],
+    },
+    "PDR": {
+        "name": "PDR Pressure Transmitter",
+        "family": "Pressure",
+        "part": "PDR-...",
+        "image": "",
+        "points": [
+            "Compact pressure transmitter",
+            "Cost-effective solution",
+            "Industrial applications",
+        ],
+        "specs": {
+            "Type": "Compact transmitter",
+            "Outputs": "4-20 mA",
+        },
+        "competitors": ["WIKA A-10", "IFM"],
+    },
+    # --- Temperature ---
+    "PT20": {
+        "name": "PT20 Temperature Sensor",
+        "family": "Temperature",
+        "part": "PT20-...",
+        "image": "",
+        "points": [
+            "RTD and thermocouple versions",
+            "Hygienic process connections",
+            "Fast response time (T90)",
+            "With or without transmitter",
+        ],
+        "specs": {
+            "Sensor type": "RTD (Pt100), thermocouple",
+            "Process connection": "Hygienic, threaded",
+            "Output": "Resistance, 4-20 mA with transmitter",
+        },
+        "competitors": ["IFM TN", "WIKA TR21", "E+H iTHerm"],
+    },
+    "FlexTop": {
+        "name": "FlexTop Temperature Transmitter",
+        "family": "Temperature",
+        "part": "FlexTop-...",
+        "image": "",
+        "points": [
+            "Head-mounted temperature transmitter",
+            "IO-Link capable",
+            "Programmable via FlexProgrammer",
+            "Hygienic process connections",
+        ],
+        "specs": {
+            "Type": "Head-mounted transmitter",
+            "Communication": "IO-Link, 4-20 mA",
+            "Input": "RTD, thermocouple",
+        },
+        "competitors": ["IFM TN", "WIKA TR21", "E+H iTHerm"],
+    },
+    # --- Flow ---
+    "Calorimetric Flow": {
+        "name": "Calorimetric Flow Switch",
+        "family": "Flow",
+        "part": "FD...",
+        "image": "",
+        "points": [
+            "Calorimetric measuring principle",
+            "No moving parts",
+            "For cooling water monitoring",
+            "Fast response time",
+        ],
+        "specs": {
+            "Measuring principle": "Calorimetric (thermal)",
+            "Application": "Flow switch, cooling water",
+            "Outputs": "PNP/NPN, analog optional",
+        },
+        "competitors": ["IFM SB", "Sick Flow"],
+    },
+    # --- Force ---
+    "DLM20": {
+        "name": "DLM20 Strain Sensor",
+        "family": "Force",
+        "part": "DLM20-...",
+        "image": "",
+        "points": [
+            "Strain gauge measuring principle",
+            "With PA418 display option",
+            "For force and tensile measurement",
+            "Amplifier required",
+        ],
+        "specs": {
+            "Measuring principle": "Strain gauge",
+            "Ranges": "Up to 1 kN (variants)",
+            "Display": "PA418 optional",
+            "Output": "Via amplifier",
+        },
+        "competitors": ["HBM", "Interface", "Flintec"],
+    },
+    # --- Encoders ---
+    "EIL580P": {
+        "name": "EIL580P Encoder",
+        "family": "Encoder",
+        "part": "EIL580P-...",
+        "image": "",
+        "points": [
+            "Incremental encoder",
+            "Programmable via FlexProgrammer",
+            "Industrial applications",
+            "SSI, incremental outputs",
+        ],
+        "specs": {
+            "Type": "Incremental/absolute",
+            "Outputs": "TTL, HTL, SSI",
+            "Programming": "FlexProgrammer",
+        },
+        "competitors": ["IFM", "Sick Encoder", "Turck", "Balluff"],
+    },
+    "BHF": {
+        "name": "BHF Hollow Shaft Encoder",
+        "family": "Encoder",
+        "part": "BHF-...",
+        "image": "",
+        "points": [
+            "Hollow shaft design",
+            "Incremental or absolute",
+            "Robust industrial housing",
+        ],
+        "specs": {
+            "Type": "Hollow shaft",
+            "Outputs": "Incremental, absolute",
+        },
+        "competitors": ["Sick Encoder", "Turck", "Balluff", "IFM"],
+    },
+    # --- Inductive / Proximity ---
+    "Inductive": {
+        "name": "Inductive Proximity Sensor",
+        "family": "Proximity",
+        "part": "IG...",
+        "image": "",
+        "points": [
+            "Non-contact object detection",
+            "IP67 rated",
+            "M5 to M30 threaded versions",
+            "IO-Link optional",
+        ],
+        "specs": {
+            "Type": "Inductive proximity",
+            "Sensing distance": "1–20 mm depending on variant",
+            "Outputs": "PNP/NPN, IO-Link optional",
+        },
+        "competitors": ["IFM", "Pepperl+Fuchs", "Turck", "Omron"],
+    },
+    "Photoelectric": {
+        "name": "Photoelectric Sensor",
+        "family": "Proximity",
+        "part": "O...",
+        "image": "",
+        "points": [
+            "Through-beam, retro-reflective, diffuse",
+            "Visible or infrared light",
+            "IO-Link optional",
+            "Hygienic versions available",
+        ],
+        "specs": {
+            "Type": "Photoelectric",
+            "Ranges": "Up to several metres",
+            "Outputs": "PNP/NPN, IO-Link optional",
+        },
+        "competitors": ["IFM", "Pepperl+Fuchs", "Banner"],
+    },
+}
+
+# ---------------------------------------------------------------------------
+# Competitor product database
+# ---------------------------------------------------------------------------
+
+COMPETITOR_PRODUCTS = {
+    "IFM LK3124": {
+        "name": "IFM LK3124",
+        "manufacturer": "IFM",
+        "image": "",
+        "points": [
+            "Capacitive measuring principle",
+            "Standard IO-Link interface",
+            "Established installed base",
+        ],
+        "specs": {
+            "Measuring principle": "Capacitive",
+            "Max process temp": "100°C",
+            "Media compatibility": "Liquids",
+            "Viscous media": "May false-trigger from buildup",
+        },
+    },
+    "E+H Liquiphant": {
+        "name": "E+H Liquiphant FTL31",
+        "manufacturer": "Endress+Hauser",
+        "image": "",
+        "points": [
+            "Vibrating fork principle",
+            "Established market presence",
+            "Hygienic versions available",
+        ],
+        "specs": {
+            "Measuring principle": "Vibrating fork",
+            "Max process temp": "150°C",
+            "Viscous media": "May require cleaning",
+        },
+    },
+    "VEGA VEGAPOINT": {
+        "name": "VEGA VEGAPOINT",
+        "manufacturer": "VEGA",
+        "image": "",
+        "points": [
+            "Capacitive and vibrating fork versions",
+            "Broad product range",
+            "Hygienic options",
+        ],
+        "specs": {
+            "Measuring principle": "Capacitive / vibrating fork",
+            "Max process temp": "150°C+",
         },
     },
     "WIKA A-10": {
         "name": "WIKA A-10",
-        "part": "A-10",
         "manufacturer": "WIKA",
         "image": "",
         "points": [
             "Thin-film on steel technology",
             "Compact design",
-            "Wide range of process connections",
             "Established market presence",
         ],
         "specs": {
@@ -87,6 +364,139 @@ PRODUCTS = {
             "Process connection": "G1/2, G1, NPT",
             "Outputs": "4-20 mA",
         },
+    },
+    "IFM PN7094": {
+        "name": "IFM PN7094",
+        "manufacturer": "IFM",
+        "image": "",
+        "points": [
+            "Ceramic measuring cell",
+            "IO-Link standard",
+            "Compact housing",
+        ],
+        "specs": {
+            "Measuring principle": "Ceramic capacitive",
+            "Outputs": "4-20 mA, IO-Link",
+        },
+    },
+    "E+H Cerabar": {
+        "name": "E+H Cerabar M/PMC",
+        "manufacturer": "Endress+Hauser",
+        "image": "",
+        "points": [
+            "Ceramic or metal measuring cell",
+            "Hygienic versions",
+            "IO-Link / HART / PROFIBUS",
+        ],
+        "specs": {
+            "Measuring principle": "Ceramic/metal capacitive",
+            "Outputs": "4-20 mA, digital protocols",
+        },
+    },
+    "IFM TN": {
+        "name": "IFM TN Temperature Sensor",
+        "manufacturer": "IFM",
+        "image": "",
+        "points": ["RTD/thermocouple", "Compact design", "IO-Link option"],
+        "specs": {"Sensor type": "RTD, thermocouple", "Output": "4-20 mA, IO-Link"},
+    },
+    "WIKA TR21": {
+        "name": "WIKA TR21",
+        "manufacturer": "WIKA",
+        "image": "",
+        "points": ["Bayonet or threaded", "RTD/thermocouple", "Industrial"],
+        "specs": {"Sensor type": "RTD, thermocouple"},
+    },
+    "E+H iTHerm": {
+        "name": "E+H iTHerm Temperature",
+        "manufacturer": "Endress+Hauser",
+        "image": "",
+        "points": ["Hygienic design", "Fast response", "With transmitter option"],
+        "specs": {"Sensor type": "RTD, thermocouple", "Design": "Hygienic"},
+    },
+    "IFM SB": {
+        "name": "IFM SB Flow Switch",
+        "manufacturer": "IFM",
+        "image": "",
+        "points": ["Calorimetric principle", "No moving parts", "Cooling water"],
+        "specs": {"Measuring principle": "Calorimetric"},
+    },
+    "Sick Flow": {
+        "name": "Sick Flow Sensor",
+        "manufacturer": "Sick",
+        "image": "",
+        "points": ["Calorimetric", "Industrial"],
+        "specs": {"Measuring principle": "Calorimetric"},
+    },
+    "HBM": {
+        "name": "HBM Force Sensor",
+        "manufacturer": "HBM",
+        "image": "",
+        "points": ["Strain gauge", "Precision force measurement"],
+        "specs": {"Measuring principle": "Strain gauge"},
+    },
+    "Interface": {
+        "name": "Interface Load Cell",
+        "manufacturer": "Interface",
+        "image": "",
+        "points": ["Strain gauge load cell", "Wide range"],
+        "specs": {"Measuring principle": "Strain gauge"},
+    },
+    "Flintec": {
+        "name": "Flintec Load Cell",
+        "manufacturer": "Flintec",
+        "image": "",
+        "points": ["Strain gauge", "Industrial weighing"],
+        "specs": {"Measuring principle": "Strain gauge"},
+    },
+    "Sick Encoder": {
+        "name": "Sick Encoder",
+        "manufacturer": "Sick",
+        "image": "",
+        "points": ["Incremental/absolute", "Industrial"],
+        "specs": {"Type": "Encoder"},
+    },
+    "Turck": {
+        "name": "Turck Encoder",
+        "manufacturer": "Turck",
+        "image": "",
+        "points": ["Incremental/absolute", "Hollow shaft options"],
+        "specs": {"Type": "Encoder"},
+    },
+    "Balluff": {
+        "name": "Balluff Encoder",
+        "manufacturer": "Balluff",
+        "image": "",
+        "points": ["Incremental/absolute", "Industrial"],
+        "specs": {"Type": "Encoder"},
+    },
+    "IFM": {
+        "name": "IFM Sensor",
+        "manufacturer": "IFM",
+        "image": "",
+        "points": ["Broad sensor range", "IO-Link", "Industrial"],
+        "specs": {"Type": "Various"},
+    },
+    "Pepperl+Fuchs": {
+        "name": "Pepperl+Fuchs Sensor",
+        "manufacturer": "Pepperl+Fuchs",
+        "image": "",
+        "points": ["Inductive/photoelectric", "Ex certified options"],
+        "specs": {"Type": "Various"},
+    },
+    "Omron": {
+        "name": "Omron Sensor",
+        "manufacturer": "Omron",
+        "image": "",
+        "points": ["Inductive/photoelectric", "Compact"],
+        "specs": {"Type": "Various"},
+    },
+    "Banner": {
+        "name": "Banner Sensor",
+        "manufacturer": "Banner",
+        "image": "",
+        "points": ["Photoelectric", "Wide range"],
+        "specs": {"Type": "Photoelectric"},
     },
 }
 
@@ -138,6 +548,16 @@ CSS = """
             font-size: 12px;
             font-weight: 600;
             margin-top: 10px;
+        }
+        .family-tag {
+            display: inline-block;
+            background: var(--baumer-blue-lighter);
+            color: var(--baumer-blue);
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 8px;
         }
         .products {
             display: grid;
@@ -242,9 +662,19 @@ CSS = """
 """
 
 
-def find_product(query: str) -> dict | None:
+def find_baumer_product(query: str) -> dict | None:
     query_lower = query.lower()
-    for key, data in PRODUCTS.items():
+    for key, data in BAUMER_PRODUCTS.items():
+        if key.lower() in query_lower or query_lower in key.lower():
+            return {**data, "key": key}
+        if data["name"].lower() in query_lower:
+            return {**data, "key": key}
+    return None
+
+
+def find_competitor_product(query: str) -> dict | None:
+    query_lower = query.lower()
+    for key, data in COMPETITOR_PRODUCTS.items():
         if key.lower() in query_lower or query_lower in key.lower():
             return data
         if data["name"].lower() in query_lower:
@@ -252,21 +682,23 @@ def find_product(query: str) -> dict | None:
     return None
 
 
-def render_product_card(product: dict, is_baumer: bool) -> str:
+def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str:
     card_class = "product-card baumer" if is_baumer else "product-card competitor"
-    heading_color_style = "" if is_baumer else ' style="color: #555;"'
+    heading_style = "" if is_baumer else ' style="color: #555;"'
     part_bg = "var(--baumer-blue-lighter)" if is_baumer else "#f0f0f0"
 
-    if product["image"]:
+    family_tag = f'<span class="family-tag">{escape(family)}</span>' if family else ""
+
+    if product.get("image"):
         image_html = f'<img src="{escape(product["image"])}" alt="{escape(product["name"])}" class="product-image">'
     else:
         image_html = '<div class="product-image-placeholder">Product image</div>'
 
-    points_html = "".join(f"<li>{escape(p)}</li>" for p in product["points"])
+    points_html = "".join(f"<li>{escape(p)}</li>" for p in product.get("points", []))
 
     return f"""            <div class="{card_class}">
-                <h2{heading_color_style}>{escape(product["name"])}</h2>
-                <div class="part-number" style="background: {part_bg};">{escape(product["part"])}</div>
+                <h2{heading_style}>{escape(product["name"])}{family_tag}</h2>
+                <div class="part-number" style="background: {part_bg};">{escape(product.get("part", product.get("manufacturer", "")))}</div>
                 {image_html}
                 <ul class="talking-points" style="margin-top: 15px;">
                     {points_html}
@@ -275,8 +707,10 @@ def render_product_card(product: dict, is_baumer: bool) -> str:
 
 
 def generate_html(product_a: dict, product_b: dict) -> str:
-    # Build specs table rows
-    all_spec_names = list(product_a["specs"].keys())
+    # Build specs table — union of all spec keys
+    all_spec_names = list(dict.fromkeys(
+        list(product_a["specs"].keys()) + list(product_b["specs"].keys())
+    ))
     spec_rows = ""
     for spec_name in all_spec_names:
         val_a = escape(product_a["specs"].get(spec_name, "—"))
@@ -291,7 +725,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     talking_html = "".join(f"                <li>{escape(p)}</li>\n" for p in TALKING_POINTS)
     discovery_html = "".join(f"                <li>{escape(q)}</li>\n" for q in DISCOVERY_QUESTIONS)
 
-    card_a = render_product_card(product_a, is_baumer=True)
+    card_a = render_product_card(product_a, is_baumer=True, family=product_a.get("family", ""))
     card_b = render_product_card(product_b, is_baumer=False)
 
     return f"""<!DOCTYPE html>
@@ -306,7 +740,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     <div class="container">
         <div class="header">
             <h1>Product Battlecard</h1>
-            <div class="subtitle">Point level detection comparison</div>
+            <div class="subtitle">{escape(product_a.get("family", "Product"))} comparison</div>
             <span class="baumer-tag">Baumer UK &amp; Ireland</span>
         </div>
         
@@ -346,28 +780,56 @@ def generate_html(product_a: dict, product_b: dict) -> str:
 </html>"""
 
 
+def list_products() -> None:
+    print("Baumer products:\n")
+    current_family = None
+    for key, data in BAUMER_PRODUCTS.items():
+        if data["family"] != current_family:
+            current_family = data["family"]
+            print(f"\n  {current_family.upper()}")
+        competitors = ", ".join(data.get("competitors", []))
+        print(f"    {key:20s} → {data['name']}")
+        if competitors:
+            print(f"    {'':20s}   competitors: {competitors}")
+    print("\nCompetitor products:\n")
+    for key in COMPETITOR_PRODUCTS:
+        print(f"    {key}")
+
+
 def main() -> None:
-    if len(sys.argv) < 3:
-        print("Usage: python battlecard.py <baumer_product> <competitor_product>")
-        print("\nAvailable products:")
-        for key, data in PRODUCTS.items():
-            print(f"  - {key}: {data['name']} ({data['manufacturer']})")
-        sys.exit(1)
+    if len(sys.argv) < 2 or sys.argv[1] == "--list":
+        list_products()
+        if len(sys.argv) < 2:
+            sys.exit(0)
 
     query_a = sys.argv[1]
-    query_b = sys.argv[2]
-
-    product_a = find_product(query_a)
-    product_b = find_product(query_b)
+    product_a = find_baumer_product(query_a)
 
     if not product_a:
-        print(f"Product not found: {query_a}")
-        print(f"Available: {', '.join(PRODUCTS.keys())}")
+        print(f"Baumer product not found: {query_a}")
+        print("Run with --list to see available products.")
         sys.exit(1)
-    if not product_b:
-        print(f"Product not found: {query_b}")
-        print(f"Available: {', '.join(PRODUCTS.keys())}")
-        sys.exit(1)
+
+    # Auto-suggest competitor or use explicit one
+    if len(sys.argv) >= 3:
+        query_b = sys.argv[2]
+        product_b = find_competitor_product(query_b)
+        if not product_b:
+            print(f"Competitor product not found: {query_b}")
+            print("Run with --list to see available competitors.")
+            sys.exit(1)
+    else:
+        # Auto-suggest first competitor
+        comp_keys = product_a.get("competitors", [])
+        if not comp_keys:
+            print(f"No competitors mapped for {product_a['name']}.")
+            print("Please specify a competitor explicitly.")
+            sys.exit(1)
+        product_b = COMPETITOR_PRODUCTS.get(comp_keys[0])
+        if not product_b:
+            print(f"Competitor '{comp_keys[0]}' not found in database.")
+            sys.exit(1)
+        print(f"Auto-suggested competitor: {product_b['name']}")
 
     name_a = product_a["name"].replace(" ", "_").replace("/", "_")
     name_b = product_b["name"].replace(" ", "_").replace("/", "_")
@@ -376,7 +838,7 @@ def main() -> None:
 
     html = generate_html(product_a, product_b)
     output.write_text(html)
-    print(f"Battlecard generated: {output}")
+    print(f"\nBattlecard generated: {output}")
     print(f"Open in browser: file://{output.absolute()}")
 
 

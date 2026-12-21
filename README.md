@@ -1,15 +1,16 @@
 # Baumer Product Battlecard Generator
 
-Generates visually appealing HTML battlecards comparing Baumer products against competitors. Open the generated HTML file in any browser.
+Generates visually appealing HTML battlecards comparing Baumer products against competitors. Competitor is auto-suggested based on the Baumer product selected. Open the generated HTML file in any browser.
 
 ## Features
 
+- **14 Baumer product lines** across level, pressure, temperature, flow, force, encoder, and proximity
+- **Auto-suggested competitor** for each Baumer product
 - Side-by-side product comparison with spec tables
 - Baumer blue brand styling (#003366)
-- Real product images from RS Components CDN
+- Real product images from RS Components CDN where available
 - Key talking points and discovery questions
-- Concise, bullet-point format
-- No pricing, no "winner" column — just facts
+- Concise, bullet-point format — no pricing, no "winner" column
 
 ## Setup
 
@@ -22,34 +23,45 @@ No API key required — this tool uses a local product database.
 ## Usage
 
 ```bash
-python battlecard.py "LBFS-2" "IFM LK3124"
-python battlecard.py "PBMN" "WIKA A-10"
+# Auto-suggest competitor
+python battlecard.py "LBFS-2"
+python battlecard.py "PBMN"
+python battlecard.py "PT20"
+
+# Specify competitor explicitly
+python battlecard.py "LBFS-2" "E+H Liquiphant"
+
+# List all products and competitors
+python battlecard.py --list
 ```
 
 The generated HTML file is saved to `output/` — open it in any browser.
 
-## Available products
+## Baumer product lines
 
-| Key | Product | Manufacturer |
-|-----|---------|--------------|
-| LBFS-2 | CleverLevel LBFS-2 | Baumer |
-| IFM LK3124 | IFM LK3124 | IFM |
-| PBMN | PBMN Pressure Sensor | Baumer |
-| WIKA A-10 | WIKA A-10 | WIKA |
+| Family | Products |
+|--------|----------|
+| **Level** | LBFS-2, LBFI, LFFS, PAD20 |
+| **Pressure** | PBMN, PBMH, PDR |
+| **Temperature** | PT20, FlexTop |
+| **Flow** | Calorimetric Flow Switch |
+| **Force** | DLM20 Strain Sensor |
+| **Encoder** | EIL580P, BHF |
+| **Proximity** | Inductive, Photoelectric |
+
+## Competitor products
+
+IFM (LK3124, PN7094, TN, SB), Endress+Hauser (Liquiphant, Cerabar, iTHerm), VEGA (VEGAPOINT), WIKA (A-10, TR21), Sick, Turck, Balluff, Pepperl+Fuchs, Omron, Banner, HBM, Interface, Flintec.
 
 ## Adding new products
 
-Edit `PRODUCTS` in `battlecard.py` to add new product data. Each product needs:
-- `name`, `part`, `manufacturer`
-- `image` (URL or empty string)
-- `points` (list of key differentiators)
-- `specs` (dict of specification name to value)
+Edit `BAUMER_PRODUCTS` or `COMPETITOR_PRODUCTS` in `battlecard.py`. Each Baumer product needs a `competitors` list — the first entry is auto-suggested.
 
 ## Output
 
 Generated battlecards include:
 - Product cards with images, part numbers, and key points
-- Specification comparison table
+- Specification comparison table (Baumer column highlighted)
 - Key talking points for sales conversations
 - Discovery questions for customer interviews
 
