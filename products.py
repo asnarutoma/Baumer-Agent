@@ -2556,3 +2556,29 @@ COMPETITOR_PRODUCTS.update({
         "comparison_note": "Strongest mainstream Endress+Hauser comparison for Baumer PFMN: both combine a compact hygienic pressure transmitter, metal flush membrane, integrated touch display and CIP/SIP-oriented design. Important differences: PMP43's measuring cell range is 400 mbar…100 bar (not PFMN's up to 400 bar); its process connection, accuracy class, process temperature and output options depend on configuration. The PMP43 is a strong functional/application equivalent, not a universal drop-in replacement."
     }
 })
+
+
+// Relationship labels are deliberately pair-specific. Unlisted mappings remain
+// candidates, not implied equivalents, until their exact application relationship
+// has been reviewed and recorded.
+COMPARISON_RELATIONSHIPS = {
+    ("LBFS-2", "VEGA VEGAPOINT 24"): "Functional alternative — combined capacitive/conductive sensing rather than Baumer frequency sweep.",
+    ("RR30", "SICK LFP Inox"): "Different radar architecture — RR30 is free-space FMCW; LFP Inox is guided-wave radar (TDR). Not a drop-in equivalent.",
+    ("PLP70", "Endress+Hauser Liquicap FMI21"): "Functional alternative — capacitive continuous-level measurement rather than potentiometric measurement.",
+    ("PLP70", "VEGA VEGACAL 63"): "Functional alternative — capacitive continuous-level measurement rather than potentiometric measurement.",
+    ("PLP70S", "Endress+Hauser Liquicap FMI21"): "Functional alternative — capacitive continuous-level measurement rather than potentiometric measurement.",
+    ("PLP70S", "VEGA VEGACAL 63"): "Functional alternative — capacitive continuous-level measurement rather than potentiometric measurement.",
+    ("PLP70", "VEGA VEGAPULS C 21"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
+    ("PLP70", "Endress+Hauser Micropilot FMR20B"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
+    ("PLP70S", "VEGA VEGAPULS C 21"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
+    ("PLP70S", "Endress+Hauser Micropilot FMR20B"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
+    ("PFMN", "Endress+Hauser Cerabar PMP43"): "Strong functional/application match — hygienic flush-membrane pressure transmitter, with important measuring-range and configuration differences.",
+    ("PF75H", "Endress+Hauser Promag H 500"): "Same electromagnetic measuring principle — hygienic flowmeter comparison; verify configuration, range and approvals.",
+    ("PF75S", "Endress+Hauser Promag W 300"): "Same electromagnetic measuring principle — industrial flowmeter comparison; verify configuration and range.",
+    ("TCR6", "Endress+Hauser iTHERM TM131"): "Comparable industrial RTD assembly — verify sensor element, thermowell, connection and transmitter configuration.",
+    ("PAC50S", "Endress+Hauser Indumax CLS54D"): "Same inductive conductivity measuring principle — compare complete system, process connection and temperature limits.",
+    ("PAC50S", "Endress+Hauser Memosens CLS82E"): "Functional alternative — contacting four-electrode conductivity rather than inductive measurement.",
+    ("PAC50S", "Yokogawa ISC40"): "Same inductive conductivity principle — ISC40 requires a separate compatible analyser/transmitter.",
+    ("AFI4", "Endress+Hauser Indumax CLS54D"): "Same inductive conductivity measuring principle — compare complete system, process connection and temperature limits.",
+    ("AFI4", "Yokogawa ISC40"): "Same inductive conductivity principle — ISC40 requires a separate compatible analyser/transmitter.",
+}
