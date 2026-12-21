@@ -52,6 +52,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(find_baumer_product("PP56H")["key"], "PP56H")
         self.assertEqual(find_baumer_product("PBMN")["key"], "PBMN")
         self.assertEqual(find_baumer_product("PF20S")["key"], "PF20S")
+        self.assertEqual(find_baumer_product("PAC50S")["key"], "PAC50S")
 
     def test_baumer_catalogue_contains_families_not_order_codes(self):
         forbidden = ["LBFS-2.01112.0", "PF20S-11.010.T447.23.0.0000.0", "DLM20-BU.101.CP3.M4", "PBMN-24B19RA21448202000", "PP56H-2.BB81R.D214.812021.0010", "PAD20H-B01.33A030.213.0030", "PAD20S-B01.33G070.301.0000"]
