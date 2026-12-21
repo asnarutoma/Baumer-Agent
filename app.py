@@ -47,14 +47,7 @@ st.markdown(
         padding: .35rem 0 1.15rem; border-bottom:1px solid var(--line); margin-bottom:1.65rem;
       }
       .brand-lockup { display:flex; align-items:center; gap:11px; }
-      .brand-mark {
-        width:34px; height:28px; display:grid; grid-template-columns:repeat(4,1fr);
-        grid-template-rows:repeat(3,1fr); gap:3px; align-items:center;
-      }
-      .brand-mark span { display:block; height:5px; border-radius:1px; background:#0876bd; }
-      .brand-mark span:nth-child(2), .brand-mark span:nth-child(5),
-      .brand-mark span:nth-child(9), .brand-mark span:nth-child(12) { opacity:.48; }
-      .brand-word { font-family:'Space Grotesk',sans-serif; font-size:1.65rem; font-weight:700; letter-spacing:-1.3px; color:#07549a; line-height:1; }
+      .brand-logo { display:block; width:190px; height:auto; object-fit:contain; }
       .brand-tagline { color:#8290a0; font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; margin-top:4px; }
       .topbar-right { color:#6b7b8e; font-size:.78rem; font-weight:600; letter-spacing:.04em; }
 
@@ -142,15 +135,8 @@ st.markdown(
     """
     <div class="topbar">
       <div class="brand-lockup">
-        <div class="brand-mark">
-          <span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <div>
-          <div class="brand-word">Baumer</div>
-          <div class="brand-tagline">Passion for Sensors</div>
-        </div>
+        <img class="brand-logo" src="https://images.seeklogo.com/logo-png/44/1/baumer-logo-png_seeklogo-446989.png" alt="Baumer logo">
+        <div class="brand-tagline">Passion for Sensors</div>
       </div>
       <div class="topbar-right">PROCESS SENSOR INTELLIGENCE &nbsp; / &nbsp; UK + IRELAND</div>
     </div>
@@ -179,10 +165,36 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+def product_category(product: dict) -> str:
+    """Return a short, consistent category label for the product selector."""
+    description = " ".join(
+        str(product.get(field, ""))
+        for field in ("category", "family", "name", "key")
+    ).lower()
+
+    categories = (
+        ("Conductivity", ("conductivity", "combil yz", "combil yz".replace(" ", ""))),
+        ("Temperature", ("temperature", "thermometer", "thermocouple", "itherm", "combit emp".replace(" ", ""))),
+        ("Pressure", ("pressure", "pressostat", "combi press".replace(" ", ""))),
+        ("Flow", ("flow", "flowmeter", "flow meter")),
+        ("Force", ("force", "load cell", "strain")),
+        ("Level", ("level", "liquiphant", "vegapoint", "vegapuls", "lmt", "lmh", "lmc")),
+    )
+    for category, terms in categories:
+        if any(term in description for term in terms):
+            return category
+    if "bubble" in description or "liquid analysis" in description:
+        return "Liquid analysis"
+    return "Other"
+
 baumer_keys = list(BAUMER_PRODUCTS)
 baumer_labels = {
-    key: f"{BAUMER_PRODUCTS[key]['name']}  ·  {BAUMER_PRODUCTS[key]['family']}"
+    key: f"{BAUMER_PRODUCTS[key]['name']}  ·  {product_category({**BAUMER_PRODUCTS[key], 'key': key}).upper()}"
     for key in baumer_keys
+}
+competitor_labels = {
+    key: f"{COMPETITOR_PRODUCTS[key]['name']}  ·  {product_category({**COMPETITOR_PRODUCTS[key], 'key': key}).upper()}"
+    for key in COMPETITOR_PRODUCTS
 }
 
 left_select, right_select = st.columns(2, gap="large")
@@ -205,7 +217,7 @@ with right_select:
     selected_competitor = st.selectbox(
         "COMPETITOR PRODUCT",
         options=competitor_keys,
-        format_func=lambda key: COMPETITOR_PRODUCTS[key]["name"]
+        format_func=lambda key: competitor_labels[key]
         + ("  ·  mapped" if key in mapped_keys else "  ·  catalogue"),
     )
 
@@ -297,8 +309,7 @@ if "battlecard_html" in st.session_state:
 st.markdown(
     f"""
     <div class="footer-brand">
-      <span class="brand-mark"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
-      <strong>Baumer</strong> &nbsp; Passion for Sensors
+      <img class="brand-logo" src="https://images.seeklogo.com/logo-png/44/1/baumer-logo-png_seeklogo-446989.png" alt="Baumer logo" style="width:145px">
       <span style="margin-left:auto"> {len(BAUMER_PRODUCTS)} Baumer · {len(COMPETITOR_PRODUCTS)} competitor entries</span>
     </div>
     """,
