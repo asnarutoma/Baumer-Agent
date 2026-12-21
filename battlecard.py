@@ -183,7 +183,7 @@ CSS = """
         }
         .footer .baumer-name { color: var(--baumer-blue); font-weight: 600; }
         @media (max-width: 760px) {
-            .products { grid-template-columns: 1fr; }
+            .products, .full-spec-grid { grid-template-columns: 1fr; }
             .container { padding: 10px; }
             .product-card, .specs-section, .talking-points, .discovery { padding: 16px; }
             table { font-size: 13px; }
@@ -371,12 +371,42 @@ def _canonical_spec_label(product: dict, label: str) -> str:
     return label
 
 
-def _spec_source_link(product: dict, canonical_label: str) -> str:
-    """Return a manufacturer source link for a displayed specification, when mapped."""
-    for original_label, url in product.get("spec_sources", {}).items():
-        if _canonical_spec_label(product, original_label) == canonical_label:
-            return f' <a class="spec-source" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">source</a>'
-    return ""
+def _spec_source_link(product: dict, original_label: str) -> str:
+    """Return the most specific recorded manufacturer source for one displayed field."""
+    sources = product.get("spec_sources", {})
+    url = sources.get(original_label)
+    if not url:
+        canonical = _canonical_spec_label(product, original_label)
+        url = next(
+            (candidate for label, candidate in sources.items()
+             if _canonical_spec_label(product, label) == canonical),
+            None,
+        )
+    # The product-level manufacturer page is the minimum evidence link for every field.
+    url = url or product.get("source_url")
+    if not url:
+        return ' <span class="source-missing">source not recorded</span>'
+    return f' <a class="spec-source" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" title="Open manufacturer source">↗ source</a>'
+
+
+def _render_full_specs(product: dict, is_baumer: bool) -> str:
+    """Render every recorded technical value for one product, without empty comparison cells."""
+    rows = []
+    for label, value in product.get("specs", {}).items():
+        source = _spec_source_link(product, label)
+        rows.append(
+            f'<tr><th scope="row">{escape(str(label))}</th>'
+            f'<td>{escape(str(value))}{source}</td></tr>'
+        )
+    if not rows:
+        rows.append('<tr><td colspan="2">No technical specifications have been captured.</td></tr>')
+    css_class = "baumer-spec-table" if is_baumer else "competitor-spec-table"
+    return (
+        f'<div class="full-spec-table {css_class}">'
+        f'<h4>{escape(product.get("name", "Product"))} — recorded technical data</h4>'
+        '<table><thead><tr><th>Specification</th><th>Manufacturer-published value</th></tr></thead>'
+        f'<tbody>{"".join(rows)}</tbody></table></div>'
+    )
 
 
 def _comparison_specs(product: dict) -> dict:
@@ -394,43 +424,36 @@ def _comparison_specs(product: dict) -> dict:
 def generate_html(product_a: dict, product_b: dict) -> str:
     specs_a = _comparison_specs(product_a)
     specs_b = _comparison_specs(product_b)
-    all_spec_names = list(dict.fromkeys(list(specs_a) + list(specs_b)))
-    shared_spec_names = [name for name in all_spec_names if name in specs_a and name in specs_b]
-    additional_spec_names = [name for name in all_spec_names if (name in specs_a) != (name in specs_b)]
+    shared_spec_names = [name for name in specs_a if name in specs_b]
     spec_rows = ""
     for spec_name in shared_spec_names:
+        # This table contains only common labels; the complete product tables below retain every other value.
         val_a = escape(specs_a[spec_name]) + _spec_source_link(product_a, spec_name)
         val_b = escape(specs_b[spec_name]) + _spec_source_link(product_b, spec_name)
-        spec_rows += f"""                <tr>
-                    <td>{escape(spec_name)}</td>
-                    <td class="baumer-col">{val_a}</td>
-                    <td>{val_b}</td>
-                </tr>
-"""
-    additional_rows = ""
-    for spec_name in additional_spec_names:
-        val_a = escape(specs_a.get(spec_name, "—")) + _spec_source_link(product_a, spec_name)
-        val_b = escape(specs_b.get(spec_name, "—")) + _spec_source_link(product_b, spec_name)
-        additional_rows += f"""                <tr>
-                    <td>{escape(spec_name)}</td>
-                    <td class="baumer-col">{val_a}</td>
-                    <td>{val_b}</td>
-                </tr>
-"""
-    additional_section = ""
-    if additional_rows:
-        additional_section = f"""        <div class="specs-section">
-            <h3>Additional manufacturer specifications</h3>
-            <p class="evidence-status">These are useful product-specific details that do not have a directly comparable value on both sides. An em dash means the cited source does not state a matching value; it does not mean the product lacks the feature.</p>
-            <table>
-                <tr>
-                    <th>Specification</th>
-                    <th>{escape(product_a["name"])}</th>
-                    <th>{escape(product_b["name"])}</th>
-                </tr>
-{additional_rows}            </table>
-        </div>
-"""
+        spec_rows += (
+            f"<tr><th scope='row'>{escape(spec_name)}</th>"
+            f"<td class='baumer-col'>{val_a}</td><td>{val_b}</td></tr>"
+        )
+    comparable_section = ""
+    if spec_rows:
+        comparable_section = f"""
+        <section class="specs-section">
+            <h3>Directly comparable specifications</h3>
+            <p class="section-intro">Only parameters recorded for both products are shown here. Similar labels are aligned only where they describe the same physical parameter; measurement method, test conditions and variant scope remain in the full data tables.</p>
+            <div class="table-scroll"><table class="comparison-table">
+                <thead><tr><th>Parameter</th><th>{escape(product_a["name"])}</th><th>{escape(product_b["name"])}</th></tr></thead>
+                <tbody>{spec_rows}</tbody>
+            </table></div>
+        </section>"""
+    full_specs_section = f"""
+        <section class="specs-section full-specs-section">
+            <h3>Complete recorded technical data</h3>
+            <p class="section-intro">No empty cells are used in these tables. Each value links to its recorded manufacturer source. A value shown here may be family-level or article-specific as identified in the entry; confirm the exact ordered variant before specification.</p>
+            <div class="full-spec-grid">
+                {_render_full_specs(product_a, True)}
+                {_render_full_specs(product_b, False)}
+            </div>
+        </section>"""
 
     baumer_notes = product_a.get("points", [])
     competitor_notes = product_b.get("points", [])
@@ -483,18 +506,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
 {card_b}
         </div>
         
-        <div class="specs-section">
-            <h3>Specification Comparison</h3>
-            <table>
-                <tr>
-                    <th>Specification</th>
-                    <th>{escape(product_a["name"])}</th>
-                    <th>{escape(product_b["name"])}</th>
-                </tr>
-{spec_rows}            </table>
-        </div>
-        
-{additional_section}
+{comparable_section}
+{full_specs_section}
         <div class="talking-points">
             <h3>Database Notes — Verify Before Use</h3>
             <ul>
