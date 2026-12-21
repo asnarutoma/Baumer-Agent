@@ -74,6 +74,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need one point-level sensor to cope with changing or difficult media, would the LBFS-2’s frequency-sweep detection and broad media response be worth testing on your process?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfs-01111.0.png",
+        "image_source": "Distributor product photograph of Baumer LBFS-2; standard compact probe without cooling neck.",
     },
     "LBFI": {
         "name": "CleverLevel LBFI",
@@ -110,6 +112,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Source article: LBFI-21.010.G07020.1.4000.0",
         "cova_starter": "Where product changes or build-up make fixed switching points unreliable, could the LBFI’s adaptive trigger help maintain dependable level detection without repeated manual adjustment?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "image": "https://files.kempstoncontrols.com/files/cde5bda8ae6613f5c1be8c3c9b65634f/LBFI-21.010.A03120.1.0000.0.pdf",
+        "image_source": "Kempston Controls hosted Baumer LBFI datasheet; product image is embedded in the document (PDF page 1).",
     },
     "LFFS": {
         "name": "CleverLevel LFFS",
@@ -160,6 +164,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If your process runs at elevated temperatures, would a point-level sensor rated up to 200 °C help you simplify the installation while retaining hygienic level detection?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "image": "https://media.baumer.com/Baumer_CleverLevel-LFFS_MA_EN-DE_11109132_19.pdf",
+        "image_source": "Official Baumer LFFS operating instructions; product image is embedded in the document (PDF page 1).",
     },
     "PL20": {
         "name": "CleverLevel PL20",
@@ -191,6 +197,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "When the medium changes regularly, could the PL20’s adaptive trigger and IO-Link make changeovers easier by allowing the sensor to learn the process rather than relying only on a fixed threshold?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "image": "https://media.rs-online.com/image/upload/bo_1.5px_solid_white%2Cb_auto%2Cc_pad%2Cdpr_2%2Cf_auto%2Ch_399%2Cq_auto%2Cw_710/c_pad%2Ch_399%2Cw_710/R2100728-01?pgw=1",
+        "image_source": "RS product image for Baumer PL20H; representative CleverLevel PL20-family product photograph.",
     },
     "PLP70": {
         "name": "CombiLevel PLP70",
@@ -254,6 +262,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need reliable flow monitoring in a closed water-based circuit, would a compact calorimetric sensor with flow and temperature information reduce the number of measurement points in your machine?",
         "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "image": "https://media.baumer.com/mamfile_1520791_720Wx540H_retina.png",
+        "image_source": "Official Baumer PF20H hygienic FlexFlow product image; representative PF20 family variant.",
     },
     "PFT23": {
         "name": "FlexFlow PFT23",
@@ -457,6 +467,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family format; complete order code required",
         "cova_starter": "If you need hygienic pressure measurement with a flush membrane and configurable pressure ranges, could the PFMN’s touchscreen setup and optional HART or relay functionality simplify commissioning and operation?",
         "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B"],
+        "image": "https://www.marval-srl.com/sito/wp-content/uploads/2023/11/Trasmettitore-di-pressione-PFMN.png",
+        "image_source": "Distributor product photograph explicitly identified as Baumer PFMN.",
     },
     "DLM20": {
         "name": "Baumer DLM20 force sensor family",
@@ -568,6 +580,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; the cited 0–4 bar article is an example variant only",
         "cova_starter": "If product build-up or cleaning residue makes a conventional pressure port difficult to keep clean, would this PBMN’s flush hygienic diaphragm and G 1/2 A hygienic connection suit your process better?",
         "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28"],
+        "image": "https://media.baumer.com/mamfile_238713_720Wx540H_retina.png",
+        "image_source": "Official Baumer flush-membrane pressure sensor product image; representative PBMN flush family.",
     },
     "PP56H": {
         "name": "Baumer PP56H hygienic pressure sensor",
@@ -609,6 +623,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; the cited −1…15 bar article is an example variant only",
         "cova_starter": "If you want pressure, switching status and diagnostic information available to the control system, could the PP56H family’s hygienic design, touchscreen and IO-Link Dual Channel simplify commissioning and diagnostics?",
         "competitors": ["VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B"],
+        "image": "https://media.baumer.com/mamfile_2175977_1680Wx525H_c.png",
+        "image_source": "Official Baumer PP56H hygienic pressure sensor product image.",
     },
     "PAC50S": {
         "name": "Baumer PAC50S conductivity sensor",
@@ -710,6 +726,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact output and connection configuration required",
         "cova_starter": "If you need to monitor both conductivity and concentration across different process fluids, could the AFI4’s 14 selectable conductivity ranges and IO-Link-programmable concentration functions give operators more useful process visibility?",
         "competitors": ["Endress+Hauser Indumax CLS54D"],
+        "image": "https://www.baumerdistributors.com/pub/media/catalog/product/b/a/baumer-afi4-conductivity-measurement-sensor.jpg?height=700&image-type=image&store=baumerdistributors&width=700",
+        "image_source": "Distributor product photograph explicitly identified as Baumer AFI4 CombiLyz.",
     },
 
 
@@ -749,6 +767,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact sensor element, insert, connection and transmitter",
         "cova_starter": "If you need a configurable industrial RTD with a DIN form B head, would the TCR6’s Pt100/Pt1000 options and integrated transmitter choices suit the installation and control system?",
         "competitors": ["Endress+Hauser iTHERM TM131"]
+        "image": "https://static-data2.manualslib.com/product-images/1fb/1652366/baumer-tcr6.jpg",
+        "image_source": "Product image for Baumer TCR6 from its operating-instructions listing.",
     },
     "PF75H": {
         "name": "CombiFlow PF75H",
@@ -784,6 +804,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter and output configuration",
         "cova_starter": "If you need accurate hygienic flow measurement without introducing a restriction into the pipe, could the PF75H’s electromagnetic principle and compact hygienic connections suit the process?",
         "competitors": ["Endress+Hauser Promag H 500"]
+        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
+        "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PF75S": {
         "name": "CombiFlow PF75S",
@@ -818,6 +840,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
         "competitors": ["Endress+Hauser Promag W 300"]
+        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
+        "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PL20H": {
         "name": "CleverLevel PL20H",
@@ -851,6 +875,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "PL20H variant; check exact article number and connection",
         "cova_starter": "If your product changes frequently, could the PL20H’s adaptive trigger and analogue output help you move beyond a simple fixed point-level switch?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"]
+        "image": "https://media.rs-online.com/image/upload/bo_1.5px_solid_white%2Cb_auto%2Cc_pad%2Cdpr_2%2Cf_auto%2Ch_399%2Cq_auto%2Cw_710/c_pad%2Ch_399%2Cw_710/R2100728-01?pgw=1",
+        "image_source": "RS product image for Baumer PL20H, exact family match.",
     },
     "PLP70S": {
         "name": "CombiLevel PLP70S",
@@ -1108,6 +1134,8 @@ COMPETITOR_PRODUCTS = {
             "Process connection options": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31"
         },
         "comparison_note": "Candidate point-level alternative. Different measuring principle from CleverLevel; suitability depends on media, build-up, density, hygiene and process conditions.",
+        "image": "https://image.made-in-china.com/2f0j00JKkqVmEWlQcC/New-Original-Endress-Hauser-Tuning-Fork-Level-Switch-Ftl31-AA4u2aawbj-11u4-1102-Ftl20-Ftl260-0020.webp",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquiphant FTL31.",
     },
     "VEGA VEGAPOINT 21": {
         "name": "VEGA VEGAPOINT 21",
@@ -1232,6 +1260,8 @@ COMPETITOR_PRODUCTS = {
             "Protection": "https://www.ifm.com/gb/en/product/SI5000"
         },
         "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy."
+        "image": "https://media.automation24.com/Artikelbilder/Shop800px/100589_1.jpg",
+        "image_source": "Automation24 product photograph for ifm SI5000 flow monitor.",
     },
     "WIKA TR21-A": {
         "name": "WIKA TR21-A miniature resistance thermometer",
@@ -1357,6 +1387,8 @@ COMPETITOR_PRODUCTS = {
             "Wetted materials": "https://www.ifm.com/gb/en/product/LMT104"
         },
         "comparison_note": "Highly relevant hygienic point-level alternative to CleverLevel in food, beverage and life-science process applications. It uses capacitive technology rather than Baumer frequency sweep. Compare exact medium, residue/foam behaviour, switching delay, process connection, insertion length, temperature derating and approval scope. The 3-A/EHEDG/FDA claims must be verified against the exact ordered variant.",
+        "image": "https://media.automation24.com/Artikelbilder/Shop800px/101609_2.jpg",
+        "image_source": "Automation24 product photograph for ifm LMT104 hygienic level sensor.",
     },
     "ifm LMC502": {
         "name": "ifm LMC502 point-level sensor",
@@ -1549,6 +1581,8 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser UK — Cerabar PMP23",
         "evidence_status": "Manufacturer product page checked",
         "comparison_note": "Strong candidate for hygienic pressure-transmitter comparisons against PBMN. Check flush diaphragm geometry, process connection, pressure range, output, accuracy and temperature before claiming interchangeability.",
+        "image": "https://media.automation24.com/Artikelbilder/ShopWebP800px/106240_2.webp",
+        "image_source": "Automation24 product photograph for Endress+Hauser Cerabar PMP23.",
     },
     "Endress+Hauser Ceraphant PTP31B": {
         "name": "Endress+Hauser Ceraphant PTP31B pressure switch",
@@ -1629,6 +1663,8 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser UK — iTHERM TM311 portfolio description",
         "evidence_status": "Manufacturer UK product page checked",
         "comparison_note": "Candidate hygienic temperature sensor comparison for TE2. Compare Pt100 class, transmitter/output, insertion length, process connection, T90 and CIP/SIP requirements for the exact order code.",
+        "image": "https://antletstech.com/cdn/shop/files/Endress_Hauser_H4f25941902294f4a8f5d56513cc5a613e_1024x1024.webp?v=1722854650",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser iTHERM TM311.",
     },
     "Endress+Hauser Picomag": {
         "name": "Endress+Hauser Picomag electromagnetic flowmeter",
@@ -1706,6 +1742,8 @@ COMPETITOR_PRODUCTS = {
         "source_label": "ifm GB — SM6001",
         "evidence_status": "Manufacturer product page checked",
         "comparison_note": "Useful competitor candidate for water and cooling-loop flow projects. Not a direct equivalent to PF20/PFT23: compare conductive media requirement, pipe size, flow units, accuracy, temperature measurement and installation constraints.",
+        "image": "https://res.cloudinary.com/allied-electronics-automation/image/upload/b_rgb%3AFFFFFF%2Cc_pad%2Cdpr_2.0%2Cf_auto%2Ch_400%2Cq_auto%2Cw_400/c_pad%2Ch_400%2Cw_400/71479568.jpg?_i=AB&pgw=1",
+        "image_source": "RS product photograph for ifm SM6001 magnetic-inductive flow meter.",
     },
 
     "Endress+Hauser iTHERM TM131": {
@@ -1904,6 +1942,8 @@ COMPETITOR_PRODUCTS = {
         "source_label": "Endress+Hauser — Liquicap FMI21",
         "evidence_status": "Official manufacturer product page checked",
         "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses capacitance and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold. Compare conductivity, probe length, process pressure/temperature, build-up behaviour and required output."
+        "image": "https://antletstech.com/cdn/shop/files/Endress_Hauser_Capacitance_Level_Measurement_Liquicap_FMI21_1024x1024.png?v=1722845920",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquicap FMI21.",
     },
     "VEGA VEGACAL 63": {
         "name": "VEGA VEGACAL 63",
@@ -1931,5 +1971,7 @@ COMPETITOR_PRODUCTS = {
         "source_label": "VEGA UK — VEGACAL 63",
         "evidence_status": "Official manufacturer product page checked",
         "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications."
+        "image": "https://img.directindustry.fr/images_di/photo-g/14882-15488579.jpg",
+        "image_source": "DirectIndustry product photograph for VEGA VEGACAL 63 capacitance level sensor.",
     },
 }
