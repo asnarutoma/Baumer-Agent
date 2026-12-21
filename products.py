@@ -2517,28 +2517,40 @@ COMPETITOR_PRODUCTS = {
         "manufacturer": "Endress+Hauser",
         "family": "Capacitive continuous level probe for conductive liquids",
         "points": [
-            "Liquicap FMI21 is a rod probe for continuous level measurement of conductive liquids.",
-            "The manufacturer specifies use from liquid conductivity of 30 µS/cm and measuring distances up to 2.5 m.",
-            "It is a functional alternative to PLP70/PLP70S, not a same-principle equivalent: FMI21 is capacitive while Baumer PLP70 uses potentiometric measurement."
+            "Liquicap FMI21 is a factory-preconfigured two-rod capacitive probe for continuous level measurement in conductive liquids.",
+            "The manufacturer specifies a minimum conductivity of 30 µS/cm, a probe length up to 2.5 m and accuracy <1%.",
+            "It is a functional alternative to PLP70/PLP70S, not a same-principle equivalent: FMI21 is capacitive, while Baumer PLP70 uses potentiometric measurement and supports media conductivity from 5 µS/cm."
         ],
         "specs": {
-            "Measuring principle": "Capacitive",
+            "Measuring principle": "Capacitive, two-rod probe",
             "Application": "Continuous level measurement in conductive liquids",
             "Measuring range": "Up to 2.5 m",
+            "Probe length": "150–2500 mm, depending on ordered length",
             "Minimum medium conductivity": "30 µS/cm",
+            "Maximum medium viscosity": "2000 cSt",
             "Accuracy": "<1%",
             "Process temperature": "−40 to +100 °C",
             "Process pressure": "Vacuum to +10 bar",
-            "Wetted materials": "316L stainless steel; PP probe options",
-            "Process connection": "Threaded",
-            "Output / signal": "4–20 mA/HART (configuration-dependent)"
+            "Ambient temperature": "−40 to +70 °C",
+            "Supply voltage": "10–30 V DC",
+            "Wetted materials": "316L/1.4404 stainless steel; PP; optional PP-coated carbon fibre",
+            "Process connection": "G 1½; NPT 1½",
+            "Output / signal": "4–20 mA",
+            "Factory configuration": "Preconfigured 0–100 % to the ordered probe length; no field calibration normally required",
+            "Application limits": "Not intended for changing non-conductive media or conductivity <30 µS/cm; highly viscous liquids >2000 cSt",
+            "Specialities": "Probe shorting kit available; optional display",
+            "Approvals": "ATEX; CSA; CSA C/US; WHG overfill prevention"
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/level-measurement/Capacitance-level-Liquicap-FMI21",
-        "source_label": "Endress+Hauser — Liquicap FMI21",
-        "evidence_status": "Official manufacturer product page checked",
-        "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses capacitance and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold. Compare conductivity, probe length, process pressure/temperature, build-up behaviour and required output.",
+        "additional_sources": [
+            {"label": "Endress+Hauser Liquicap T FMI21 Technical Information TI393F/00/EN", "url": "https://bdih-download.endress.com/file/ffb100599b8a756b9ca60507c92bc9fc/TI393FEN_0510.pdf"},
+            {"label": "Endress+Hauser Liquicap T FMI21 Brief Operating Instructions (2021-09-01)", "url": "https://bdih-download.endress.com/files/DLA/005056A500261EDC978340B0B99867EE/KA01514FEN_0121-00.pdf"}
+        ],
+        "source_label": "Endress+Hauser — Liquicap FMI21 official product page and technical information",
+        "evidence_status": "Official Endress+Hauser product page and technical information checked; the 2.5 m maximum, 30 µS/cm minimum conductivity and 10 bar pressure limit are specific to FMI21",
+        "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses a capacitive two-rod probe and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold of 5 µS/cm. Compare probe length, conductivity, process pressure/temperature, build-up behaviour and output. FMI21 is 4–20 mA; do not assume HART.",
         "image": "https://antletstech.com/cdn/shop/files/Endress_Hauser_Capacitance_Level_Measurement_Liquicap_FMI21_1024x1024.png?v=1722845920",
-        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquicap FMI21.",
+        "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquicap FMI21."
     },
     "VEGA VEGACAL 63": {
         "name": "VEGA VEGACAL 63",
