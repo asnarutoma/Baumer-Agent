@@ -2764,3 +2764,10 @@ COMPARISON_RELATIONSHIPS.update({
     ("PAC50S", "Endress+Hauser Smartec CLD18"): "Closest integrated-system functional match — both use inductive conductivity measurement; compare minimum conductivity, range, temperature, pressure and hygienic approvals.",
     ("PFMN", "Endress+Hauser Cerabar PMP43"): "Strong hygienic flush-diaphragm pressure-transmitter match — compare measuring range, accuracy, diaphragm design, process connection, output and approvals.",
 })
+
+COMPARISON_RELATIONSHIPS.update({
+    ("LBFS-2", "E+H Liquiphant FTL33"): "Functional hygienic point-level alternative — Baumer frequency-sweep sensing versus Endress+Hauser vibronic fork technology; compare media behaviour, process connection, response and hygiene approvals.",
+    ("PBMH", "Endress+Hauser Cerabar PMP23"): "Hygienic pressure-transmitter comparison — compare process connection, diaphragm material, pressure range, accuracy, process temperature and output; check whether the application requires an autoclavable design.",
+    ("PP56H", "Endress+Hauser Ceraphant PTP31B"): "Functional pressure-switch alternative — compare hygienic suitability, pressure range, switching outputs, display, process connection and approvals; the products are not identical in construction.",
+    ("TE2", "Endress+Hauser iTHERM TM311"): "Close hygienic compact RTD comparison — compare Pt100 accuracy class, response time, process connection, process pressure, output and hygienic approvals.",
+})
