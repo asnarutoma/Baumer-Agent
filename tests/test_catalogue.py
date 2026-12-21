@@ -217,6 +217,20 @@ class CatalogueTests(unittest.TestCase):
             BAUMER_PRODUCTS["TE2"], COMPETITOR_PRODUCTS["Endress+Hauser iTHERM TM311"]
         ))
 
+    def test_flow_velocity_and_volumetric_flow_ranges_remain_distinct(self):
+        from battlecard import _comparison_specs
+        product = {
+            "family": "Flow",
+            "specs": {
+                "Measuring range": "0.015–650 l/min",
+                "Flow measuring range": "10–400 cm/s",
+            },
+        }
+        specs = _comparison_specs(product)
+        self.assertIn("Flow rate range", specs)
+        self.assertIn("Flow velocity range (liquids)", specs)
+        self.assertNotEqual(specs["Flow rate range"], specs["Flow velocity range (liquids)"])
+
     def test_common_specification_synonyms_are_consolidated(self):
         from battlecard import _comparison_specs
         product = {
