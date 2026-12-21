@@ -839,7 +839,7 @@ BAUMER_PRODUCTS = {
             "Communication interface": "IO-Link 1.1; Class A; COM2 38.4 kbaud; SIO mode",
             "Supply voltage": "18–35 V DC",
             "Ingress protection": "IP67 with cable gland; IP69K with M12 connector",
-            "Approvals": "cULus listed, E527512"
+            "Approvals": "cULus listed, E527512",
         
             "Maximum measuring error": "±1 % FSR ±2 mm at conductivity ≥50 µS/cm; ±3 % FSR ±2 mm below 50 µS/cm",
             "Process temperature": "−10 to +115 °C continuous; <140 °C for maximum 30 min",
