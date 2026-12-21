@@ -1,8 +1,8 @@
 import unittest
 from urllib.parse import urlparse
 
-from battlecard import find_baumer_product, find_competitor_product, generate_html
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
+from battlecard import (\n    _canonical_spec_label, _compact_value, _spec_source_link,\n    find_baumer_product, find_competitor_product, generate_html,\n    get_comparison_relationship,\n)
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS
 
 
 class CatalogueTests(unittest.TestCase):
@@ -109,10 +109,10 @@ class CatalogueTests(unittest.TestCase):
 
     def test_expanded_mappings_preserve_important_application_differences(self):
         self.assertTrue(BAUMER_PRODUCTS["PFMN"]["competitors"])
-        self.assertEqual(BAUMER_PRODUCTS["PFMN"]["competitors"][0])
+        self.assertEqual("Endress+Hauser Cerabar PMP43", BAUMER_PRODUCTS["PFMN"]["competitors"][0])
         self.assertEqual("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"][0])
         self.assertNotIn("Endress+Hauser Cerabar PMP23", BAUMER_PRODUCTS["PFMN"]["competitors"])
-        self.assertNotIn("Endress+Hauser Cerabar PMP43", COMPETITOR_PRODUCTS)
+        self.assertIn("Endress+Hauser Cerabar PMP43", COMPETITOR_PRODUCTS)
         self.assertIn("Baumer CTX", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP23"]["comparison_note"])
         self.assertIn("ifm PI2799", BAUMER_PRODUCTS["PFMN"]["competitors"])
         self.assertIn("Endress+Hauser Cerabar PMP43", BAUMER_PRODUCTS["PFMN"]["competitors"])
@@ -138,6 +138,86 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("guided-wave radar", COMPETITOR_PRODUCTS["SICK LFP Inox"]["comparison_note"].casefold())
         self.assertIn("VEGA VEGAPOINT 24", COMPETITOR_PRODUCTS)
         self.assertIn("impedance spectroscopy", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
+
+    def test_spec_sources_are_valid_and_match_a_recorded_specification(self):
+        for catalogue_name, catalogue in (
+            ("Baumer", BAUMER_PRODUCTS),
+            ("competitor", COMPETITOR_PRODUCTS),
+        ):
+            for key, product in catalogue.items():
+                sources = product.get("spec_sources", {})
+                self.assertIsInstance(sources, dict, f"{catalogue_name} {key}: spec_sources must be a dict")
+                for label, url in sources.items():
+                    with self.subTest(catalogue=catalogue_name, product=key, label=label):
+                        self.assertTrue(url.startswith("https://"))
+                        self.assertTrue(
+                            any(
+                                _canonical_spec_label(product, label) == _canonical_spec_label(product, spec_label)
+                                for spec_label in product.get("specs", {})
+                            ),
+                            f"{label} has a source but no matching specification on {key}",
+                        )
+
+    def test_product_level_and_field_level_sources_are_distinguished(self):
+        product = {
+            "family": "Pressure",
+            "source_url": "https://manufacturer.example/product",
+            "specs": {"Process pressure": "0–10 bar"},
+            "spec_sources": {"Process pressure": "https://manufacturer.example/datasheet"},
+        }
+        self.assertIn("↗ field source", _spec_source_link(product, "Process pressure"))
+        product["spec_sources"] = {}
+        self.assertIn("↗ product source", _spec_source_link(product, "Process pressure"))
+
+    def test_ambiguous_specification_labels_are_not_merged(self):
+        from battlecard import _comparison_specs
+        product = {
+            "family": "Temperature",
+            "specs": {
+                "Process temperature": "−20 to +120 °C",
+                "Temperature range": "−10 to +60 °C ambient",
+            },
+        }
+        specs = _comparison_specs(product)
+        self.assertIn("Process temperature", specs)
+        self.assertIn("Temperature range", specs)
+        self.assertNotEqual(specs["Process temperature"], specs["Temperature range"])
+
+        pressure = {"family": "Pressure", "specs": {"Pressure rating": "16 bar"}}
+        self.assertIn("Pressure rating", _comparison_specs(pressure))
+        self.assertNotIn("Process pressure", _comparison_specs(pressure))
+
+        deviation = {"family": "Pressure", "specs": {"Deviation": "±0.5%"}}
+        self.assertIn("Deviation", _comparison_specs(deviation))
+        self.assertNotIn("Accuracy", _comparison_specs(deviation))
+
+    def test_variant_specific_temperature_details_are_preserved(self):
+        baumer = {
+            "key": "TEST-A", "name": "Baumer test", "family": "Temperature",
+            "specs": {"Process temperature": "−25 to +140 °C continuous; 140 to 150 °C for less than 1 hour"},
+            "source_url": "https://manufacturer.example/a",
+        }
+        competitor = {
+            "key": "TEST-B", "name": "Competitor test", "family": "Temperature",
+            "specs": {"Process temperature": "−20 to +120 °C continuous; 120 to 130 °C for less than 1 hour"},
+            "source_url": "https://manufacturer.example/b",
+        }
+        html = generate_html(baumer, competitor)
+        self.assertIn("140 to 150 °C for less than 1 hour", html)
+        self.assertIn("120 to 130 °C for less than 1 hour", html)
+        self.assertEqual(
+            "−25 to +140 °C continuous; 140 to 150 °C for less than 1 hour",
+            _compact_value("Process temperature", "−25 to +140 °C continuous; 140 to 150 °C for less than 1 hour"),
+        )
+
+    def test_pair_relationships_are_explicit_and_unclassified_pairs_are_cautious(self):
+        baumer = find_baumer_product("RR30")
+        sick = find_competitor_product("SICK LFP Inox")
+        self.assertIn("free-space FMCW", get_comparison_relationship(baumer, sick))
+        unclassified = find_baumer_product("LBFI")
+        candidate = find_competitor_product(unclassified["competitors"][0])
+        self.assertIn("not yet been classified", get_comparison_relationship(unclassified, candidate))
+        self.assertTrue(COMPARISON_RELATIONSHIPS)
 
     def test_exact_baumer_lookup(self):
         self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
@@ -169,7 +249,7 @@ class CatalogueTests(unittest.TestCase):
         html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("VEGAPOINT 21"))
         self.assertIn("Side-by-side technical comparison", html)
         self.assertNotIn("<td>—</td>", html)
-        self.assertIn("↗ source", html)
+        self.assertIn("↗ product source", html)
 
     def test_ifm_si5000_flow_velocity_ranges_are_present(self):
         si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
@@ -228,7 +308,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Side-by-side technical comparison", html)
         self.assertIn("Wetted materials", html)
         self.assertIn("PEEK Natura", html)
-        self.assertIn("↗ source", html)
+        self.assertIn("↗ product source", html)
         self.assertIn("Evidence:", html)
         self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
