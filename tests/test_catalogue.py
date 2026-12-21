@@ -131,7 +131,7 @@ class CatalogueTests(unittest.TestCase):
         html = generate_html(baumer, competitor)
         self.assertIn(baumer["source_url"], html)
         self.assertIn(competitor["source_url"], html)
-        self.assertIn("Complete recorded technical data", html)
+        self.assertIn("Side-by-side technical comparison", html)
         self.assertIn("Wetted materials", html)
         self.assertIn("PEEK Natura", html)
         self.assertIn("↗ source", html)
