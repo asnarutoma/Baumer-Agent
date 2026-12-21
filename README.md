@@ -2,7 +2,7 @@
 
 An evidence-led battlecard generator for Baumer UK & Ireland sales conversations. It can be used as a command-line tool or through a browser-based Streamlit interface.
 
-The project distinguishes Baumer family data, exact-article data and competitor data; unknown values remain unknown; and the generator does not declare a winner.
+The project distinguishes Baumer family data, exact-article data and competitor data; equivalent specification labels are normalised across manufacturers; unknown values remain unknown; and the generator does not declare a winner.
 
 ## Online app (Streamlit Community Cloud)
 
@@ -23,7 +23,7 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 16 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 18 Baumer entries and 19 competitor entries. All 35 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
@@ -31,7 +31,7 @@ The Baumer catalogue contains source-linked entries covering:
 - **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
 - **Temperature:** CombiTemp TE2 example article
 - **Pressure:** PBMN flush-membrane exact article, PP56 exact article, CombiPress PBMH autoclavable and PFMN
-- **Liquid analysis:** PAD20H/S bubble detector and CombiLyz AFI4 conductivity sensor
+- **Liquid analysis:** exact PAD20H and PAD20S bubble-detector articles, plus CombiLyz AFI4 conductivity sensor
 - **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
 
 These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
