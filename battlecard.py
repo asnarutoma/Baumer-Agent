@@ -163,6 +163,7 @@ CSS = """
         .discovery li { padding: 8px 0; }
         .source-link { margin-top: 10px; font-size: 13px; }
         .source-link a { color: var(--baumer-blue-light); text-decoration: underline; }
+        .image-credit { color: #666; font-size: 10px; margin: 3px 0 8px; }
         .evidence-status { font-size: 12px; color: #555; margin: 8px 0; font-weight: 600; }
         .comparison-note { background: #f4f4f4; border-left: 3px solid #888; padding: 10px; margin: 10px 0; font-size: 13px; }
         .data-warning {
@@ -248,8 +249,12 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
 
     if product.get("image"):
         image_html = f'<img src="{escape(product["image"])}" alt="{escape(product["name"])}" class="product-image">'
+        image_credit = (
+            f'<p class="image-credit">{escape(product.get("image_source", "Product image"))}</p>'
+        )
     else:
-        image_html = '<div class="product-image-placeholder">Product image</div>'
+        image_html = '<div class="product-image-placeholder">Product image not yet sourced</div>'
+        image_credit = ""
 
     points_html = "".join(f"<li>{escape(p)}</li>" for p in product.get("points", []))
     source_url = product.get("source_url")
@@ -269,6 +274,7 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
                 <h2{heading_style}>{escape(product["name"])}{family_tag}</h2>
                 <div class="part-number" style="background: {part_bg};">{escape(product.get("part", product.get("manufacturer", "")))}</div>
                 {image_html}
+                {image_credit}
                 {status_html}
                 {summary_html}
                 {comparison_html}
