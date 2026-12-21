@@ -884,7 +884,7 @@ BAUMER_PRODUCTS = {
             "Process temperature": "−50 to +400 °C standard at Tamb ≤45 °C; continuous −50 to +400 °C with 71 mm cooling neck at Tamb ≤70 °C; continuous −50 to +600 °C only with Pt100 element code C and 142/213 mm cooling neck at Tamb ≤70 °C",
             "Process pressure": "−1 to +100 bar for threaded process connections; sleeve Ø6 connection: −1 to +40 bar",
             "Sensor length": "20–3000 mm",
-            "Sensor tube diameters": "Ø6, Ø8 and Ø10 mm standard tubes; Ø4 mm fast-response tip",
+            "Sensor tube diameters": "Ø4–10 mm overall (Ø6, Ø8 and Ø10 mm standard tubes; Ø4 mm fast-response tip)",
             "Maximum flow velocity": "40 m/s in gases; 5 m/s in liquids",
             "Thermal response time, T50": "≤1.5 s (Ø4 mm); ≤6.1 s (Ø6 mm); ≤7.6 s (Ø8 mm); ≤13.6 s (Ø8 mm with insert); ≤11.1 s (Ø10 mm); ≤28.1 s (Ø10 mm with insert)",
             "Sensor tube material": "AISI 316L (1.4404)",
