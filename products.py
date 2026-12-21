@@ -438,7 +438,7 @@ BAUMER_PRODUCTS = {
         "image_source": "Official Baumer DLM20-BU family image; representative of the DLM20 family",
         "summary": "Compact strain-gauge force sensor family with button, screw-on and inline designs.",
         "points": [
-            "Baumer's DLM20 portfolio covers force ranges from 50 to 1000 N across its designs; available force steps depend on the variant.",
+            "Baumer documentation shows DLM20 variants spanning 50 to 2000 N; available force steps depend on the design and variant.",
             "BU is a button design for compression; SO and IN designs support compression and tensile force measurement.",
             "The sensor is a mV/V bridge device and requires suitable excitation, signal conditioning and a measurement input."
         ],
@@ -469,8 +469,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact design, force range and suffix required",
         "cova_starter": "If you need to measure force in a restricted machine space, could the DLM20 family’s compact button, inline and screw-on designs help you integrate force measurement around the mechanics you already have?",
         "competitors": ["HBM C9C"],
-    }
-
+    },
     "PAD20": {
         "name": "PAD20H/S bubble detector",
         "family": "Liquid analysis",
