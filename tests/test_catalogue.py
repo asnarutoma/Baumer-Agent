@@ -44,7 +44,7 @@ class CatalogueTests(unittest.TestCase):
                     self.assertTrue(image.startswith("https://"), f"{key} has no image URL")
                     self.assertFalse(image.lower().split("?")[0].endswith(".pdf"), f"{key} points to a PDF, not an image")
                     self.assertTrue(product.get("image_source"), f"{key} has no image attribution")
-        self.assertIn("exact LBFS-2 article variant not independently verified", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
+        self.assertIn("exact lbfs-2 article variant not independently verified", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
 
     def test_every_baumer_product_has_a_cova_starter(self):
         for key, product in BAUMER_PRODUCTS.items():
