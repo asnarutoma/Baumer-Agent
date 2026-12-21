@@ -7,7 +7,7 @@ from battlecard import (
     find_baumer_product, find_competitor_product, generate_html,
     get_comparison_relationship,
 )
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS, COMPETITOR_BAUMER_DEFAULTS
 
 
 class CatalogueTests(unittest.TestCase):
@@ -407,6 +407,48 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Evidence:", html)
         self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
+
+
+    def test_every_competitor_has_a_curated_reverse_baumer_default(self):
+        self.assertEqual(set(COMPETITOR_PRODUCTS), set(COMPETITOR_BAUMER_DEFAULTS))
+        for competitor, baumer in COMPETITOR_BAUMER_DEFAULTS.items():
+            with self.subTest(competitor=competitor):
+                self.assertIn(baumer, BAUMER_PRODUCTS)
+                self.assertIn(competitor, BAUMER_PRODUCTS[baumer]["competitors"])
+                self.assertIn((baumer, competitor), COMPARISON_RELATIONSHIPS)
+
+    def test_pf75s_uses_official_baumer_product_image(self):
+        product = BAUMER_PRODUCTS["PF75S"]
+        self.assertIn("media.baumer.com", product["image"])
+        self.assertIn("Official Baumer product image", product["image_source"])
+
+    def test_flow_comparison_prioritises_flow_ranges_before_secondary_specs(self):
+        baumer = {
+            "key": "FLOW-A", "name": "Baumer flow", "family": "Flow",
+            "specs": {
+                "Measuring principle": "Thermal",
+                "Measuring range": "0–100 l/min",
+                "Flow measuring range": "0.1–10 m/s",
+                "Process temperature": "−20 to +120 °C",
+                "Process connection": "G 1/2",
+            },
+            "source_url": "https://manufacturer.example/baumer",
+        }
+        competitor = {
+            "key": "FLOW-B", "name": "Competitor flow", "family": "Flow",
+            "specs": {
+                "Measuring principle": "Thermal",
+                "Measuring range": "0–80 l/min",
+                "Flow measuring range": "0.2–8 m/s",
+                "Process temperature": "−10 to +100 °C",
+                "Process connection": "G 1/2",
+            },
+            "source_url": "https://manufacturer.example/competitor",
+        }
+        html = generate_html(baumer, competitor)
+        comparison = html.split("Side-by-side technical comparison", 1)[1].split("</table>", 1)[0]
+        self.assertLess(comparison.index("Flow rate range"), comparison.index("Process temperature"))
+        self.assertLess(comparison.index("Flow velocity range (liquids)"), comparison.index("Process temperature"))
 
 
 if __name__ == "__main__":
