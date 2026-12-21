@@ -25,7 +25,7 @@ DISCOVERY_QUESTIONS = [
 ]
 
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto Condensed:wght@400;500;600;700;800&display=swap');
 :root {
   --baumer-blue: #0045A5;
   --baumer-blue-mid: #4C91C6;
@@ -40,7 +40,7 @@ CSS = """
   --shadow: 0 8px 24px rgba(27,55,82,.055);
 }
 * { box-sizing: border-box; }
-body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Montserrat', Arial, Helvetica, sans-serif; }
+body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Roboto Condensed', Arial, Helvetica, sans-serif; }
 .container { max-width:1100px; margin:0 auto; padding:28px 24px 36px; }
 .header { background:var(--paper); border:1px solid var(--line); border-top:5px solid var(--baumer-blue); border-radius:var(--radius); padding:22px 26px 18px; box-shadow:var(--shadow); }
 .brand-row { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:16px; }
