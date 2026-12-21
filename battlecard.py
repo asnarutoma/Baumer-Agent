@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 from html import escape
 
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS
 
 DISCOVERY_QUESTIONS = [
     "What are you measuring, and what does the process need the instrument to do?",
@@ -88,6 +88,7 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
 .cova-starter p { margin:5px 0; }
 .evidence-status { color:var(--muted); font-size:10px; margin:5px 0; }
 .comparison-note { color:#536373; font-size:11px; margin:9px 0 0; }
+  .relationship-line { color:#526170; font-size:11px; margin:10px 0 0; padding:9px 11px; background:#F3F7FB; border-left:3px solid var(--baumer-blue-mid); border-radius:6px; }
 .footer { text-align:center; color:#82909D; font-size:10px; padding:20px 0 0; }
 .footer .baumer-name { color:var(--baumer-blue); font-weight:700; }
 @media (max-width:700px) {
@@ -206,15 +207,13 @@ def _canonical_spec_label(product: dict, label: str) -> str:
     family = product.get("family", "").casefold()
 
     aliases = {
+        # Only align labels that describe the same technical parameter.
         "processtemperature": "Process temperature",
         "processtemperatureenvelope": "Process temperature",
         "mediumtemperature": "Process temperature",
         "maximummediumtemperature": "Process temperature",
-        "temperaturerange": "Process temperature",
         "processpressure": "Process pressure",
         "processpressureenvelope": "Process pressure",
-        "pressurerating": "Process pressure",
-        "tankpressure": "Process pressure",
         "maximumprocesspressure": "Process pressure",
         "processconnection": "Process connection",
         "processconnections": "Process connection",
@@ -223,30 +222,16 @@ def _canonical_spec_label(product: dict, label: str) -> str:
         "wettedmaterial": "Wetted materials",
         "wettedmaterials": "Wetted materials",
         "wettedpartsmaterial": "Wetted materials",
-        "wettedmaterial": "Wetted materials",
         "materialswettedparts": "Wetted materials",
-        "surface roughness": "Wetted surface finish",
         "surfaceroughness": "Wetted surface finish",
         "wettedsurfacefinish": "Wetted surface finish",
-        "protection": "Ingress protection",
-        "protectionrating": "Ingress protection",
-        "degreeofprotection": "Ingress protection",
-        "communication": "Communication interface",
         "communicationinterface": "Communication interface",
         "iolink": "Communication interface",
-        "ste p response": "Response time",
-        "stepresponse": "Response time",
-        "stepresponsetime": "Response time",
         "responsetime": "Response time",
-        "ste p response time t90": "Response time",
-        "output": "Output / signal",
-        "outputs": "Output / signal",
         "outputsignal": "Output / signal",
         "outputtype": "Output / signal",
-        "outputoptions": "Output / signal",
         "currentoutput": "Output / signal",
         "accuracy": "Accuracy",
-        "deviation": "Accuracy",
         "maximummeasuringerror": "Maximum measuring error",
         "maxmeasuringerror": "Maximum measuring error",
         "standarderrorofmeasurement": "Standard error of measurement",
@@ -278,22 +263,30 @@ def _canonical_spec_label(product: dict, label: str) -> str:
 
 
 def _spec_source_link(product: dict, original_label: str) -> str:
-    """Return the most specific recorded manufacturer source for one displayed field."""
+    """Show whether a field has a dedicated source or only a product-level reference."""
     sources = product.get("spec_sources", {})
-    url = sources.get(original_label)
-    if not url:
+    specific_url = sources.get(original_label)
+    if not specific_url:
         canonical = _canonical_spec_label(product, original_label)
-        url = next(
+        specific_url = next(
             (candidate for label, candidate in sources.items()
              if _canonical_spec_label(product, label) == canonical),
             None,
         )
-    # The product-level manufacturer page is the minimum evidence link for every field.
-    url = url or product.get("source_url")
-    if not url:
-        return ' <span class="source-missing">source not recorded</span>'
-    return f' <a class="spec-source" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" title="Open manufacturer source">↗ source</a>'
-
+    if specific_url:
+        return (
+            f' <a class="spec-source" href="{escape(specific_url, quote=True)}" '
+            'target="_blank" rel="noopener noreferrer" title="Open field-specific manufacturer source">'
+            '↗ field source</a>'
+        )
+    product_url = product.get("source_url")
+    if product_url:
+        return (
+            f' <a class="spec-source" href="{escape(product_url, quote=True)}" '
+            'target="_blank" rel="noopener noreferrer" title="Open manufacturer product page; this is not a field-specific citation">'
+            '↗ product source</a>'
+        )
+    return ' <span class="source-missing">source not recorded</span>'
 
 def _comparison_specs(product: dict) -> dict:
     """Return comparison-ready specs, combining only true label synonyms."""
@@ -308,17 +301,24 @@ def _comparison_specs(product: dict) -> dict:
 
 
 def _compact_value(label: str, value: str) -> str:
-    """Keep the comparison readable while retaining the published headline value."""
-    text = str(value).strip()
-    # Explanatory variant detail belongs in the linked source, not the headline cell.
-    if label == "Process temperature":
-        text = text.split(";")[0].strip()
-    return text
+    """Retain the complete manufacturer-published value in the comparison cell."""
+    return str(value).strip()
 
+
+def get_comparison_relationship(product_a: dict, product_b: dict) -> str:
+    """Return a pair-specific relationship without implying unreviewed equivalence."""
+    pair = (product_a.get("key", ""), product_b.get("key", ""))
+    if product_b.get("key") in product_a.get("competitors", []):
+        return COMPARISON_RELATIONSHIPS.get(
+            pair,
+            "Mapped candidate — the specific relationship has not yet been classified; confirm application fit.",
+        )
+    return "Unmapped catalogue option — exploratory comparison only; confirm application fit."
 
 def generate_html(product_a: dict, product_b: dict) -> str:
     specs_a = _comparison_specs(product_a)
     specs_b = _comparison_specs(product_b)
+    relationship = get_comparison_relationship(product_a, product_b)
 
     # A short, stable set of sales-relevant parameters. Only genuinely shared
     # parameters are aligned; different measurement concepts remain separate.
@@ -397,6 +397,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     </div>
     <h1>Product comparison</h1>
     <div class="subtitle">{escape(product_a.get("family", "Product"))} · Baumer vs competitor</div>
+    <p class="relationship-line"><strong>Comparison relationship:</strong> {escape(relationship)}</p>
     <span class="baumer-tag">BAUMER UK &amp; IRELAND</span>
   </header>
   <div class="data-warning"><strong>Evidence:</strong> Values link to the recorded manufacturer source. Ranges and options can vary by product variant; confirm the exact order code before quotation.</div>
