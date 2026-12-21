@@ -15,7 +15,7 @@ The repository includes a browser interface in `app.py`. To deploy it:
 5. Deploy. Streamlit installs the packages listed in `requirements.txt` and builds the app.
 6. Open the app URL Streamlit provides. Save it as a browser bookmark.
 
-The app lets you select a Baumer product and competitor, inspect their evidence links, generate the comparison, preview it, and download the battlecard as HTML. Each Baumer battlecard also includes a provisional product-specific COVA conversation-starter question, intended as a draft for sales use. Open the downloaded HTML in a browser and use **Ctrl+P** to print or save it as PDF.
+The app uses a restrained Baumer-inspired blue, white and grey interface, keeps the Baumer logo PNG, and lets you select products, generate a concise side-by-side comparison, preview it, and download the battlecard as HTML. Each Baumer battlecard also includes a provisional product-specific COVA conversation-starter question, intended as a draft for sales use. Open the downloaded HTML in a browser and use **Ctrl+P** to print or save it as PDF.
 
 ### Important company-data note
 
@@ -55,7 +55,7 @@ Generated HTML files are saved to `output/`.
 - Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
 - Exact article data is labelled as exact-article data; family data is labelled as family-level data.
 - Competitor specifications are included only where a manufacturer source has been recorded. Where practical, individual displayed specifications carry their own manufacturer-source link; the product-level source list remains the evidence index.
-- Battlecards show a compact table of genuinely shared parameters, followed by separate complete technical-data tables for each product. This avoids empty competitor/Baumer cells while retaining one-sided manufacturer data.
+- Battlecards prioritise a concise side-by-side table of shared, genuinely comparable parameters. They do not dump every catalogue field into the customer-facing comparison; consult the linked manufacturer sources for detailed configuration limits and one-sided specifications.
 - Every displayed technical value links to the recorded manufacturer product page or field-specific source. Where the source link is product-level rather than field-specific, the source record must still be checked before treating the figure as verified. Do not use a source link as a substitute for checking that the page actually supports the value.
 - Missing data is not silently converted into a dash or a claim that the manufacturer does not publish it. Distinguish "not captured in our database" from "not stated in the reviewed manufacturer documentation"; only use the latter after checking the relevant datasheet/product page.
 - For flow devices, distinguish flow velocity from volumetric flow and a sensor setting range from a calibrated flowmeter range.
