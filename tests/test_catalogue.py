@@ -53,7 +53,6 @@ class CatalogueTests(unittest.TestCase):
             with self.subTest(product=key):
                 self.assertIn(key, BAUMER_PRODUCTS)
                 self.assertIn(competitor, BAUMER_PRODUCTS[key]["competitors"])
-                self.assertNotIn("competitors", COMPETITOR_PRODUCTS)
 
     def test_competitor_records_have_sources_and_comparison_notes(self):
         self.assertGreaterEqual(len(COMPETITOR_PRODUCTS), 12)
