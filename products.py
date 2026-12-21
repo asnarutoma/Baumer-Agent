@@ -387,7 +387,8 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PFT23",
         "family": "Flow",
         "part": "Product family — select media variant, process connection and output configuration",
-        "image_source": "No verified standalone PFT23 product image located in the manufacturer assets; image intentionally withheld rather than substituting a PF20H/PF20S photograph.",
+        "image": "https://img.youtube.com/vi/958TIwPptLw/hqdefault.jpg",
+        "image_source": "Thumbnail from Baumer's official FlexFlow PFT23 video; a family-level visual, not a standalone studio product photograph.",
         "summary": "Compact flow-rate and temperature sensor for water, glycol and oil applications, with Baumer Glycol Smart Adaptation.",
         "points": [
             "PFT23 combines flow-rate and temperature measurement in one compact sensor and can be installed in any direction.",
