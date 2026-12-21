@@ -44,7 +44,7 @@ class CatalogueTests(unittest.TestCase):
                     self.assertTrue(image.startswith("https://"), f"{key} has no image URL")
                     self.assertFalse(image.lower().split("?")[0].endswith(".pdf"), f"{key} points to a PDF, not an image")
                     self.assertTrue(product.get("image_source"), f"{key} has no image attribution")
-        self.assertIn("without cooling neck", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
+        self.assertIn("exact LBFS-2 article variant not independently verified", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
 
     def test_every_baumer_product_has_a_cova_starter(self):
         for key, product in BAUMER_PRODUCTS.items():
@@ -136,7 +136,7 @@ class CatalogueTests(unittest.TestCase):
 
     def test_level_sensor_mappings_are_application_specific(self):
         self.assertEqual("VEGA VEGAPOINT 24", BAUMER_PRODUCTS["LBFS-2"]["competitors"][0])
-        self.assertEqual("ifm LMH610", BAUMER_PRODUCTS["LFFS"]["competitors"][0])
+        self.assertEqual("Endress+Hauser Liquiphant FTL51B", BAUMER_PRODUCTS["LFFS"]["competitors"][0])
         self.assertNotEqual(
             BAUMER_PRODUCTS["LBFS-2"]["competitors"][0],
             BAUMER_PRODUCTS["LFFS"]["competitors"][0],
