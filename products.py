@@ -260,7 +260,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer RR30 product pages and datasheets checked; ranges and outputs explicitly labelled by variant",
         "article_number_status": "Family entry; exact RR30 variant must be selected for range and output requirements",
         "cova_starter": "If a vessel needs level monitoring without a wetted probe, could the RR30’s 122–123 GHz free-space FMCW radar measure the product surface from above, provided the vessel geometry and mounting position are suitable?",
-        "competitors": ["SICK LFP Inox"]
+        "competitors": ["SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"]
     },
     "PF20": {
         "name": "FlexFlow PF20",
