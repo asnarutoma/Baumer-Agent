@@ -25,7 +25,6 @@ DISCOVERY_QUESTIONS = [
 ]
 
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Arial:wght@400;500;600;700&display=swap');
 :root {
   --baumer-blue: #0045A5;
   --baumer-blue-mid: #4C91C6;
@@ -292,26 +291,6 @@ def _spec_source_link(product: dict, original_label: str) -> str:
     return f' <a class="spec-source" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" title="Open manufacturer source">↗ source</a>'
 
 
-def _render_full_specs(product: dict, is_baumer: bool) -> str:
-    """Render every recorded technical value for one product, without empty comparison cells."""
-    rows = []
-    for label, value in product.get("specs", {}).items():
-        source = _spec_source_link(product, label)
-        rows.append(
-            f'<tr><th scope="row">{escape(str(label))}</th>'
-            f'<td>{escape(str(value))}{source}</td></tr>'
-        )
-    if not rows:
-        rows.append('<tr><td colspan="2">No technical specifications have been captured.</td></tr>')
-    css_class = "baumer-spec-table" if is_baumer else "competitor-spec-table"
-    return (
-        f'<div class="full-spec-table {css_class}">'
-        f'<h4>{escape(product.get("name", "Product"))} — recorded technical data</h4>'
-        '<table><thead><tr><th>Specification</th><th>Manufacturer-published value</th></tr></thead>'
-        f'<tbody>{"".join(rows)}</tbody></table></div>'
-    )
-
-
 def _comparison_specs(product: dict) -> dict:
     """Return comparison-ready specs, combining only true label synonyms."""
     result = {}
@@ -375,17 +354,10 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     if not rows:
         rows.append('<tr><td colspan="3">No directly comparable specifications have been captured yet.</td></tr>')
 
-    baumer_notes = product_a.get("points", [])
-    competitor_notes = product_b.get("points", [])
-    # Only show a small number of concise product notes; the table remains the focus.
     notes = []
-    if product_a.get("comparison_note"):
-        notes.append("Baumer: " + product_a["comparison_note"])
     if product_b.get("comparison_note"):
-        notes.append("Competitor: " + product_b["comparison_note"])
-    notes.extend(baumer_notes[:1])
-    notes.extend(competitor_notes[:1])
-    notes_html = "".join(f"<li>{escape(note)}</li>" for note in notes[:3])
+        notes.append("Competitor context: " + product_b["comparison_note"])
+    notes_html = "".join(f"<li>{escape(note)}</li>" for note in notes[:1])
     notes_section = (
         f'<section class="talking-points"><h3>Points to keep in mind</h3><ul>{notes_html}</ul></section>'
         if notes_html else ""
