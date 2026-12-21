@@ -307,7 +307,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Product family; select exact PF20S article before confirming outputs, connection and approvals",
         "cova_starter": "If you currently install separate instruments for flow and fluid temperature, could a PF20S configuration that measures both help reduce installation points and simplify machine diagnostics?",
         "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
-    }
+    },
     "TE2": {
         "name": "CombiTemp TE2 compact temperature transmitter",
         "family": "Temperature",
