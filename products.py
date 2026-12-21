@@ -2392,10 +2392,18 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "Modular threaded and other protection-tube configurations",
             "Transmitter": "Optional iTEMP transmitter; output and protocol depend on selected transmitter",
             "Approvals": "ATEX, IECEx, CSA/C US and NEPSI options"
+                    "Sensor element options": "Pt100 thin-film or wire-wound; thermocouple variants available",
+                    "Transmitter options": "Optional iTEMP head-mounted transmitter; output/protocol depends on selected transmitter",
+                    "Thermowell / protection tube": "Modular protection-tube assembly; select thermowell and process connection for pressure, velocity and response-time requirements",
         },
         "source_url": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
         "source_label": "Endress+Hauser — iTHERM ModuLine TM131",
         "evidence_status": "Official manufacturer product page and 2025 technical information checked",
+        "spec_sources": {
+            "Sensor element options": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Transmitter options": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
+            "Thermowell / protection tube": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131"
+        },
         "comparison_note": "Closest industrial RTD/protection-tube comparison to TCR6, not a drop-in equivalent. Both are configurable RTD assemblies, but TM131 also offers thermocouples and a broader modular protection-tube/thermowell architecture. Compare the exact insert, sensor diameter, process connection, transmitter, response time and hazardous-area approval.",
         "image": "https://www.fr.endress.com/__image/a/10131987/ar/1-1/w/512/t/jpg/b/ffffff/n/true/fn/TM131%20DIN%20threaded%20lagging%20TA30A.jpg",
     },
@@ -2452,10 +2460,18 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "Fixed or lap-joint flanges",
             "Outputs": "4–20 mA HART; 4–20 mA; pulse/frequency/switch; double pulse; relay (configuration-dependent)",
             "Communication": "HART, PROFIBUS DP/PA, FOUNDATION Fieldbus, Modbus RS485/TCP, PROFINET, EtherNet/IP and OPC-UA options"
+                    "Flow velocity range (liquids)": "0.03–10 m/s (configuration and nominal diameter dependent)",
+                    "Ingress protection": "IP66/IP67; IP68 remote sensor option depending on housing",
+                    "Application limits": "Water and wastewater; liner, electrode, pressure class and transmitter options are size-dependent",
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
         "source_label": "Endress+Hauser UK — Proline Promag W 300",
         "evidence_status": "Official manufacturer UK product page checked",
+        "spec_sources": {
+            "Flow velocity range (liquids)": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Ingress protection": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
+            "Application limits": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b"
+        },
         "comparison_note": "Direct electromagnetic-flow competitor for PF75S in industrial liquid services, especially water and wastewater. Promag W 300 covers a much larger DN range; compare the actual line size, liner, electrode material, temperature, pressure class, accuracy option and transmitter I/O rather than comparing family maximum flow figures."
     },
     "Endress+Hauser OUSAF13": {
@@ -2480,10 +2496,20 @@ COMPETITOR_PRODUCTS = {
             "Process temperature": "0–90 °C; up to 130 °C for 2 hours with stainless-steel flow cells",
             "Wetted materials": "316L stainless steel standard; alternative materials include PEEK and others",
             "Cleaning": "Flow-cell design described as CIP/SIP resilient"
+                    "Optical wavelength": "Broadband visible/NIR; 950 nm interference filter for selected liquid-phase detection",
+                    "Window material": "Pyrex or fire-polished quartz; optional quartz or sapphire",
+                    "Lamp": "Low-wattage incandescent lamp, maximum 4 W; explosion-proof lamp versions available",
+                    "Transmitter / cable": "Requires OUM611 single-beam photometer and OUK10 cable set",
         },
         "source_url": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
         "source_label": "Endress+Hauser — OUSAF13 technical information",
         "evidence_status": "Manufacturer technical information checked; current product-page availability not established",
+        "spec_sources": {
+            "Optical wavelength": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Window material": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Lamp": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
+            "Transmitter / cable": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf"
+        },
         "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor.",
         "image": "https://i.machineryhost.com/81c8727c62e800be708dbf37c4695dff/bb4b3e72f9aa24d80840c75313767788/large-used-endress-hauser-ousaf-13-a0-a-bubble-detection-sensor-w-wedgewood-sensor.jpg",
     },
@@ -2508,10 +2534,22 @@ COMPETITOR_PRODUCTS = {
             "Communication": "Memosens 2.0 digital",
             "Application": "Hygienic phase separation, fermentation, chromatography, ultrafiltration and final rinse",
             "Hygiene approvals": "EHEDG, 3-A and FDA-related compliance listed by manufacturer"
+                    "Cell constant": "k = 0.57 cm⁻¹",
+                    "Temperature measurement": "−5 to +140 °C; Pt1000 Class A",
+                    "Temperature response time": "t90 ≤16 s with PG13.5/clamp; ≤28 s with other connections",
+                    "Sensor dimensions": "12 mm diameter; electrode length depends on process connection",
+                    "Wetted materials": "316L process connection; platinum and ceramic sensor elements",
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
         "source_label": "Endress+Hauser — Memosens CLS82E",
         "evidence_status": "Official manufacturer product page and technical information checked",
+        "spec_sources": {
+            "Cell constant": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
+            "Temperature measurement": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
+            "Temperature response time": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
+            "Sensor dimensions": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
+            "Wetted materials": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e"
+        },
         "comparison_note": "Functional alternative only, not a same-principle equivalent. CLS82E uses contacting four-electrode conductive measurement, whereas PAC50S uses inductive measurement. The published conductivity ranges overlap at the low end, but compare the actual medium, fouling risk, conductivity range, installation, temperature/pressure limits and transmitter architecture before treating them as alternatives."
     },
     "Endress+Hauser Indumax CLS54D": {
@@ -2537,10 +2575,22 @@ COMPETITOR_PRODUCTS = {
             "Wetted surface roughness": "Ra ≤0.8 µm",
             "Communication": "Memosens digital",
             "Hygiene approvals": "EHEDG and 3-A; FDA food-contact material compliance"
+                    "Cell constant": "k = 6.3 cm⁻¹",
+                    "Temperature element": "Pt1000, Class A to IEC 60751",
+                    "Ingress protection": "IP68 / NEMA Type 6P",
+                    "Wetted materials": "Food-grade virgin PEEK body; 316L process connection options",
+                    "Hygienic surface finish": "Ra ≤0.8 µm; USP Class VI / food-contact compliance options",
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
         "source_label": "Endress+Hauser — Indumax CLS54D",
         "evidence_status": "Official manufacturer product page and technical information checked",
+        "spec_sources": {
+            "Cell constant": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Temperature element": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Ingress protection": "https://bdih-download.endress.com/file/005056A5E3831EDBB8F5C58988C38EEB/LR21224778TA-02_E%2BH_CLD18_2021-06-24.pdf",
+            "Wetted materials": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
+            "Hygienic surface finish": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d"
+        },
         "comparison_note": "Closest same-principle E+H comparison for AFI4. Both use inductive conductivity measurement, but CLS54D is a digital Memosens sensor and has a higher minimum recommended conductivity (100 µS/cm) than the AFI4 family's stated minimum (50 µS/cm). Compare the actual range, concentration function, temperature/pressure envelope, hygienic connection and transmitter."
     },
 
@@ -2604,10 +2654,22 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "Threads from G½ / ½ NPT; flanges from DN25",
             "Output / signal": "4–20 mA/HART; PROFIBUS PA; FOUNDATION Fieldbus (variant-dependent)",
             "Protection": "IP66/IP67; IP68 options"
+                    "Probe length": "Measuring length up to 6 m",
+                    "Supply voltage": "12–36 V DC (two-wire electronics)",
+                    "Output / communication": "4–20 mA/HART; PROFIBUS PA or FOUNDATION Fieldbus electronics options",
+                    "Ambient temperature": "−40 to +80 °C",
+                    "Functional safety": "Optional SIL2 qualification",
         },
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
         "source_label": "VEGA UK — VEGACAL 63",
         "evidence_status": "Official manufacturer product page checked",
+        "spec_sources": {
+            "Probe length": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
+            "Supply voltage": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
+            "Output / communication": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
+            "Ambient temperature": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
+            "Functional safety": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016"
+        },
         "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications.",
         "image": "https://img.directindustry.fr/images_di/photo-g/14882-15488579.jpg",
         "image_source": "DirectIndustry product photograph for VEGA VEGACAL 63 capacitance level sensor.",
@@ -2638,10 +2700,27 @@ COMPETITOR_PRODUCTS.update({
             "Outputs": "2 × configurable digital outputs; 1 × scalable 4–20 mA output",
             "Communication": "IO-Link",
             "Wetted materials": "Ceramic Al₂O₃; 316L stainless steel; PTFE (variant details per datasheet)"
+                    "Pressure type": "Relative pressure and vacuum",
+                    "Process pressure": "Rated 10 bar; minimum burst pressure 30 bar",
+                    "Accuracy": "Switch-point accuracy <±0.2 % span; repeatability <±0.1 % span (1:1 turndown)",
+                    "Supply voltage": "18–32 V DC (3-wire); 20–32 V DC (2-wire)",
+                    "Response time": "Switching output minimum 3 ms; analogue output 7 ms (3-wire)",
+                    "Ingress protection": "IP67 / IP68 / IP69K",
+                    "Ambient temperature": "−25 to +80 °C",
+                    "Wetted surface finish": "Ra <0.4 µm",
         },
         "source_url": "https://www.ifm.com/gb/en/product/PI2799",
         "source_label": "ifm GB — PI2799 product page and technical data",
         "evidence_status": "Official ifm UK product page and PI2799 technical data checked",
+        "spec_sources": {
+            "Process pressure": "https://www.ifm.com/gb/en/product/PI2799",
+            "Accuracy": "https://media.ifm.com/dam/ec087da5-dddd-428e-b479-98b35135e2f0/Original/PI2799-01_EN-GB.pdf",
+            "Supply voltage": "https://www.ifm.com/gb/en/product/PI2799",
+            "Response time": "https://media.ifm.com/dam/ec087da5-dddd-428e-b479-98b35135e2f0/Original/PI2799-01_EN-GB.pdf",
+            "Ingress protection": "https://www.ifm.com/gb/en/product/PI2799",
+            "Ambient temperature": "https://www.ifm.com/gb/en/product/PI2799",
+            "Wetted surface finish": "https://www.ifm.com/gb/en/product/PI2799"
+        },
         "comparison_note": "Closer functional match to PFMN/PBMN than a basic compact pressure transmitter because PI2799 combines a flush hygienic installation, local display and configurable outputs. It is not a touchscreen, and the cited PI2799 article is limited to −1…+1 bar; compare the actual pressure range, connection, accuracy and temperature before treating it as a candidate."
     },
     
@@ -2667,10 +2746,18 @@ COMPETITOR_PRODUCTS.update({
             "Display": "Optional 4½-digit LCD",
             "Ingress protection": "IP66/IP67",
             "Wetted material / seals": "Stainless steel; UPT-21 seal options include NBR, EPDM and FKM"
+                    "Pressure type": "Gauge, absolute and vacuum ranges; UPT-21 is the flush-diaphragm version",
+                    "Power supply": "12–36 V DC or 14–30 V DC, depending on electronics",
         },
         "source_url": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
         "source_label": "WIKA UK — UPT-20 / UPT-21 product page and PE 86.05 datasheet",
         "evidence_status": "Official WIKA UK product page and manufacturer PE 86.05 data checked",
+        "spec_sources": {
+            "Power supply": "https://shop.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Output / communication": "https://shop.wika.com/en-gb/upt_20_upt_21.WIKA",
+            "Display": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf",
+            "Ingress protection": "https://kz.wika.com/upload/FL_ProcessTransmitters_en_co_57219.pdf"
+        },
         "comparison_note": "Primary PBMN candidate: UPT-21 shares the flush-diaphragm pressure-transmitter architecture and offers hygienic G 1 connections. Its range can extend beyond PBMN's 400 bar family maximum, but compare the selected range, seal, process temperature and accuracy. The optional LCD is not a touchscreen."
     },
     "Yokogawa EJA530E": {
@@ -3163,6 +3250,9 @@ COMPETITOR_PRODUCTS.update({
             "Connection method": "Single or dual element; 2-wire, 3-wire or 4-wire options",
             "Measuring current": "0.1–1.0 mA",
             "Ingress protection": "Connection-head options up to IP65; complete assembly rating depends on head and cable gland",
+                    "Sensor type": "Pt100 or Pt1000 RTD; single or dual element",
+                    "Temperature range": "−196 to +600 °C (sensor and assembly dependent)",
+                    "Connection head": "BSZ, 1/4000, PIH-L and other head variants; transmitter mounting options depend on head",
         },
         "source_url": "https://www.wika.com/en-gb/tr10_b.WIKA",
         "source_label": "WIKA UK — TR10-B manufacturer product page and TE 60.02 datasheet",
@@ -3173,6 +3263,10 @@ COMPETITOR_PRODUCTS.update({
             "Connection method": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Measuring current": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
             "Ingress protection": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
+                    "Sensor type": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
+                    "Temperature range": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
+                    "Measuring insert": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
+                    "Connection head": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
         },
     },
     "Siemens SITRANS TS500": {
@@ -3198,6 +3292,11 @@ COMPETITOR_PRODUCTS.update({
             "Output / signal": "Direct sensor signal; optional 4–20 mA, HART or PROFIBUS PA transmitter",
             "Ambient temperature": "Connection head −40 to +100 °C; +85 °C with transmitter",
             "Measuring insert": "Exchangeable during operation",
+                    "Sensor elements": "Pt100, Pt1000 and thermocouple types K/J/N; variant-dependent",
+                    "Connection head": "Aluminium, stainless steel or plastic; optional local display",
+                    "Transmitter options": "SITRANS TH100/TH320/TH420; 4–20 mA, HART or PROFIBUS PA by transmitter",
+                    "Maintenance": "Exchangeable measuring insert; can be replaced during operation",
+                    "Hazardous-area approvals": "ATEX, IECEx, cCSAus, NEPSI/CCC and EAC variants",
         },
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
         "source_label": "Siemens UK — SITRANS TS500 product page",
@@ -3210,6 +3309,11 @@ COMPETITOR_PRODUCTS.update({
             "Ingress protection": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
             "Approvals": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
             "Measuring insert": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+                    "Sensor elements": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+                    "Connection head": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+                    "Transmitter options": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+                    "Maintenance": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+                    "Hazardous-area approvals": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
         },
     },
     "ifm TA2502": {
@@ -3379,10 +3483,21 @@ COMPETITOR_PRODUCTS.update({
             "Protection": "IP66/IP67; IP69",
             "Adjustment / indication": "Bluetooth adjustment; 360° status display",
             "Approvals": "3-A; FDA; EC 1935/2004; ATEX options (variant-dependent)"
+                    "Ambient temperature": "−40 to +70 °C",
+                    "Output / communication": "NPN/PNP transistor output or IO-Link; order variant dependent",
+                    "Process connection": "G½; hygienic clamp adapters from 1 in and larger, depending on adapter",
+                    "Housing / indication": "360° adjustable colour status ring; Bluetooth setup",
         },
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
         "source_label": "VEGA UK — VEGAPOINT 24 product page and specification sheet",
         "evidence_status": "Official VEGA UK product page and manufacturer specification sheet checked",
+        "spec_sources": {
+            "Dielectric constant": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Output / communication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Process connection": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+            "Housing / indication": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24"
+        },
         "comparison_note": "Best current VEGA candidate for LBFS-2 where the process involves sticky or adhesive liquids and a compact flush-mounted point switch. It is not a same-principle replacement: VEGAPOINT 24 combines capacitive and conductive sensing, while LBFS-2 uses CleverLevel frequency sweep. The VEGAPOINT 24 is rated to 115 °C, below the LBFS-2 family maximum, and its published application focus is adhesive/pasty media rather than the full LBFS range including dry solids."
     },
     "Endress+Hauser Micropilot FMR20B": {
@@ -3555,10 +3670,24 @@ COMPETITOR_PRODUCTS.update({
             "Wetted material": "FDA-certified virgin PEEK sensor; 316L process connection; EPDM seal",
             "Hygienic approvals": "3-A; EHEDG; food-contact compliance",
             "Application": "Hygienic beverage processing, CIP control, concentration and phase separation"
+                    "Cell constant": "k = 11.0 cm⁻¹",
+                    "Temperature element": "Pt1000, Class B",
+                    "Power supply": "24 V DC ±20 %; power consumption 3 W",
+                    "Accuracy": "Conductivity ±(2.0 % of measured value + 20 µS/cm); temperature ±1.5 K",
+                    "Repeatability": "Maximum 0.5 % of measured value ±5 µS/cm ±2 digits",
+                    "Ingress protection": "IP69",
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
         "source_label": "Endress+Hauser — Smartec CLD18 product page and technical information",
         "evidence_status": "Official Endress+Hauser product page and published technical data checked",
+        "spec_sources": {
+            "Cell constant": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Temperature element": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+            "Power supply": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
+            "Accuracy": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
+            "Repeatability": "https://portal.endress.com/wa001/dla/5000610/8403/000/04/BA01149CEN_0517.pdf",
+            "Ingress protection": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18"
+        },
         "comparison_note": "Primary PAC50S functional comparison: both are compact integrated inductive conductivity systems for hygienic process monitoring. CLD18 has the same broad sensing principle and integrated transmitter architecture, but its 200 µS/cm lower limit is far above PAC50S's 1 µS/cm; its standard process-temperature limit is also lower. Check the actual medium, concentration curve, process fitting and IO-Link option."
     },
 })
@@ -3589,10 +3718,24 @@ COMPETITOR_PRODUCTS.update({
             "Outputs / communication": "4–20 mA; 4–20 mA HART; 4–20 mA IO-Link (variant-dependent)",
             "Ingress protection": "IP66/68/69 (configuration-dependent)",
             "Hygienic approvals": "3-A, EHEDG, ASME-BPE / cGMP (configuration-dependent)"
+                    "Smallest calibratable span": "20 mbar",
+                    "Maximum turndown": "20:1",
+                    "Long-term stability": "0.1 % of URL/year; 0.2 % of URL over 5 years; 0.25 % over 10 years",
+                    "Supply voltage": "11.5–45 V DC non-Ex; 12–30 V DC Ex ia",
+                    "Ambient temperature": "−40 to +85 °C",
+                    "Vacuum resistance": "50 mbar absolute",
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
         "source_label": "Endress+Hauser — Cerabar PMP43 product page and Technical Information TI01758PEN (May 2025)",
         "evidence_status": "Official Endress+Hauser product page and manufacturer technical information checked",
+        "spec_sources": {
+            "Smallest calibratable span": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Maximum turndown": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Long-term stability": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Supply voltage": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Ambient temperature": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+            "Vacuum resistance": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43"
+        },
         "comparison_note": "Strongest mainstream Endress+Hauser comparison for Baumer PFMN: both combine a compact hygienic pressure transmitter, metal flush membrane, integrated touch display and CIP/SIP-oriented design. Important differences: PMP43's measuring cell range is 400 mbar…100 bar (not PFMN's up to 400 bar); its process connection, accuracy class, process temperature and output options depend on configuration. The PMP43 is a strong functional/application equivalent, not a universal drop-in replacement."
     }
 })
