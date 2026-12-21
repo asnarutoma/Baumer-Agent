@@ -121,7 +121,7 @@ st.markdown(
         display:flex; align-items:center; gap:9px; color:#8290a0; font-size:.72rem;
         padding-top:1rem; border-top:1px solid var(--line); margin-top:2rem;
       }
-      .footer-brand strong { color:#07549a; font-family:'Space Grotesk',sans-serif; font-size:1rem; }
+      .footer-brand strong { color:#0045A5; font-family:Arial, Helvetica, sans-serif; font-size:1rem; }
       @media (max-width: 700px) {
         .hero h1 { font-size:2.1rem; }
         .topbar-right { display:none; }
