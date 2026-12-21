@@ -8,7 +8,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 from battlecard import generate_html, get_comparison_relationship
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPETITOR_BAUMER_DEFAULTS
 
 
 st.set_page_config(
@@ -160,7 +160,10 @@ def set_baumer_default_for_competitor() -> None:
     """When the competitor changes, reset Baumer to its mapped default."""
     competitor_key = st.session_state.get("competitor_first_competitor")
     mapped = baumer_by_competitor.get(competitor_key, [])
-    if mapped:
+    preferred = COMPETITOR_BAUMER_DEFAULTS.get(competitor_key)
+    if preferred in BAUMER_PRODUCTS:
+        st.session_state["competitor_first_baumer"] = preferred
+    elif mapped:
         st.session_state["competitor_first_baumer"] = mapped[0]
 
 
@@ -187,7 +190,9 @@ if competitor_first:
         )
 
     automatically_mapped_baumer = baumer_by_competitor.get(selected_competitor, [])
-    default_baumer = automatically_mapped_baumer[0] if automatically_mapped_baumer else baumer_keys[0]
+    default_baumer = COMPETITOR_BAUMER_DEFAULTS.get(selected_competitor)
+    if default_baumer not in BAUMER_PRODUCTS:
+        default_baumer = automatically_mapped_baumer[0] if automatically_mapped_baumer else baumer_keys[0]
     if "competitor_first_baumer" not in st.session_state:
         st.session_state["competitor_first_baumer"] = default_baumer
     elif st.session_state["competitor_first_baumer"] not in baumer_keys:
