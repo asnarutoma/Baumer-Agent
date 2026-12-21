@@ -73,7 +73,7 @@ class CatalogueTests(unittest.TestCase):
 
     def test_full_spec_tables_have_no_blank_comparison_placeholders(self):
         html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("VEGAPOINT 21"))
-        self.assertIn("Complete recorded technical data", html)
+        self.assertIn("Side-by-side technical comparison", html)
         self.assertNotIn("<td>—</td>", html)
         self.assertIn("↗ source", html)
 
