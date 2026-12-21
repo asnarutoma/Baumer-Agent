@@ -768,7 +768,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and 2025 datasheet checked; configuration-dependent values explicitly labelled",
         "article_number_status": "Family entry; select exact sensor element, insert, connection and transmitter",
         "cova_starter": "If you need a configurable industrial RTD with a DIN form B head, would the TCR6’s Pt100/Pt1000 options and integrated transmitter choices suit the installation and control system?",
-        "competitors": ["Endress+Hauser iTHERM TM131"]
+        "competitors": ["Endress+Hauser iTHERM TM131"],
         "image": "https://static-data2.manualslib.com/product-images/1fb/1652366/baumer-tcr6.jpg",
         "image_source": "Product image for Baumer TCR6 from its operating-instructions listing.",
     },
@@ -805,7 +805,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked; family-level maxima retained",
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter and output configuration",
         "cova_starter": "If you need accurate hygienic flow measurement without introducing a restriction into the pipe, could the PF75H’s electromagnetic principle and compact hygienic connections suit the process?",
-        "competitors": ["Endress+Hauser Promag H 500"]
+        "competitors": ["Endress+Hauser Promag H 500"],
         "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
@@ -841,7 +841,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and operating instructions checked; configuration-dependent values explicitly labelled",
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
-        "competitors": ["Endress+Hauser Promag W 300"]
+        "competitors": ["Endress+Hauser Promag W 300"],
         "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
@@ -876,7 +876,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official Baumer product page checked",
         "article_number_status": "PL20H variant; check exact article number and connection",
         "cova_starter": "If your product changes frequently, could the PL20H’s adaptive trigger and analogue output help you move beyond a simple fixed point-level switch?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"]
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"],
         "image": "https://media.baumer.com/mamfile_1945034_720Wx540H_c.png",
         "image_source": "RS product image for Baumer PL20H, exact family match.",
     },
@@ -1261,7 +1261,7 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "https://www.ifm.com/gb/en/product/SI5000",
             "Protection": "https://www.ifm.com/gb/en/product/SI5000"
         },
-        "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy."
+        "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy.",
         "image": "https://media.automation24.com/Artikelbilder/Shop800px/100589_1.jpg",
         "image_source": "Automation24 product photograph for ifm SI5000 flow monitor.",
     },
@@ -1775,7 +1775,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.it.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/intrinsically-safe-temperature-sensor-itherm-moduline-tm131",
         "source_label": "Endress+Hauser — iTHERM ModuLine TM131",
         "evidence_status": "Official manufacturer product page and 2025 technical information checked",
-        "comparison_note": "Closest industrial RTD/protection-tube comparison to TCR6, not a drop-in equivalent. Both are configurable RTD assemblies, but TM131 also offers thermocouples and a broader modular protection-tube/thermowell architecture. Compare the exact insert, sensor diameter, process connection, transmitter, response time and hazardous-area approval."
+        "comparison_note": "Closest industrial RTD/protection-tube comparison to TCR6, not a drop-in equivalent. Both are configurable RTD assemblies, but TM131 also offers thermocouples and a broader modular protection-tube/thermowell architecture. Compare the exact insert, sensor diameter, process connection, transmitter, response time and hazardous-area approval.",
         "image": "https://www.fr.endress.com/__image/a/10131987/ar/1-1/w/512/t/jpg/b/ffffff/n/true/fn/TM131%20DIN%20threaded%20lagging%20TA30A.jpg",
     },
     "Endress+Hauser Promag H 500": {
@@ -1863,7 +1863,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
         "source_label": "Endress+Hauser — OUSAF13 technical information",
         "evidence_status": "Manufacturer technical information checked; current product-page availability not established",
-        "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor."
+        "comparison_note": "Closest documented Endress+Hauser functional alternative for PAD20 bubble detection, but not a direct equivalent. OUSAF13 detects bubbles optically in a flow-through cell and uses a separate photometer transmitter; PAD20 is a compact inline sensor using dielectric-constant-based detection with IO-Link switching outputs. Verify current OUSAF13 availability before treating it as an active competitor.",
         "image": "https://www.yumpu.com/en/image/facebook/34733118.jpg",
     },
     "Endress+Hauser Memosens CLS82E": {
@@ -1948,7 +1948,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.endress.com/en/field-instruments-overview/level-measurement/Capacitance-level-Liquicap-FMI21",
         "source_label": "Endress+Hauser — Liquicap FMI21",
         "evidence_status": "Official manufacturer product page checked",
-        "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses capacitance and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold. Compare conductivity, probe length, process pressure/temperature, build-up behaviour and required output."
+        "comparison_note": "Functional alternative for continuous level measurement in conductive liquids, not a like-for-like principle match. Liquicap FMI21 uses capacitance and requires at least 30 µS/cm conductivity; PLP70/PLP70S use potentiometric measurement and Baumer publishes a lower media-conductivity threshold. Compare conductivity, probe length, process pressure/temperature, build-up behaviour and required output.",
         "image": "https://antletstech.com/cdn/shop/files/Endress_Hauser_Capacitance_Level_Measurement_Liquicap_FMI21_1024x1024.png?v=1722845920",
         "image_source": "Distributor product photograph explicitly identified as Endress+Hauser Liquicap FMI21.",
     },
@@ -1977,7 +1977,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
         "source_label": "VEGA UK — VEGACAL 63",
         "evidence_status": "Official manufacturer product page checked",
-        "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications."
+        "comparison_note": "Functional alternative for continuous liquid-level measurement, not a like-for-like principle match. VEGACAL 63 uses a fully insulated capacitive rod probe; PLP70/PLP70S use potentiometric measurement in conductive media. Compare the actual conductivity, probe length, process connection, process conditions and output/communications.",
         "image": "https://img.directindustry.fr/images_di/photo-g/14882-15488579.jpg",
         "image_source": "DirectIndustry product photograph for VEGA VEGACAL 63 capacitance level sensor.",
     },
