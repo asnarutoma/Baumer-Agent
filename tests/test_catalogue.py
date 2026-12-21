@@ -60,6 +60,23 @@ class CatalogueTests(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertNotIn(key, BAUMER_PRODUCTS)
 
+    def test_lbfs2_wetted_materials_and_connection_specific_limits_are_recorded(self):
+        lbfs = BAUMER_PRODUCTS["LBFS-2"]
+        self.assertIn("PEEK Natura", lbfs["specs"]["Wetted materials"])
+        self.assertIn("AISI 316L", lbfs["specs"]["Wetted materials"])
+        self.assertIn("Ra ≤ 0.8 µm", lbfs["specs"]["Wetted surface finish"])
+        self.assertIn("Connection-specific continuous process limits", lbfs["specs"])
+        html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("ifm LMC502"))
+        self.assertIn("PEEK Natura", html)
+        self.assertIn("FKM", html)
+        self.assertIn("Baumer LBFS-2 Next Generation datasheet", html)
+
+    def test_full_spec_tables_have_no_blank_comparison_placeholders(self):
+        html = generate_html(find_baumer_product("LBFS-2"), find_competitor_product("VEGAPOINT 21"))
+        self.assertIn("Complete recorded technical data", html)
+        self.assertNotIn("<td>—</td>", html)
+        self.assertIn("↗ source", html)
+
     def test_ifm_si5000_flow_velocity_ranges_are_present(self):
         si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
         self.assertIn("3–300 cm/s", si["Liquid setting range"])
@@ -114,7 +131,10 @@ class CatalogueTests(unittest.TestCase):
         html = generate_html(baumer, competitor)
         self.assertIn(baumer["source_url"], html)
         self.assertIn(competitor["source_url"], html)
-        self.assertIn("Additional manufacturer specifications", html)
+        self.assertIn("Complete recorded technical data", html)
+        self.assertIn("Wetted materials", html)
+        self.assertIn("PEEK Natura", html)
+        self.assertIn("↗ source", html)
         self.assertIn("Evidence check", html)
         self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
