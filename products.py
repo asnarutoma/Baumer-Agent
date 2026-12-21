@@ -468,7 +468,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer datasheet checked",
         "article_number_status": "Family format; complete order code required",
         "cova_starter": "If you need hygienic pressure measurement with a flush membrane and configurable pressure ranges, could the PFMN’s touchscreen setup and optional HART or relay functionality simplify commissioning and operation?",
-        "competitors": ["MP-SENSOR P.Touch", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "VEGA VEGABAR 82", "Siemens SITRANS P320/P420"],
+        "competitors": ["Endress+Hauser Cerabar PMP43", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "VEGA VEGABAR 82", "Siemens SITRANS P320/P420"],
         "image": "https://www.marval-srl.com/sito/wp-content/uploads/2023/11/Trasmettitore-di-pressione-PFMN.png",
         "image_source": "Distributor product photograph explicitly identified as Baumer PFMN.",
     },
@@ -624,7 +624,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
         "article_number_status": "Family entry; the cited −1…15 bar article is an example variant only",
         "cova_starter": "If you want pressure, switching status and diagnostic information available to the control system, could the PP56H family’s hygienic design, touchscreen and IO-Link Dual Channel simplify commissioning and diagnostics?",
-        "competitors": ["MP-SENSOR P.Touch", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
+        "competitors": ["Endress+Hauser Cerabar PMP43", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
         "image": "https://media.baumer.com/mamfile_2175977_1680Wx525H_c.png",
         "image_source": "Official Baumer PP56H hygienic pressure sensor product image.",
     },
@@ -2013,34 +2013,7 @@ COMPETITOR_PRODUCTS.update({
         "evidence_status": "Official ifm UK product page and PI2799 technical data checked",
         "comparison_note": "Closer functional match to PFMN/PBMN than a basic compact pressure transmitter because PI2799 combines a flush hygienic installation, local display and configurable outputs. It is not a touchscreen, and the cited PI2799 article is limited to −1…+1 bar; compare the actual pressure range, connection, accuracy and temperature before treating it as a candidate."
     },
-    "MP-SENSOR P.Touch": {
-        "name": "MP-SENSOR P.Touch pressure sensor",
-        "manufacturer": "MP-SENSOR",
-        "family": "Touchscreen pressure switch / transmitter",
-        "image": "https://www.data-panel.eu/media/image/3b/fe/1f/P-Touch_a_ANG.png",
-        "image_source": "Data Panel distributor product photograph of MP-SENSOR P.Touch",
-        "points": [
-            "Integrated TFT touchscreen with virtual scroll-wheel operation; pressure and switching points are displayed and configured locally.",
-            "Two configurable outputs can be used for switching, analogue signalling or IO-Link, depending on configuration.",
-            "This is the strongest touchscreen-interface comparison in this expansion, but its G 1/4 connection and compact pressure-switch architecture are not a hygienic flush-diaphragm equivalent to PFMN or PP56H."
-        ],
-        "specs": {
-            "Measuring principle": "Ceramic pressure measuring cell",
-            "Pressure range": "−1…+600 bar across the family; selected ranges vary by article",
-            "Display": "0.96-inch TFT touchscreen; 160 × 80 pixel display",
-            "Process connection": "G 1/4 male or female thread",
-            "Process temperature": "−25…+100 °C",
-            "Accuracy": "±0.5 % FS (manufacturer specification)",
-            "Outputs": "Two configurable outputs: PNP/NPN/push-pull switching, analogue or IO-Link (configuration-dependent)",
-            "Communication": "IO-Link 1.1",
-            "Supply voltage": "9…30 V DC",
-            "Ingress protection": "IP67/IP68 (manufacturer / variant specification)"
-        },
-        "source_url": "https://www.mp-sensor.de/en/p.touch/5-10-1131-010000MA",
-        "source_label": "MP-SENSOR — P.Touch manufacturer product page; distributor image from Data Panel",
-        "evidence_status": "Manufacturer product page and published P.Touch specifications checked",
-        "comparison_note": "Best feature-level comparison for the touchscreen on Baumer PFMN/PP56H: both provide local pressure display and local adjustment. It is not a drop-in hygienic replacement: P.Touch is a compact G 1/4 pressure switch/transmitter with a ceramic cell, not a flush hygienic process diaphragm. Check range, wetted materials, connection and output configuration."
-    },
+    
     "WIKA UPT-21": {
         "name": "WIKA UPT-21 universal process transmitter with flush diaphragm",
         "manufacturer": "WIKA",
@@ -2486,5 +2459,39 @@ COMPETITOR_PRODUCTS.update({
         "source_label": "Yokogawa UK — ISC40 manufacturer product page",
         "evidence_status": "Official Yokogawa UK product page and manufacturer general specifications checked",
         "comparison_note": "Strong same-principle competitor for PAC50S/AFI4 because both use inductive conductivity measurement. The ISC40 is a sensor that requires a separate analyser/transmitter, whereas Baumer PAC50S integrates its measurement and IO-Link interface; compare the complete measurement system, conductivity range, temperature, process fitting and concentration functionality."
+    }
+})
+
+
+# Mainstream Endress+Hauser equivalent for Baumer CombiPress PFMN.
+COMPETITOR_PRODUCTS.update({
+    "Endress+Hauser Cerabar PMP43": {
+        "name": "Endress+Hauser Cerabar PMP43 hygienic pressure transmitter",
+        "manufacturer": "Endress+Hauser",
+        "family": "Hygienic compact pressure transmitter with touch display",
+        "image": "https://bdih-download.endress.com/file/1ca3cbd0bbd6f27b24dbaabe5735c421/TI01758PEN_0425-00.pdf",
+        "image_source": "Official Endress+Hauser technical information PDF; product photograph on page 1",
+        "points": [
+            "Compact hygienic pressure transmitter for absolute and gauge pressure measurement in liquids and gases, including pipeline pressure and hydrostatic tank level.",
+            "Integrated colour display with backlight and touch operation; guided commissioning and Heartbeat Technology.",
+            "Fully welded metal process membrane, 316L wetted membrane, hygienic connection options and CIP/SIP capability; available with 4–20 mA HART or IO-Link variants.",
+            "A strong functional and application match for PFMN, but the PMP43's published measuring cell range is 400 mbar to 100 bar, whereas PFMN extends to 400 bar; compare the exact configuration."
+        ],
+        "specs": {
+            "Measuring principle": "Absolute and gauge pressure; metal membrane",
+            "Measuring range": "400 mbar…100 bar (measuring cell range; variant-dependent)",
+            "Accuracy": "Standard 0.1 %; Platinum 0.075 %",
+            "Display / operation": "Colour display with backlight and touch operation",
+            "Process temperature": "−40…+130 °C; −20…+200 °C for specified configurations",
+            "Process membrane": "316L stainless steel",
+            "Process connections": "Threaded and flange options; hygienic Tri-Clamp, DIN 11851, DIN 11864-1, NEUMO, Varivent, SMS, DRD and universal adapter options",
+            "Outputs / communication": "4–20 mA; 4–20 mA HART; 4–20 mA IO-Link (variant-dependent)",
+            "Ingress protection": "IP66/68/69 (configuration-dependent)",
+            "Hygienic approvals": "3-A, EHEDG, ASME-BPE / cGMP (configuration-dependent)"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/pressure/Pressure-Cerabar-PMP43",
+        "source_label": "Endress+Hauser — Cerabar PMP43 product page and Technical Information TI01758PEN (May 2025)",
+        "evidence_status": "Official Endress+Hauser product page and manufacturer technical information checked",
+        "comparison_note": "Strongest mainstream Endress+Hauser comparison for Baumer PFMN: both combine a compact hygienic pressure transmitter, metal flush membrane, integrated touch display and CIP/SIP-oriented design. Important differences: PMP43's measuring cell range is 400 mbar…100 bar (not PFMN's up to 400 bar); its process connection, accuracy class, process temperature and output options depend on configuration. The PMP43 is a strong functional/application equivalent, not a universal drop-in replacement."
     }
 })
