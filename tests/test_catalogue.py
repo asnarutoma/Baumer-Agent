@@ -15,6 +15,16 @@ class CatalogueTests(unittest.TestCase):
                 self.assertIsInstance(product["specs"], dict)
                 self.assertIsInstance(product["points"], list)
 
+    def test_all_catalogue_entries_have_attributed_product_images(self):
+        for catalogue_name, catalogue in (
+            ("Baumer", BAUMER_PRODUCTS),
+            ("competitor", COMPETITOR_PRODUCTS),
+        ):
+            for key, product in catalogue.items():
+                with self.subTest(catalogue=catalogue_name, product=key):
+                    self.assertTrue(product.get("image", "").startswith("https://"))
+                    self.assertTrue(product.get("image_source"))
+
     def test_competitor_mappings_resolve(self):
         for key, product in BAUMER_PRODUCTS.items():
             with self.subTest(product=key):
