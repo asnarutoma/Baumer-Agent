@@ -21,6 +21,15 @@ class CatalogueTests(unittest.TestCase):
                 for competitor in product.get("competitors", []):
                     self.assertIn(competitor, COMPETITOR_PRODUCTS)
 
+    def test_competitor_records_have_sources_and_comparison_notes(self):
+        self.assertGreaterEqual(len(COMPETITOR_PRODUCTS), 12)
+        required = {"name", "manufacturer", "family", "points", "specs", "source_url", "evidence_status", "comparison_note"}
+        for key, product in COMPETITOR_PRODUCTS.items():
+            with self.subTest(competitor=key):
+                self.assertTrue(required.issubset(product))
+                self.assertTrue(product["source_url"].startswith("https://"))
+                self.assertTrue(product["comparison_note"])
+
     def test_exact_baumer_lookup(self):
         self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
         self.assertEqual(find_baumer_product("DLM20-BU.101.CP3.M4")["key"], "DLM20-BU.101.CP3.M4")
