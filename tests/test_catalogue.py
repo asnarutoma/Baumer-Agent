@@ -50,6 +50,11 @@ class CatalogueTests(unittest.TestCase):
             with self.subTest(product=key):
                 self.assertTrue(product.get("cova_starter"))
                 self.assertTrue(product["cova_starter"].endswith("?"))
+                self.assertIn(key, product["cova_starter"], f"{key} COVA starter must name the selected Baumer product")
+
+    def test_cova_starters_are_unique_across_baumer_products(self):
+        starters = [product["cova_starter"].strip() for product in BAUMER_PRODUCTS.values()]
+        self.assertEqual(len(starters), len(set(starters)), "Each Baumer product must have its own COVA starter")
 
     def test_competitor_mappings_resolve(self):
         for key, product in BAUMER_PRODUCTS.items():
