@@ -580,7 +580,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer — PP56H family portfolio and datasheet",
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
         "article_number_status": "Family entry; the cited −1…15 bar article is an example variant only",
-        "cova_starter": "If you want pressure, switching status and diagnostic information available to the control system, could the PP56H’s 48-bit IO-Link process data and Tri-Clamp connection help reduce separate instrumentation?",
+        "cova_starter": "If you want pressure, switching status and diagnostic information available to the control system, could the PP56H family’s hygienic design, touchscreen and IO-Link Dual Channel simplify commissioning and diagnostics?",
         "competitors": ["VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B"],
     },
     "AFI4": {
