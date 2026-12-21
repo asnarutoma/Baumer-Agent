@@ -91,6 +91,13 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
   .relationship-line { color:#526170; font-size:11px; margin:10px 0 0; padding:9px 11px; background:#F3F7FB; border-left:3px solid var(--baumer-blue-mid); border-radius:6px; }
   .spec-detail { margin-top:4px; font-size:10px; color:var(--muted); }
   .spec-detail summary { cursor:pointer; color:var(--baumer-blue); font-weight:600; }
+  .full-specs-section { padding:0; overflow:hidden; }
+  .full-specs-summary { cursor:pointer; list-style:none; color:var(--baumer-blue); font-size:18px; font-weight:600; padding:20px 22px; }
+  .full-specs-summary::-webkit-details-marker { display:none; }
+  .full-specs-summary::after { content:"+"; float:right; color:var(--baumer-blue); font-size:21px; line-height:1; }
+  .full-specs-section[open] .full-specs-summary::after { content:"−"; }
+  .full-specs-section[open] .section-intro { margin:0 22px 12px; }
+  .full-specs-section[open] .table-scroll { margin:0 22px 20px; }
 .footer { text-align:center; color:#82909D; font-size:10px; padding:20px 0 0; }
 .footer .baumer-name { color:var(--baumer-blue); font-weight:700; }
 @media (max-width:700px) {
@@ -389,13 +396,13 @@ def generate_html(product_a: dict, product_b: dict) -> str:
             f'{_spec_source_link(product_b, name) if b_value is not None else ""}</td></tr>'
         )
     full_specs_section = (
-        '<section class="specs-section full-specs-section">'
-        '<h3>Full recorded specification reference</h3>'
+        '<details class="specs-section full-specs-section">'
+        '<summary class="full-specs-summary">Full recorded specification reference</summary>'
         '<p class="section-intro">All specifications currently recorded for both selected product entries. '
         'A dash means that value is not recorded for that product; it does not mean zero or not applicable.</p>'
         '<div class="table-scroll"><table class="comparison-table"><thead><tr>'
         f'<th>Specification</th><th>{escape(product_a["name"])}</th><th>{escape(product_b["name"])}</th>'
-        f'</tr></thead><tbody>{"".join(full_spec_rows)}</tbody></table></div></section>'
+        f'</tr></thead><tbody>{"".join(full_spec_rows)}</tbody></table></div></details>'
     )
 
     notes = []
