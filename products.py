@@ -283,7 +283,7 @@ BAUMER_PRODUCTS = {
             "Communication interface": "IO-Link 1.1 on supported variants",
             "Output / signal": "4–20 mA; 0–10 V; PNP/NPN/push-pull switching options across PF20S family",
         },
-        "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/flow-measurement/c/42368",
+        "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/flow-measurement/flow-measurement/flow-sensor-for-hygienic-applications-/pf20h/p/36424",
         "source_label": "Baumer — Flow measurement portfolio",
         "evidence_status": "Baumer portfolio page checked",
         "article_number_status": "Family entry; exact configured article required",
