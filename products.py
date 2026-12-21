@@ -618,6 +618,7 @@ COMPETITOR_PRODUCTS = {
             "The exact LMT104 order designation in the current UK datasheet is LMDCE-A12E-QSKG-2/US; it has a 153 mm probe and G 1/2 sealing-cone process connection.",
             "Two parameterisable PNP/NPN outputs support switching and IO-Link; IO-Link revision 1.1 and SIO mode are specified.",
             "The sensor is factory-set for hydrous media; ifm states that media settings can be adjusted via IO-Link.",
+            "The LMT family also includes LMT100 (11 mm), LMT102 (38 mm), LMT105 (253 mm), LMT110 (11 mm; oil-based media/powders), LMT121 (11 mm; high-sugar/high-salt media), LMT202 (28 mm; G 3/4) and LMT302 (38 mm; G 1).",
         ],
         "specs": {
             "Measuring principle": "Capacitive high-frequency capacitance spectrum profiling",
@@ -641,6 +642,7 @@ COMPETITOR_PRODUCTS = {
             "Dimensions": "Ø30 mm housing; 255 mm overall length",
             "Approvals": "UL; EHEDG, 3-A and FDA apply to specified LMT variants; verify ordered variant",
             "Factory setting": "Hydrous media",
+            "LMT family variants": "LMT100 11 mm; LMT102 38 mm; LMT104 153 mm; LMT105 253 mm; LMT110 11 mm oil/powder preset; LMT121 11 mm high-sugar/high-salt preset; LMT202 28 mm G 3/4; LMT302 38 mm G 1",
         },
         "source_url": "https://www.ifm.com/gb/en/product/LMT104",
         "source_label": "ifm GB — LMT104 product page and linked LMT104-02 datasheet",
