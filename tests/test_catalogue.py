@@ -67,6 +67,15 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("3–100 cm/s", si["Liquid greatest sensitivity"])
         self.assertIn("200–800 cm/s", si["Gas greatest sensitivity"])
 
+    def test_si5000_comparison_shows_manufacturer_source_links(self):
+        baumer = find_baumer_product("PF20")
+        ifm = find_competitor_product("IFM SI5000")
+        html = generate_html(baumer, ifm)
+        self.assertIn('href="https://www.ifm.com/gb/en/product/SI5000"', html)
+        self.assertIn('class="spec-source"', html)
+        self.assertIn("3–300 cm/s", html)
+        self.assertIn("200–3000 cm/s", html)
+
     def test_flow_velocity_labels_align_for_si5000_comparison(self):
         from battlecard import _comparison_specs
         baumer = find_baumer_product("PF20")
