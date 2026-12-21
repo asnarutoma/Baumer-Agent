@@ -23,20 +23,13 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 19 Baumer product-family entries and 19 competitor entries. All 38 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The current catalogue contains **23 Baumer product-family entries** and **48 competitor product/model references** (71 entries in total). The live application reads the counts directly from the catalogue; `products.py` is the source of truth for the full list and mappings.
 
-The Baumer catalogue contains source-linked entries covering:
+The Baumer catalogue covers level sensing (including LBFS-2, LBFI, LFFS, PL20, PL20H, PLP70, PLP70S and RR30), flow (PF20, PF20S, PFT23, PF75H and PF75S), pressure (PBMN, PBMH, PFMN and PP56H), temperature (TE2 and TCR6), liquid analysis (PAD20, PAC50S and AFI4), and force sensing (DLM20).
 
-- **Level:** CleverLevel LBFS-2, LBFI, LFFS, PL20 and PL20H; CombiLevel PLP70 and PLP70S
-- **Flow:** FlexFlow PF20, PF20S and PFT23
-- **Temperature:** CombiTemp TE2 family (with clearly labelled example-article data)
-- **Pressure:** PBMN flush-membrane family, PP56H family, CombiPress PBMH and PFMN
-- **Liquid analysis:** PAD20H/S bubble-detector family; CombiLyz AFI4 and PAC50S conductivity sensors
-- **Force:** DLM20 force-sensor family
+Competitor references focus on established manufacturers commonly encountered in UK process automation, including Endress+Hauser, ifm, VEGA, WIKA, Siemens, ABB, KROHNE, Yokogawa, SICK and HBM. The catalogue includes both close technical comparisons and functional/application alternatives; a mapping is not a blanket claim of equivalence.
 
-Baumer records are product-family entries only. Where exact-article data is useful, it is shown explicitly as an example variant and must not be assumed to apply to every order code.
-
-The competitor catalogue contains 19 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, FTL33 and FTL50H, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21, VEGABAR 38 and VEGABAR 28; ifm LMT104 (LMT series), LMH610, LMC502, SI5000 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
+Baumer records remain product-family entries. Where exact-article data is useful, it is labelled explicitly as an example variant and must not be assumed to apply to every order code.
 
 ## Local command-line setup
 
@@ -54,15 +47,15 @@ Generated HTML files are saved to `output/`.
 
 - Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
 - Exact article data is labelled as exact-article data; family data is labelled as family-level data.
-- Competitor specifications are included only where a manufacturer source has been recorded. Where practical, individual displayed specifications carry their own manufacturer-source link; the product-level source list remains the evidence index.
+- Competitor specifications are included only where a manufacturer source has been recorded. Where a field-specific manufacturer source exists, the value is labelled “field source”; otherwise the link is clearly labelled “product source” and must not be mistaken for a citation supporting that exact field.
 - Battlecards prioritise a concise side-by-side table of shared, genuinely comparable parameters. They do not dump every catalogue field into the customer-facing comparison; consult the linked manufacturer sources for detailed configuration limits and one-sided specifications.
-- Every displayed technical value links to the recorded manufacturer product page or field-specific source. Where the source link is product-level rather than field-specific, the source record must still be checked before treating the figure as verified. Do not use a source link as a substitute for checking that the page actually supports the value.
+- Every displayed technical value identifies the available source level. A product-page link is an evidence starting point, not proof that the specific value is stated on that page. Treat a value as verified only after checking the relevant manufacturer documentation.
 - Missing data is not silently converted into a dash or a claim that the manufacturer does not publish it. Distinguish "not captured in our database" from "not stated in the reviewed manufacturer documentation"; only use the latter after checking the relevant datasheet/product page.
 - For flow devices, distinguish flow velocity from volumetric flow and a sensor setting range from a calibrated flowmeter range.
 - The current competitor audit priority is every mapped competitor against PF20/PF20S, LBFS-2 and PP56H. Treat each candidate as unverified until its current manufacturer page or datasheet has been checked. Do not infer equivalence from the product category alone.
 - A manufacturer-published range, setting range, sensitivity range, repeatability, switch-point accuracy and measurement accuracy are separate parameters. Keep their original definitions and test conditions; do not merge them into a generic “accuracy” or “measuring range” row.
 - Product-family entries are the catalogue units. Article numbers may appear only as clearly labelled examples where they are necessary to explain a variant-specific value; they must not become separate Baumer selector entries.
-- Candidate competitor models are not automatically treated as technically equivalent. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
+- Candidate competitor models are not automatically treated as technically equivalent. Pair-specific relationship labels distinguish same-principle comparisons, functional alternatives and different measurement architectures. Unclassified mappings remain explicitly unclassified until reviewed. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
 - Do not quote a product configuration from a family-level entry. Confirm the complete article number and current manufacturer documentation first.
 
 ## Tests
@@ -85,6 +78,6 @@ For each new Baumer or competitor entry, add:
 - manufacturer source URL and source label;
 - evidence status;
 - only specifications supported by that source;
-- application notes that distinguish facts from sales hypotheses.
+- application notes that distinguish facts from sales hypotheses;\n- pair-specific relationship classifications where the comparison has been reviewed;\n- field-specific manufacturer source URLs where an individual specification has been checked.
 
 Do not add generic placeholder families, guessed article numbers, competitor weaknesses without evidence, or unsupported claims. Where a comparison is not yet researched, leave the competitor mapping empty.
