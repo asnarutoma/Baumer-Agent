@@ -182,20 +182,6 @@ BAUMER_PRODUCTS = {
         "specs": {"Principle": "Strain gauge", "Ranges": "Up to 50 kN", "Output": "Via amplifier"},
         "competitors": ["HBM", "Interface", "Flintec"],
     },
-    "PA418": {
-        "name": "PA418 Process Display", "family": "Force",
-        "part": "PA418-...", "image": "",
-        "points": ["Display for strain sensors", "Switchable between sensors", "Amplifier integrated", "Compact"],
-        "specs": {"Type": "Display/amplifier", "Inputs": "Strain gauge", "Display": "LCD with switching"},
-        "competitors": ["HBM", "Interface"],
-    },
-    "PA410": {
-        "name": "PA410 Amplifier", "family": "Force",
-        "part": "PA410-...", "image": "",
-        "points": ["Amplifier for strain gauges", "Analog output", "DIN rail mounting", "Easy configuration"],
-        "specs": {"Type": "Amplifier", "Input": "Strain gauge", "Output": "4-20 mA, 0-10V"},
-        "competitors": ["HBM", "Interface"],
-    },
     # === ENCODERS ===
     "EIL580P": {
         "name": "EIL580P Encoder", "family": "Encoder",
@@ -203,13 +189,6 @@ BAUMER_PRODUCTS = {
         "points": ["Incremental encoder", "Programmable", "Industrial applications", "SSI, incremental outputs"],
         "specs": {"Type": "Incremental/absolute", "Outputs": "TTL, HTL, SSI", "Programming": "FlexProgrammer"},
         "competitors": ["IFM", "Sick Encoder", "Turck", "Balluff"],
-    },
-    "BHF": {
-        "name": "BHF Hollow Shaft Encoder", "family": "Encoder",
-        "part": "BHF-...", "image": "",
-        "points": ["Hollow shaft design", "Incremental or absolute", "Robust industrial housing"],
-        "specs": {"Type": "Hollow shaft", "Outputs": "Incremental, absolute"},
-        "competitors": ["Sick Encoder", "Turck", "Balluff", "IFM"],
     },
     # === PROXIMITY: Inductive ===
     "Inductive": {
