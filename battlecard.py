@@ -210,15 +210,18 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
 
 
 
-def _canonical_spec_label(product: dict, label: str) -> str:
-    """Align synonymous manufacturer labels without merging technically different metrics."""
+def _canonical_spec_label(product: dict, label: str, value: str = "") -> str:
+    """Align genuine specification-title synonyms while keeping distinct metrics apart."""
     key = "".join(ch for ch in label.casefold() if ch.isalnum())
     family = product.get("family", "").casefold()
+    value_text = str(value).casefold()
 
     aliases = {
-        # Only align labels that describe the same technical parameter.
+        # Process conditions.
         "processtemperature": "Process temperature",
         "processtemperatureenvelope": "Process temperature",
+        "familyprocesstemperature": "Process temperature",
+        "maximumprocesstemperature": "Process temperature",
         "mediumtemperature": "Process temperature",
         "maximummediumtemperature": "Process temperature",
         "processpressure": "Process pressure",
@@ -228,28 +231,57 @@ def _canonical_spec_label(product: dict, label: str) -> str:
         "processconnections": "Process connection",
         "processconnectionoptions": "Process connection",
         "connectionvariants": "Process connection",
+        # Materials and hygienic finish.
         "wettedmaterial": "Wetted materials",
         "wettedmaterials": "Wetted materials",
+        "wettedmaterialseals": "Wetted materials",
+        "wettedmaterialorseals": "Wetted materials",
         "wettedpartsmaterial": "Wetted materials",
         "materialswettedparts": "Wetted materials",
         "surfaceroughness": "Wetted surface finish",
+        "wettedsurfaceroughness": "Wetted surface finish",
         "wettedsurfacefinish": "Wetted surface finish",
+        # Electrical, communication and output descriptions.
+        "communication": "Communication interface",
         "communicationinterface": "Communication interface",
+        "digitalcommunication": "Communication interface",
         "iolink": "Communication interface",
-        "responsetime": "Response time",
+        "output": "Output / signal",
+        "outputs": "Output / signal",
         "outputsignal": "Output / signal",
         "outputtype": "Output / signal",
+        "outputoptions": "Output / signal",
+        "outputvariants": "Output / signal",
         "currentoutput": "Output / signal",
+        # Timing and general operating data.
+        "responsetime": "Response time",
+        "stepresponse": "Response time",
+        "stepresponsetime": "Response time",
+        "stepresponsetimet90": "Response time",
+        "supplyvoltage": "Supply voltage",
+        "powersupply": "Supply voltage",
+        "operatingvoltage": "Supply voltage",
+        "voltagesupplyrange": "Supply voltage",
+        "poweruptime": "Power-up time",
+        "powerondelay": "Power-up time",
+        "ambienttemperature": "Ambient temperature",
+        "operatingambienttemperature": "Ambient temperature",
+        "ambientoperatingtemperature": "Ambient temperature",
+        "minimummediumdensity": "Minimum medium density",
+        "nominaldiameters": "Nominal diameter",
         "accuracy": "Accuracy",
         "maximummeasuringerror": "Maximum measuring error",
         "maxmeasuringerror": "Maximum measuring error",
         "standarderrorofmeasurement": "Standard error of measurement",
-        "ambienttemperature": "Ambient temperature",
-        "minimummediumdensity": "Minimum medium density",
     }
+
+    if key == "temperaturerange" and "temperature" in family:
+        return "Process temperature"
     if key in aliases:
         return aliases[key]
-    if key == "measuringrange" or key == "pressurerange" or key == "pressuremeasuringrange":
+    if key in {"protection", "protectionrating"} and value_text.strip().startswith("ip"):
+        return "Ingress protection"
+    if key in {"measuringrange", "pressurerange", "pressuremeasuringrange"}:
         if "pressure" in family:
             return "Pressure measuring range"
         if "flow" in family:
@@ -257,17 +289,25 @@ def _canonical_spec_label(product: dict, label: str) -> str:
         if "force" in family:
             return "Force measuring range"
         if "temperature" in family:
-            return "Temperature range"
+            return "Process temperature"
         if "level" in family:
             return "Level measuring range"
     if key in {"flowmeasuringrange", "measuringrangeflow", "liquidsettingrange"}:
-        return "Flow velocity range (liquids)"
+        if any(unit in value_text for unit in ("cm/s", "m/s")):
+            return "Flow velocity range (liquids)"
+        return "Flow rate range"
     if key == "liquidgreatestsensitivity":
         return "Liquid greatest sensitivity range"
     if key == "gassettingrange":
         return "Flow velocity range (gases)"
     if key == "gasgreatestsensitivity":
         return "Gas greatest sensitivity range"
+    if key in {"sensor", "sensorelement", "sensorelements"} and "temperature" in family:
+        return "Sensor element"
+    if key in {"accuracyclass", "pt100accuracyclass", "pt100accuracyclasses"} and "temperature" in family:
+        return "Sensor accuracy class"
+    if key == "nominalsizes" and "flow" in family and "dn" in value_text:
+        return "Nominal diameter"
     return label
 
 
@@ -301,7 +341,7 @@ def _comparison_specs(product: dict) -> dict:
     """Return comparison-ready specs, combining only true label synonyms."""
     result = {}
     for label, value in product.get("specs", {}).items():
-        canonical = _canonical_spec_label(product, label)
+        canonical = _canonical_spec_label(product, label, str(value))
         if canonical in result and value not in result[canonical]:
             result[canonical] += "; " + str(value)
         else:
