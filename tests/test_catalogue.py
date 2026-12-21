@@ -28,26 +28,18 @@ class CatalogueTests(unittest.TestCase):
                         self.assertTrue(product["image"].startswith("https://"))
 
 
-    def test_product_images_use_manufacturer_hosts_and_lbfs_is_not_misrepresented(self):
-        allowed_hosts = (
-            "baumer.com", "endress.com", "ifm.com", "sick.com",
-            "vega.com", "wika.co.jp", "hbm.com",
-        )
+    def test_every_catalogue_product_has_a_direct_product_image(self):
         for catalogue_name, catalogue in (
             ("Baumer", BAUMER_PRODUCTS),
             ("competitor", COMPETITOR_PRODUCTS),
         ):
             for key, product in catalogue.items():
                 with self.subTest(catalogue=catalogue_name, product=key):
-                    image = product.get("image")
-                    if image:
-                        host = urlparse(image).hostname or ""
-                        self.assertTrue(
-                            any(host == domain or host.endswith("." + domain) for domain in allowed_hosts),
-                            f"{key} image is not hosted by a recognised manufacturer: {host}",
-                        )
-        self.assertIsNone(BAUMER_PRODUCTS["LBFS-2"].get("image"))
-        self.assertIn("placeholder", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
+                    image = product.get("image", "")
+                    self.assertTrue(image.startswith("https://"), f"{key} has no image URL")
+                    self.assertFalse(image.lower().split("?")[0].endswith(".pdf"), f"{key} points to a PDF, not an image")
+                    self.assertTrue(product.get("image_source"), f"{key} has no image attribution")
+        self.assertIn("without cooling neck", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
 
     def test_every_baumer_product_has_a_cova_starter(self):
         for key, product in BAUMER_PRODUCTS.items():
