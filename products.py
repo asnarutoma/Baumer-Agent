@@ -1273,7 +1273,7 @@ BAUMER_PRODUCTS = {
             {"label": "Baumer PF75H remote, one-electrical-connection datasheet (2025-01-10)", "url": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf"}
         ],
         "source_label": "Baumer GB — CombiFlow PF75H family page and 2025-12-02 datasheet",
-        "evidence_status": "Official Baumer PF75H family page and current 2025-12-02 datasheet checked; remote temperature capability and display/output options are configuration-dependent",
+        "evidence_status": "Official Baumer PF75H family page and current 2025-12-02 datasheet checked; the displayed values describe the documented configuration, with remote temperature capability and display/output options configuration-dependent",
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter version, display and outputs before confirming final performance",
         "cova_starter": "For a hygienic liquid line where you need volumetric flow without a moving part or an obstruction in the bore, could the PF75H’s electromagnetic measurement and DN3–DN100 hygienic portfolio suit the pipework?",
         "competitors": ["Endress+Hauser Promag H 500"],
