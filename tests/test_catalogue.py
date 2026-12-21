@@ -61,10 +61,10 @@ class CatalogueTests(unittest.TestCase):
 
     def test_ifm_si5000_flow_velocity_ranges_are_present(self):
         si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
-        self.assertIn("3...300 cm/s", si["Liquid setting range"])
-        self.assertIn("200...3000 cm/s", si["Gas setting range"])
-        self.assertIn("3...100 cm/s", si["Liquid greatest sensitivity"])
-        self.assertIn("200...800 cm/s", si["Gas greatest sensitivity"])
+        self.assertIn("3–300 cm/s", si["Liquid setting range"])
+        self.assertIn("200–3000 cm/s", si["Gas setting range"])
+        self.assertIn("3–100 cm/s", si["Liquid greatest sensitivity"])
+        self.assertIn("200–800 cm/s", si["Gas greatest sensitivity"])
 
     def test_ambiguous_partial_baumer_lookup_is_rejected(self):
         self.assertIsNone(find_baumer_product("LBF"))
