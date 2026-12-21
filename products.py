@@ -73,7 +73,7 @@ BAUMER_PRODUCTS = {
         },
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need one point-level sensor to cope with changing or difficult media, would the LBFS-2’s frequency-sweep detection and broad media response be worth testing on your process?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
+        "competitors": ["VEGA VEGAPOINT 24", "ifm LMC502", "ifm LMT104", "E+H Liquiphant FTL33"],
         "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfs-01111.0.png",
         "image_source": "Distributor product photograph of Baumer LBFS-2; standard compact probe without cooling neck.",
     },
@@ -111,7 +111,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Source article: LBFI-21.010.G07020.1.4000.0",
         "cova_starter": "Where product changes or build-up make fixed switching points unreliable, could the LBFI’s adaptive trigger help maintain dependable level detection without repeated manual adjustment?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
+        "competitors": ["ifm LMH610", "VEGA VEGASWING 63", "Endress+Hauser Liquiphant FTL51B"],
         "image": "https://media.rs-online.com/image/upload/bo_1.5px_solid_white%2Cb_auto%2Cc_pad%2Cdpr_2%2Cf_auto%2Ch_399%2Cq_auto%2Cw_710/c_pad%2Ch_399%2Cw_710/Y0334764-01?pgw=1",
         "image_source": "Kempston Controls hosted Baumer LBFI datasheet; product image is embedded in the document (PDF page 1).",
     },
@@ -228,7 +228,39 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you struggle to measure continuous level in foaming, pasty or adhering conductive products, could potentiometric measurement at conductivities above 5 µS/cm give you a more stable level signal?",
-        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"],
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"],
+    },
+    "RR30": {
+        "name": "Baumer RR30 radar distance sensor",
+        "family": "Radar distance / non-contact level measurement",
+        "part": "RR30 family — select exact range, output and housing variant",
+        "image": "https://media.baumer.com/mamfile_308465_720Wx540H_retina.png",
+        "image_source": "Official Baumer radar sensor family product image.",
+        "summary": "122–123 GHz FMCW radar distance sensor that can be used for non-contact level measurement in suitable closed-container applications.",
+        "points": [
+            "Baumer identifies the RR30 as a radar distance sensor and specifically describes the DAF0 variant as suitable for level measurement in closed containers.",
+            "The RR30 family includes different measurement ranges: DAF0 0.2–6 m, DAJ2 0.3–12 m and DAO0 0.5–60 m; these are variant-specific, not one universal range.",
+            "The RR30 is free-space radar with no probe in the medium. It is not the same measurement architecture as SICK LFP Inox guided-wave radar (TDR), which sends pulses along a contacting rod probe.",
+            "Use the RR30 as a possible non-contact alternative only where the vessel geometry, surface, mounting position, range and process conditions are suitable; it is not a direct drop-in replacement for hygienic guided-wave level measurement."
+        ],
+        "specs": {
+            "Measuring principle": "122–123 GHz FMCW free-space radar",
+            "Measurement type": "Non-contact distance measurement; level measurement in suitable closed containers",
+            "Family scanning ranges": "DAF0: 0.2–6 m; DAJ2: 0.3–12 m; DAO0: 0.5–60 m (variant-specific)",
+            "Repeat accuracy": "DAF0: 2 mm; DAJ2 / DAO0: 1 mm (variant-specific)",
+            "Response time": "Typically <40 ms; DAO0 <80 ms (variant-specific)",
+            "Output / communication": "IO-Link; push-pull or 4–20 mA plus push-pull depending on variant",
+            "Carrier frequency": "122–123 GHz",
+            "Operating temperature": "−40…+65 °C",
+            "Protection": "IP68/IP69K & proTect+",
+            "Housing": "Stainless steel 1.4404 (V4A) on cited GGPI variants"
+        },
+        "source_url": "https://www.baumer.com/int/en/product-overview/distance-measurement/radar-sensors/radar-sensors-with-io-link/rr30-dao0-ggpi-9vf/p/42888",
+        "source_label": "Baumer — RR30 radar distance sensor product pages and RR30 family datasheets",
+        "evidence_status": "Official Baumer RR30 product pages and datasheets checked; ranges and outputs explicitly labelled by variant",
+        "article_number_status": "Family entry; exact RR30 variant must be selected for range and output requirements",
+        "cova_starter": "If you need non-contact level measurement in a closed container, could a 122 GHz RR30 radar sensor provide a distance-based level signal without putting a probe into the product?",
+        "competitors": ["SICK LFP Inox"]
     },
     "PF20": {
         "name": "FlexFlow PF20",
@@ -922,7 +954,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family datasheet checked; variant-specific output details labelled",
         "article_number_status": "Family entry; exact rod length, housing and outputs to be configured",
         "cova_starter": "If you need continuous level measurement in a short tank containing low-conductivity or adhering homogeneous media, could the PLP70S’s potentiometric principle and defined empty registration improve measurement reliability?",
-        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"]
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"]
     },
 
 }
@@ -1017,7 +1049,7 @@ COMPETITOR_PRODUCTS = {
             "IO-Link provides parameterisation and an additional temperature process value on supported variants.",
         ],
         "specs": {
-            "Measuring principle": "Capacitive",
+            "Measuring principle": "Impedance spectroscopy",
             "Application": "Point-level detection in liquids, viscous media and bulk materials",
             "Insertion length": "14 mm (LMH family)",
             "Measuring tip": "Ceramic",
@@ -1474,7 +1506,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.sick.com/gb/en/products/process-sensors/level-sensors/lfp-inox/c/g172951",
         "source_label": "SICK GB — LFP Inox",
         "evidence_status": "Manufacturer product page checked",
-        "comparison_note": "Alternative technology for continuous hygienic level measurement and point-level functions. Not a direct replacement for a compact CleverLevel switch; compare probe geometry, tank height, media, pressure and hygiene requirements.",
+        "comparison_note": "SICK LFP Inox is guided-wave radar (TDR): electromagnetic pulses travel along a rod probe in contact with the process. It is not a same-principle match for Baumer RR30, which is 122–123 GHz free-space FMCW radar with no probe in the medium. RR30 may be considered only where non-contact measurement is acceptable and vessel geometry, surface, mounting, range and ambient/process conditions suit; it does not replicate LFP Inox’s hygienic CIP/SIP and high process-temperature capability."
     },
     "VEGA VEGAPULS C 21": {
         "name": "VEGA VEGAPULS C 21 radar level sensor",
@@ -2410,6 +2442,35 @@ COMPETITOR_PRODUCTS.update({
         "source_label": "VEGA UK — VEGASWING 63 manufacturer product page",
         "evidence_status": "Official VEGA UK product page and technical specification table checked",
         "comparison_note": "Useful functional competitor for CleverLevel point-level applications involving liquid detection, long extension lengths or elevated process temperatures. It uses a vibrating fork and requires liquid-density suitability; it is not a direct alternative for all CleverLevel media, especially pastes, sticky products or solids."
+    },
+    "VEGA VEGAPOINT 24": {
+        "name": "VEGA VEGAPOINT 24 capacitive-conductive point-level switch",
+        "manufacturer": "VEGA",
+        "image": "https://img.directindustry.com/images_di/photo-mg/14882-16839606.jpg",
+        "image_source": "DirectIndustry product photograph of VEGA VEGAPOINT 24.",
+        "family": "Compact capacitive-conductive point-level switch for adhesive media",
+        "points": [
+            "VEGA describes VEGAPOINT 24 for highly adhesive and pasty media, with intelligent evaluation intended to distinguish actual coverage from product build-up.",
+            "The sensor is front-flush and supports IO-Link and transistor outputs; VEGA lists a dielectric constant threshold above 1.5.",
+            "It is a particularly relevant functional comparison for LBFS-2 in sticky or adhesive liquid applications, but uses a combined capacitive/conductive principle rather than Baumer frequency sweep and is not a blanket match for all LBFS media, especially dry solids."
+        ],
+        "specs": {
+            "Measuring principle": "Combined capacitive and conductive",
+            "Application": "Point-level detection of highly adhesive / pasty media; front-flush installation",
+            "Dielectric constant": "DK >1.5",
+            "Process temperature": "−40…+115 °C",
+            "Process pressure": "−1…+64 bar (UK product page)",
+            "Wetted materials": "316L stainless steel; PEEK",
+            "Process connections": "G½; hygienic clamp options from 1 in (configuration-dependent)",
+            "Output": "NPN/PNP transistor; IO-Link variants",
+            "Protection": "IP66/IP67; IP69",
+            "Adjustment / indication": "Bluetooth adjustment; 360° status display",
+            "Approvals": "3-A; FDA; EC 1935/2004; ATEX options (variant-dependent)"
+        },
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
+        "source_label": "VEGA UK — VEGAPOINT 24 product page and specification sheet",
+        "evidence_status": "Official VEGA UK product page and manufacturer specification sheet checked",
+        "comparison_note": "Best current VEGA candidate for LBFS-2 where the process involves sticky or adhesive liquids and a compact flush-mounted point switch. It is not a same-principle replacement: VEGAPOINT 24 combines capacitive and conductive sensing, while LBFS-2 uses CleverLevel frequency sweep. The VEGAPOINT 24 is rated to 115 °C, below the LBFS-2 family maximum, and its published application focus is adhesive/pasty media rather than the full LBFS range including dry solids."
     },
     "Endress+Hauser Micropilot FMR20B": {
         "name": "Endress+Hauser Micropilot FMR20B",
