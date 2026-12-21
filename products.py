@@ -138,20 +138,6 @@ BAUMER_PRODUCTS = {
         "specs": {"Type": "Head-mounted", "Communication": "IO-Link, 4-20 mA", "Input": "RTD, TC"},
         "competitors": ["IFM TN", "WIKA TR21", "E+H iTHerm"],
     },
-    "PT500": {
-        "name": "PT500 Temperature Sensor", "family": "Temperature",
-        "part": "PT500-...", "image": "",
-        "points": ["RTD sensor", "Hygienic connections", "With/without transmitter", "Fast response"],
-        "specs": {"Sensor": "RTD (Pt100)", "Connection": "Hygienic", "Output": "Resistance, 4-20 mA opt"},
-        "competitors": ["IFM TN", "WIKA TR21", "E+H iTHerm"],
-    },
-    "PT600": {
-        "name": "PT600 Temperature Transmitter", "family": "Temperature",
-        "part": "PT600-...", "image": "",
-        "points": ["Field-mounted transmitter", "IO-Link capable", "Programmable", "Hygienic design"],
-        "specs": {"Type": "Field transmitter", "Communication": "IO-Link, 4-20 mA", "Input": "RTD, TC"},
-        "competitors": ["IFM TN", "WIKA TR21", "E+H iTHerm"],
-    },
     # === FLOW ===
     "Calorimetric Flow": {
         "name": "Calorimetric Flow Switch", "family": "Flow",
@@ -225,34 +211,6 @@ BAUMER_PRODUCTS = {
         "specs": {"Type": "Hollow shaft", "Outputs": "Incremental, absolute"},
         "competitors": ["Sick Encoder", "Turck", "Balluff", "IFM"],
     },
-    "BHG": {
-        "name": "BHG Hollow Shaft Encoder", "family": "Encoder",
-        "part": "BHG-...", "image": "",
-        "points": ["Hollow shaft encoder", "Incremental or absolute", "Large bore options", "Robust housing"],
-        "specs": {"Type": "Hollow shaft", "Outputs": "Incremental, absolute", "Bore": "Up to 38 mm"},
-        "competitors": ["Sick Encoder", "Turck", "Balluff"],
-    },
-    "EAM580": {
-        "name": "EAM580 Absolute Encoder", "family": "Encoder",
-        "part": "EAM580-...", "image": "",
-        "points": ["Singleturn/multiturn absolute", "SSI, PROFIBUS, PROFINET", "Programmable", "Industrial grade"],
-        "specs": {"Type": "Absolute", "Interfaces": "SSI, PROFIBUS, PROFINET", "Programming": "FlexProgrammer"},
-        "competitors": ["Sick Encoder", "Turck", "Balluff", "IFM"],
-    },
-    "EAM600": {
-        "name": "EAM600 Encoder", "family": "Encoder",
-        "part": "EAM600-...", "image": "",
-        "points": ["Absolute encoder", "Ethernet/IP, EtherCAT", "Functional safety options", "Programmable"],
-        "specs": {"Type": "Absolute", "Interfaces": "Ethernet/IP, EtherCAT", "Safety": "SIL options"},
-        "competitors": ["Sick Encoder", "Turck", "Balluff"],
-    },
-    "Sendix": {
-        "name": "Sendix Encoder", "family": "Encoder",
-        "part": "5000...", "image": "",
-        "points": ["Incremental and absolute", "Hollow and solid shaft", "ATEX options", "Wide temperature range"],
-        "specs": {"Type": "Incremental/absolute", "Shaft": "Hollow, solid", "Certification": "ATEX option"},
-        "competitors": ["Sick Encoder", "Turck", "Balluff"],
-    },
     # === PROXIMITY: Inductive ===
     "Inductive": {
         "name": "Inductive Proximity Sensor", "family": "Proximity",
@@ -260,20 +218,6 @@ BAUMER_PRODUCTS = {
         "points": ["Non-contact object detection", "IP67 rated", "M5 to M30 threaded", "IO-Link optional"],
         "specs": {"Type": "Inductive", "Sensing": "1–20 mm", "Output": "PNP/NPN, IO-Link opt"},
         "competitors": ["IFM", "Pepperl+Fuchs", "Turck", "Omron"],
-    },
-    "IM Series": {
-        "name": "IM Inductive Sensor", "family": "Proximity",
-        "part": "IM...", "image": "",
-        "points": ["Extended sensing distance", "Flush and non-flush", "IP67 rated", "IO-Link option"],
-        "specs": {"Type": "Inductive", "Sensing": "Up to 40 mm", "Protection": "IP67", "Output": "PNP/NPN, IO-Link"},
-        "competitors": ["IFM", "Pepperl+Fuchs", "Turck"],
-    },
-    "IG Series": {
-        "name": "IG Inductive Sensor", "family": "Proximity",
-        "part": "IG...", "image": "",
-        "points": ["Standard inductive sensor", "M5 to M30 threaded", "Namur option for Ex", "Compact housing"],
-        "specs": {"Type": "Inductive", "Sizes": "M5–M30", "Output": "PNP/NPN, Namur"},
-        "competitors": ["IFM", "Sick Encoder", "Pepperl+Fuchs", "Omron"],
     },
     # === PROXIMITY: Photoelectric ===
     "Photoelectric": {
@@ -283,35 +227,7 @@ BAUMER_PRODUCTS = {
         "specs": {"Type": "Photoelectric", "Ranges": "Up to several metres", "Output": "PNP/NPN, IO-Link opt"},
         "competitors": ["IFM", "Pepperl+Fuchs", "Banner"],
     },
-    "O300": {
-        "name": "O300 Photoelectric Sensor", "family": "Proximity",
-        "part": "O300-...", "image": "",
-        "points": ["Compact photoelectric", "Through-beam, retro, diffuse", "Visible red light", "IO-Link option"],
-        "specs": {"Type": "Photoelectric", "Modes": "Through-beam, retro, diffuse", "Output": "PNP/NPN, IO-Link"},
-        "competitors": ["IFM", "Sick Encoder", "Banner", "Pepperl+Fuchs"],
-    },
-    "O500": {
-        "name": "O500 Photoelectric Sensor", "family": "Proximity",
-        "part": "O500-...", "image": "",
-        "points": ["Photoelectric with display", "Background suppression", "IO-Link", "Hygienic versions"],
-        "specs": {"Type": "Photoelectric", "Features": "Display, background suppression", "Output": "IO-Link"},
-        "competitors": ["IFM", "Sick Encoder", "Banner"],
-    },
-    "O1000": {
-        "name": "O1000 Photoelectric Sensor", "family": "Proximity",
-        "part": "O1000-...", "image": "",
-        "points": ["High-performance photoelectric", "Long range", "Polarisation filter", "IO-Link"],
-        "specs": {"Type": "Photoelectric", "Range": "Up to 10 m", "Output": "IO-Link"},
-        "competitors": ["Sick Encoder", "Banner", "Pepperl+Fuchs"],
-    },
     # === PROXIMITY: Ultrasonic ===
-    "U300": {
-        "name": "U300 Ultrasonic Sensor", "family": "Proximity",
-        "part": "U300-...", "image": "",
-        "points": ["Ultrasonic proximity", "Liquids and solids", "Non-contact", "IO-Link option"],
-        "specs": {"Type": "Ultrasonic", "Target": "Liquids, solids", "Output": "Analog, IO-Link"},
-        "competitors": ["IFM", "Pepperl+Fuchs", "Turck"],
-    },
     # === VISION ===
     "VeriSens": {
         "name": "VeriSens Vision Sensor", "family": "Vision",
@@ -321,28 +237,7 @@ BAUMER_PRODUCTS = {
         "competitors": ["Keyence", "Cognex", "Sick Encoder", "IFM"],
     },
     # === DISTANCE ===
-    "ODM": {
-        "name": "ODM Distance Sensor", "family": "Distance",
-        "part": "ODM...", "image": "",
-        "points": ["Laser distance measurement", "Non-contact", "High accuracy", "Analog and digital outputs"],
-        "specs": {"Principle": "Laser triangulation", "Accuracy": "±1 mm", "Output": "Analog, digital"},
-        "competitors": ["Sick Encoder", "Pepperl+Fuchs", "Keyence"],
-    },
-    "ODW": {
-        "name": "ODW Laser Distance Sensor", "family": "Distance",
-        "part": "ODW...", "image": "",
-        "points": ["Laser time-of-flight", "Long range up to 250 m", "Non-contact", "Fast measurement"],
-        "specs": {"Principle": "Laser TOF", "Range": "Up to 250 m", "Output": "RS-422, analog"},
-        "competitors": ["Sick Encoder", "Hokuyo", "Keyence"],
-    },
     # === VIBRATION ===
-    "VIB01": {
-        "name": "VIB01 Vibration Sensor", "family": "Vibration",
-        "part": "VIB01-...", "image": "",
-        "points": ["Vibration monitoring", "Machinery condition", "IO-Link capable", "Compact mounting"],
-        "specs": {"Principle": "MEMS accelerometer", "Output": "IO-Link, analog", "Application": "Condition monitoring"},
-        "competitors": ["IFM", "Sick Encoder", "Pepperl+Fuchs"],
-    },
     # === POSITION ===
     "Magnetic Position": {
         "name": "Magnetic Position Sensor", "family": "Position",

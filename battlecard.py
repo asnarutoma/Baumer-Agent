@@ -299,10 +299,10 @@ def list_products() -> None:
         if data["family"] != current_family:
             current_family = data["family"]
             print(f"\n  {current_family.upper()}")
-        competitors = ", ".join(data.get("competitors", []))
+        comp_list = data.get("competitors", [])
         print(f"    {key:20s} → {data['name']}")
-        if competitors:
-            print(f"    {'':20s}   vs: {competitors[0]}" + (f" (+{len(competitors)-1} more)" if len(competitors) > 1 else ""))
+        if comp_list:
+            print(f"    {'':20s}   vs: {comp_list[0]}" + (f" (+{len(comp_list)-1} more)" if len(comp_list) > 1 else ""))
     print(f"\n  Total: {len(BAUMER_PRODUCTS)} Baumer products")
     print(f"  Competitors: {len(COMPETITOR_PRODUCTS)} products")
 
