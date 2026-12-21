@@ -164,7 +164,7 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
     image_html = (
         f'<img src="{escape(product["image"], quote=True)}" alt="{escape(product["name"])}" class="product-image">'
         if product.get("image")
-        else '<div class="product-image-placeholder">Image unavailable</div>'
+        else '<div class="product-image-placeholder">Manufacturer image not yet verified</div>'
     )
     part = product.get("part", product.get("manufacturer", ""))
     source_links = []
