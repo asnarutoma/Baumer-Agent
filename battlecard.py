@@ -15,19 +15,13 @@ from html import escape
 
 from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
 
-TALKING_POINTS = [
-    "Baumer's frequency sweep technology handles viscous media that defeats standard capacitive sensors",
-    "Higher temperature capability — up to 150°C vs 100°C for standard competitors",
-    "Broader hygienic certifications including FDA and cULus",
-    "Wider range of process connections including hygienic variants",
-]
-
 DISCOVERY_QUESTIONS = [
-    "What exactly is the media? (viscosity, stickiness, temperature)",
-    "Is the current sensor giving false readings?",
-    "Do you need IO-Link or is 4-20 mA/PNP sufficient?",
-    "Any specific hygienic certifications required? (3-A, EHEDG, FDA)",
-    "What process connection size? (G1/2, G3/4, tri-clamp?)",
+    "What are you measuring, and what does the process need the instrument to do?",
+    "What media, operating temperature and pressure will it see?",
+    "What measuring range, accuracy and response time are actually required?",
+    "Which process connection, wetted materials and approvals are mandatory?",
+    "What output, communication protocol and supply voltage are available?",
+    "What is the incumbent model, and what is driving the review or replacement?",
 ]
 
 CSS = """
@@ -167,6 +161,15 @@ CSS = """
         .discovery h3 { color: var(--baumer-blue); font-size: 18px; margin-bottom: 15px; }
         .discovery ol { padding-left: 20px; }
         .discovery li { padding: 8px 0; }
+        .data-warning {
+            background: #fff4d6;
+            border: 1px solid #e5c46b;
+            color: #5f4a12;
+            border-radius: 6px;
+            padding: 14px 18px;
+            margin-top: 18px;
+            font-size: 13px;
+        }
         .footer {
             text-align: center;
             padding: 20px;
@@ -174,27 +177,63 @@ CSS = """
             font-size: 12px;
         }
         .footer .baumer-name { color: var(--baumer-blue); font-weight: 600; }
+        @media (max-width: 760px) {
+            .products { grid-template-columns: 1fr; }
+            .container { padding: 10px; }
+            .product-card, .specs-section, .talking-points, .discovery { padding: 16px; }
+            table { font-size: 13px; }
+            th, td { padding: 8px; }
+        }
 """
 
 
+def _normalise(value: str) -> str:
+    """Normalise a search term without making assumptions about product identity."""
+    return "".join(character for character in value.casefold() if character.isalnum())
+
+
+def _find_unique(query: str, database: dict, baumer: bool = False) -> dict | None:
+    """Prefer exact matches; accept a partial match only when it is unambiguous."""
+    needle = _normalise(query.strip())
+    if not needle:
+        return None
+
+    exact = []
+    partial = []
+    for key, data in database.items():
+        searchable = [key, data.get("name", ""), data.get("part", "")]
+        normalised = [_normalise(value) for value in searchable if value]
+        if needle in normalised:
+            exact.append((key, data))
+        elif any(needle in value or value in needle for value in normalised if value):
+            partial.append((key, data))
+
+    matches = exact if exact else partial
+    if len(matches) != 1:
+        return None
+    key, data = matches[0]
+    return {**data, "key": key} if baumer else data
+
+
 def find_baumer_product(query: str) -> dict | None:
-    query_lower = query.lower()
-    for key, data in BAUMER_PRODUCTS.items():
-        if key.lower() in query_lower or query_lower in key.lower():
-            return {**data, "key": key}
-        if data["name"].lower() in query_lower:
-            return {**data, "key": key}
-    return None
+    return _find_unique(query, BAUMER_PRODUCTS, baumer=True)
 
 
 def find_competitor_product(query: str) -> dict | None:
-    query_lower = query.lower()
-    for key, data in COMPETITOR_PRODUCTS.items():
-        if key.lower() in query_lower or query_lower in key.lower():
-            return data
-        if data["name"].lower() in query_lower:
-            return data
-    return None
+    return _find_unique(query, COMPETITOR_PRODUCTS)
+
+
+def matching_names(query: str, database: dict) -> list[str]:
+    """Return candidate names for a helpful ambiguity message."""
+    needle = _normalise(query.strip())
+    if not needle:
+        return []
+    matches = []
+    for key, data in database.items():
+        values = [_normalise(key), _normalise(data.get("name", ""))]
+        if any(needle in value or value in needle for value in values if value):
+            matches.append(data.get("name", key))
+    return matches
 
 
 def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str:
@@ -226,8 +265,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     ))
     spec_rows = ""
     for spec_name in all_spec_names:
-        val_a = escape(product_a["specs"].get(spec_name, "—"))
-        val_b = escape(product_b["specs"].get(spec_name, "—"))
+        val_a = escape(str(product_a["specs"].get(spec_name, "Not listed in database")))
+        val_b = escape(str(product_b["specs"].get(spec_name, "Not listed in database")))
         spec_rows += f"""                <tr>
                     <td>{escape(spec_name)}</td>
                     <td class="baumer-col">{val_a}</td>
@@ -235,7 +274,16 @@ def generate_html(product_a: dict, product_b: dict) -> str:
                 </tr>
 """
 
-    talking_html = "".join(f"                <li>{escape(p)}</li>\n" for p in TALKING_POINTS)
+    baumer_notes = product_a.get("points", [])
+    competitor_notes = product_b.get("points", [])
+    talking_items = []
+    if baumer_notes:
+        talking_items.extend(f"Baumer database note: {p}" for p in baumer_notes)
+    if competitor_notes:
+        talking_items.extend(f"Competitor database note: {p}" for p in competitor_notes)
+    talking_html = "".join(f"                <li>{escape(p)}</li>\n" for p in talking_items)
+    if not talking_html:
+        talking_html = "                <li>No product notes are recorded. Use the discovery questions to establish the comparison.</li>\n"
     discovery_html = "".join(f"                <li>{escape(q)}</li>\n" for q in DISCOVERY_QUESTIONS)
     card_a = render_product_card(product_a, is_baumer=True, family=product_a.get("family", ""))
     card_b = render_product_card(product_b, is_baumer=False)
@@ -256,6 +304,13 @@ def generate_html(product_a: dict, product_b: dict) -> str:
             <span class="baumer-tag">Baumer UK &amp; Ireland</span>
         </div>
         
+        <div class="data-warning">
+            <strong>Evidence check:</strong> This comparison is generated from a manually maintained draft database.
+            Specifications and product notes have not been independently verified here. “Not listed in database”
+            means no value was supplied; it does not mean the product lacks that capability. Confirm exact article
+            numbers, configuration and current datasheets before making a customer claim.
+        </div>
+
         <div class="products">
 {card_a}
 {card_b}
@@ -273,7 +328,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         </div>
         
         <div class="talking-points">
-            <h3>Key Talking Points</h3>
+            <h3>Database Notes — Verify Before Use</h3>
             <ul>
 {talking_html}            </ul>
         </div>
@@ -317,26 +372,35 @@ def main() -> None:
     product_a = find_baumer_product(query_a)
 
     if not product_a:
-        print(f"Baumer product not found: {query_a}")
-        print("Run with --list to see available products.")
+        candidates = matching_names(query_a, BAUMER_PRODUCTS)
+        print(f"Baumer product not found or ambiguous: {query_a}")
+        if candidates:
+            print("Possible matches: " + ", ".join(candidates))
+        print("Use an exact product key/name from --list.")
         sys.exit(1)
 
     if len(sys.argv) >= 3:
-        query_b = sys.argv[2]
+        query_b = " ".join(sys.argv[2:])
         product_b = find_competitor_product(query_b)
         if not product_b:
-            print(f"Competitor product not found: {query_b}")
+            candidates = matching_names(query_b, COMPETITOR_PRODUCTS)
+            print(f"Competitor not found or ambiguous: {query_b}")
+            if candidates:
+                print("Possible matches: " + ", ".join(candidates))
+            print("Use an exact competitor key/name from --list.")
             sys.exit(1)
     else:
         comp_keys = product_a.get("competitors", [])
-        if not comp_keys:
-            print(f"No competitors mapped for {product_a['name']}.")
-            sys.exit(1)
-        product_b = COMPETITOR_PRODUCTS.get(comp_keys[0])
-        if not product_b:
-            print(f"Competitor '{comp_keys[0]}' not found in database.")
-            sys.exit(1)
-        print(f"Auto-suggested: {product_b['name']}")
+        available = [COMPETITOR_PRODUCTS[key] for key in comp_keys if key in COMPETITOR_PRODUCTS]
+        if len(available) == 1:
+            product_b = available[0]
+            print(f"Suggested comparison: {product_b['name']}")
+        else:
+            print(f"Choose a competitor for {product_a['name']} rather than using an arbitrary default:")
+            for candidate in available:
+                print(f"  - {candidate['name']}")
+            print(f'Run: python battlecard.py "{product_a["key"]}" "competitor name"')
+            sys.exit(2)
 
     name_a = product_a["name"].replace(" ", "_").replace("/", "_")
     name_b = product_b["name"].replace(" ", "_").replace("/", "_")
