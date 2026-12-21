@@ -156,6 +156,14 @@ for baumer_key, product in BAUMER_PRODUCTS.items():
         if competitor_key in COMPETITOR_PRODUCTS:
             baumer_by_competitor.setdefault(competitor_key, []).append(baumer_key)
 
+def set_baumer_default_for_competitor() -> None:
+    """When the competitor changes, reset Baumer to its mapped default."""
+    competitor_key = st.session_state.get("competitor_first_competitor")
+    mapped = baumer_by_competitor.get(competitor_key, [])
+    if mapped:
+        st.session_state["competitor_first_baumer"] = mapped[0]
+
+
 left_select, right_select = st.columns(2, gap="large")
 if competitor_first:
     with left_select:
@@ -164,29 +172,23 @@ if competitor_first:
             options=list(COMPETITOR_PRODUCTS),
             format_func=lambda key: competitor_labels[key],
             key="competitor_first_competitor",
+            on_change=set_baumer_default_for_competitor,
         )
 
     automatically_mapped_baumer = baumer_by_competitor.get(selected_competitor, [])
-    if automatically_mapped_baumer:
-        selected_baumer = automatically_mapped_baumer[0]
-        with right_select:
-            st.selectbox(
-                "BAUMER EQUIVALENT — AUTOMATICALLY SELECTED",
-                options=[selected_baumer],
-                format_func=lambda key: baumer_labels[key],
-                disabled=True,
-                key="competitor_first_baumer_display",
-            )
-        is_mapped = True
-    else:
-        with right_select:
-            selected_baumer = st.selectbox(
-                "BAUMER PRODUCT — NO MAPPED EQUIVALENT",
-                options=baumer_keys,
-                format_func=lambda key: baumer_labels[key],
-                key="competitor_first_baumer_manual",
-            )
-        is_mapped = False
+    default_baumer = automatically_mapped_baumer[0] if automatically_mapped_baumer else baumer_keys[0]
+    if "competitor_first_baumer" not in st.session_state:
+        st.session_state["competitor_first_baumer"] = default_baumer
+    elif st.session_state["competitor_first_baumer"] not in baumer_keys:
+        st.session_state["competitor_first_baumer"] = default_baumer
+
+    with right_select:
+        selected_baumer = st.selectbox(
+            "BAUMER EQUIVALENT — CHANGE IF NEEDED",
+            options=baumer_keys,
+            format_func=lambda key: baumer_labels[key],
+            key="competitor_first_baumer",
+        )
 else:
     with left_select:
         selected_baumer = st.selectbox(
@@ -203,15 +205,22 @@ else:
     other_keys = [key for key in COMPETITOR_PRODUCTS if key not in baumer_mapping]
     competitor_keys = baumer_mapping + other_keys
 
+    if "baumer_first_competitor" not in st.session_state or st.session_state["baumer_first_competitor"] not in competitor_keys:
+        st.session_state["baumer_first_competitor"] = baumer_mapping[0] if baumer_mapping else competitor_keys[0]
+
     with right_select:
         selected_competitor = st.selectbox(
-            "COMPETITOR PRODUCT",
+            "COMPETITOR PRODUCT — CHANGE IF NEEDED",
             options=competitor_keys,
             format_func=lambda key: competitor_labels[key]
             + ("  ·  mapped" if key in baumer_mapping else "  ·  catalogue"),
             key="baumer_first_competitor",
         )
-    is_mapped = selected_competitor in baumer_mapping
+
+is_mapped = selected_competitor in [
+    key for key in BAUMER_PRODUCTS[selected_baumer].get("competitors", [])
+    if key in COMPETITOR_PRODUCTS
+]
 
 baumer_product = {**BAUMER_PRODUCTS[selected_baumer], "key": selected_baumer}
 competitor_product = COMPETITOR_PRODUCTS[selected_competitor]
