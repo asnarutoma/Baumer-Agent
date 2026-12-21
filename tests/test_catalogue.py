@@ -97,7 +97,7 @@ class CatalogueTests(unittest.TestCase):
             "Yokogawa ADMAG AXG", "Endress+Hauser Promag W 400",
             "WIKA TR10-B", "Siemens SITRANS TS500", "ifm TA2502",
             "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63",
-            "Endress+Hauser Micropilot FMR20B", "Yokogawa ISC40",
+            "Endress+Hauser Micropilot FMR20B", "Yokogawa ISC40", "Endress+Hauser Cerabar PMP43",
         }
         self.assertEqual(len(expected), 20)
         self.assertTrue(expected.issubset(COMPETITOR_PRODUCTS))
@@ -108,7 +108,7 @@ class CatalogueTests(unittest.TestCase):
             self.assertTrue(COMPETITOR_PRODUCTS[key]["comparison_note"])
 
     def test_expanded_mappings_preserve_important_application_differences(self):
-        self.assertIn(BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertTrue(BAUMER_PRODUCTS["PFMN"]["competitors"])
         self.assertEqual(BAUMER_PRODUCTS["PFMN"]["competitors"][0])
         self.assertEqual("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"][0])
         self.assertNotIn("Endress+Hauser Cerabar PMP23", BAUMER_PRODUCTS["PFMN"]["competitors"])
