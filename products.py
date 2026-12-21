@@ -197,7 +197,7 @@ BAUMER_PRODUCTS = {
         "family": "Level",
         "part": "Family entry — select exact article number",
         "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "Official Baumer-hosted CombiLevel product image.",
         "summary": "Continuous potentiometric level measurement for conductive media, including foaming, pasty and adhering homogeneous media.",
         "points": [
             "Baumer specifies suitability for conductive media with conductivity above 5 µS/cm.",
@@ -1237,7 +1237,7 @@ COMPETITOR_PRODUCTS = {
         "name": "WIKA TR21-A miniature resistance thermometer",
         "manufacturer": "WIKA",
         "image": "https://www.wika.co.jp/upload/WIKA_Thumbnails/Product-Detail-Large/PIC_PR_TR21_A_de_de_29082.jpg.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "Official WIKA-hosted TR21-A product image.",
         "family": "Sanitary resistance thermometer",
         "points": [
             "WIKA describes TR21-A for sanitary applications including food, beverage, bio and pharmaceutical production.",
@@ -1267,7 +1267,7 @@ COMPETITOR_PRODUCTS = {
         "name": "HBK / HBM C9C force transducer",
         "manufacturer": "HBK (HBM)",
         "image": "https://www.hbm.com/fileadmin/mediapool/images/products/sensors/force/for-c9c-teaser.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "Official HBM-hosted C9C product image.",
         "family": "Force transducer",
         "points": [
             "HBM's C9C datasheet includes a 100 N nominal-force version.",
@@ -1362,7 +1362,7 @@ COMPETITOR_PRODUCTS = {
         "name": "ifm LMC502 point-level sensor",
         "manufacturer": "ifm",
         "image": "https://media.ifm.com/CIP/mediadelivery/rendition/fd8dfa03e79fdd4aab9547ea6a24f36a/-B1500-FJPG/LMC502",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "Official ifm-hosted LMC502 product image.",
         "family": "Impedance spectroscopy point-level sensor",
         "points": [
             "ifm describes the LMC502 for level control in tanks and containers, including liquid and viscous media and bulk materials.",
@@ -1411,7 +1411,7 @@ COMPETITOR_PRODUCTS = {
         "name": "SICK LFP Inox level sensor",
         "manufacturer": "SICK",
         "image": "https://cdn.sick.com/media/pim/7/17/417/IM0058417.png",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "Official SICK-hosted LFP Inox product image.",
         "family": "Guided-wave radar level sensor",
         "points": [
             "SICK describes LFP Inox for hygienic level measurement, with a rod probe that can be cut to length up to 4,000 mm.",
@@ -1634,7 +1634,7 @@ COMPETITOR_PRODUCTS = {
         "name": "Endress+Hauser Picomag electromagnetic flowmeter",
         "manufacturer": "Endress+Hauser",
         "image": "https://www.se.endress.com/__image/a/4396107/ar/16-9/w/800/t/jpg/b/ffffff/n/true/fn/Picomag%20%28DMA%29%20The%20economical%20flowmeter%20for%20process%20quality%20control%20and%20monitoring%20-%20PP01.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "Official Endress+Hauser-hosted Picomag product image.",
         "family": "Compact electromagnetic flowmeter",
         "points": [
             "Endress+Hauser describes Picomag as a compact electromagnetic flowmeter for conductive liquids in secondary circuits.",
