@@ -389,24 +389,50 @@ def generate_html(product_a: dict, product_b: dict) -> str:
 
     # A short, stable set of sales-relevant parameters. Only genuinely shared
     # parameters are aligned; different measurement concepts remain separate.
-    priority = [
-        "Measuring principle",
-        "Measuring range",
-        "Flow measuring range",
-        "Flow velocity range (liquids)",
-        "Process temperature",
-        "Process pressure",
-        "Wetted materials",
-        "Wetted surface finish",
-        "Process connection",
-        "Output / signal",
-        "Communication interface",
-        "Accuracy",
-        "Maximum measuring error",
-        "Response time",
-        "Ingress protection",
-        "Minimum medium density",
-    ]
+    family = str(product_a.get("family", "")).casefold()
+    if "flow" in family:
+        priority = [
+            "Measuring principle", "Flow rate range", "Flow velocity range (liquids)",
+            "Flow velocity range (gases)", "Maximum flow velocity", "Process temperature",
+            "Process pressure", "Maximum measuring error", "Accuracy", "Repeatability",
+            "Process connection", "Wetted materials", "Output / signal",
+            "Communication interface", "Ingress protection",
+        ]
+    elif "pressure" in family:
+        priority = [
+            "Measuring principle", "Pressure measuring range", "Process pressure",
+            "Maximum measuring error", "Accuracy", "Process temperature",
+            "Process connection", "Wetted materials", "Output / signal",
+            "Communication interface", "Response time", "Ingress protection",
+        ]
+    elif "temperature" in family:
+        priority = [
+            "Process temperature", "Sensor element", "Sensor accuracy class",
+            "Response time", "Process pressure", "Process connection",
+            "Wetted materials", "Output / signal", "Communication interface",
+            "Ambient temperature", "Ingress protection",
+        ]
+    elif "force" in family:
+        priority = [
+            "Force measuring range", "Measuring principle", "Accuracy",
+            "Maximum measuring error", "Sensitivity", "Repeatability",
+            "Process connection", "Output / signal", "Ingress protection",
+        ]
+    elif "liquid analysis" in family or "conductivity" in family:
+        priority = [
+            "Measuring principle", "Conductivity measuring range",
+            "Minimum measurable conductivity", "Maximum measuring span",
+            "Process temperature", "Process pressure", "Maximum measuring error",
+            "Accuracy", "Response time", "Wetted materials", "Process connection",
+            "Output / signal", "Communication interface", "Ingress protection",
+        ]
+    else:
+        priority = [
+            "Measuring principle", "Level measuring range", "Process temperature",
+            "Process pressure", "Response time", "Wetted materials",
+            "Wetted surface finish", "Process connection", "Output / signal",
+            "Communication interface", "Accuracy", "Ingress protection",
+        ]
     shared = [name for name in priority if name in specs_a and name in specs_b]
     # Add any further exact shared fields after the headline set, capped to avoid
     # turning a battlecard into a datasheet dump.
