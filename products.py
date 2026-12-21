@@ -161,7 +161,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "On a high-temperature vessel or pipe where standard point-level sensors cannot tolerate the process, could the LFFS’s family rating up to 200 °C provide a suitable level-detection option?",
-        "competitors": ["ifm LMH610", "VEGA VEGASWING 63", "Endress+Hauser Liquiphant FTL51B", "E+H Liquiphant FTL50H"],
+        "competitors": ["Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63", "ifm LMH610", "E+H Liquiphant FTL50H"],
         "image": "https://ifdesign.com/ifservice/47369/107884/00000000-0000-0000-0000-000000000000/02_LFFS_5788-1-DCH.jpg",
     },
     "PL20": {
@@ -256,7 +256,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer RR30 product pages and datasheets checked; ranges and outputs explicitly labelled by variant",
         "article_number_status": "Family entry; exact RR30 variant must be selected for range and output requirements",
         "cova_starter": "If a vessel needs level monitoring without a wetted probe, could the RR30’s 122–123 GHz free-space FMCW radar measure the product surface from above, provided the vessel geometry and mounting position are suitable?",
-        "competitors": ["SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"]
+        "competitors": ["VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B", "SICK LFP Inox"]
     },
     "PF20": {
         "name": "FlexFlow PF20",
@@ -411,7 +411,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Example article: TE2-1.3.7020.0050.0",
         "cova_starter": "Where a hygienic temperature point has limited installation space, could the TE2’s configurable insertion length and choice of direct Pt100 or integrated 4–20 mA transmitter make it easier to match the sensor to your control system?",
-        "competitors": ["ifm TA2502", "WIKA TR21-A", "Endress+Hauser iTHERM TM311"],
+        "competitors": ["Endress+Hauser iTHERM TM311", "WIKA TR21-A", "ifm TA2502"],
         "image": "https://gtsgauges.com.au/cdn/shop/products/baumer-te2-temperature-transmitter.jpg",
     },
     "PBMH": {
