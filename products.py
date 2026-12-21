@@ -552,7 +552,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official Baumer article page checked",
         "article_number_status": "Exact article number",
         "competitors": []
-    },,
+    },
     "LBFS-2.01112.0": {
         "name": "CleverLevel LBFS-2.01112.0",
         "family": "Level",
