@@ -1,0 +1,46 @@
+import unittest
+
+from battlecard import find_baumer_product, find_competitor_product, generate_html
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
+
+
+class CatalogueTests(unittest.TestCase):
+    def test_baumer_records_have_required_fields_and_sources(self):
+        required = {"name", "family", "part", "points", "specs", "source_url", "evidence_status"}
+        self.assertGreaterEqual(len(BAUMER_PRODUCTS), 10)
+        for key, product in BAUMER_PRODUCTS.items():
+            with self.subTest(product=key):
+                self.assertTrue(required.issubset(product))
+                self.assertTrue(product["source_url"].startswith("https://"))
+                self.assertIsInstance(product["specs"], dict)
+                self.assertIsInstance(product["points"], list)
+
+    def test_competitor_mappings_resolve(self):
+        for key, product in BAUMER_PRODUCTS.items():
+            with self.subTest(product=key):
+                for competitor in product.get("competitors", []):
+                    self.assertIn(competitor, COMPETITOR_PRODUCTS)
+
+    def test_exact_baumer_lookup(self):
+        self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
+        self.assertEqual(find_baumer_product("DLM20-BU.101.CP3.M4")["key"], "DLM20-BU.101.CP3.M4")
+
+    def test_ambiguous_partial_baumer_lookup_is_rejected(self):
+        self.assertIsNone(find_baumer_product("LBF"))
+
+    def test_competitor_lookup(self):
+        self.assertEqual(find_competitor_product("VEGAPOINT 21")["name"], "VEGA VEGAPOINT 21")
+
+    def test_generated_battlecard_shows_sources_and_unknown_values(self):
+        baumer = find_baumer_product("LBFS-2")
+        competitor = find_competitor_product("VEGAPOINT 21")
+        html = generate_html(baumer, competitor)
+        self.assertIn(baumer["source_url"], html)
+        self.assertIn(competitor["source_url"], html)
+        self.assertIn("Not listed in database", html)
+        self.assertIn("Evidence check", html)
+        self.assertIn("comparison-note", html)
+
+
+if __name__ == "__main__":
+    unittest.main()
