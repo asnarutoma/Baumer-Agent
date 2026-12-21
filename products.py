@@ -1103,7 +1103,7 @@ COMPETITOR_PRODUCTS = {
             "Process connection": "https://www.ifm.com/gb/en/product/SI5000",
             "Protection": "https://www.ifm.com/gb/en/product/SI5000"
         },
-        "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy.";
+        "comparison_note": "Important distinction for PF20/PF20S: SI5000 publishes a liquid flow-velocity setting range of 3–300 cm/s (greatest sensitivity 3–100 cm/s) and a gas setting range of 200–3000 cm/s (greatest sensitivity 200–800 cm/s). It is a thermal flow monitor with one PNP switching output, not a continuous flow transmitter or volumetric flowmeter. PF20/PF20S flow-velocity measurement is a closer measured-variable comparison, but output capability and application function are not equivalent. Do not compare its switch-point accuracy/repeatability directly with flow-transmitter measurement accuracy."
     },
     "WIKA TR21-A": {
         "name": "WIKA TR21-A miniature resistance thermometer",
