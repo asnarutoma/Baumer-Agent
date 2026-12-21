@@ -2634,7 +2634,7 @@ COMPARISON_RELATIONSHIPS = {
     ("PBMN", "WIKA UPT-21"): "Strong flush-diaphragm pressure-transmitter match — verify exact range, hygienic connection, seal, temperature and output configuration.",
     ("PFT23", "Siemens SITRANS FM100"): "Functional alternative — both combine flow and temperature measurement with IO-Link, but FM100 is electromagnetic rather than thermal and has no published Glycol Smart Adaptation.",
     ("PAC50S", "Endress+Hauser Smartec CLD18"): "Closest integrated-system functional match — both use inductive conductivity measurement; CLD18 has a much higher minimum conductivity and lower standard process-temperature ceiling.",
-    ("PAC50S", "Endress+Hauser Indumax CLS54D"): "Same inductive conductivity principle and hygienic application fit, but CLS54D is a sensor requiring a compatible transmitter rather than an integrated compact unit."
+    ("PAC50S", "Endress+Hauser Indumax CLS54D"): "Same inductive conductivity principle and hygienic application fit, but CLS54D is a sensor requiring a compatible transmitter rather than an integrated compact unit.",
     ("PF75H", "Endress+Hauser Promag H 500"): "Same electromagnetic measuring principle — hygienic flowmeter comparison; verify configuration, range and approvals.",
     ("PF75S", "Endress+Hauser Promag W 300"): "Same electromagnetic measuring principle — industrial flowmeter comparison; verify configuration and range.",
     ("TCR6", "Endress+Hauser iTHERM TM131"): "Comparable industrial RTD assembly — verify sensor element, thermowell, connection and transmitter configuration.",
