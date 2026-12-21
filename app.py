@@ -8,7 +8,13 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 from battlecard import generate_html, get_comparison_relationship
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPETITOR_BAUMER_DEFAULTS
+import products
+
+# Keep the app compatible with cached/older catalogue revisions where the
+# optional reverse-match defaults dictionary may not yet exist.
+BAUMER_PRODUCTS = products.BAUMER_PRODUCTS
+COMPETITOR_PRODUCTS = products.COMPETITOR_PRODUCTS
+COMPETITOR_BAUMER_DEFAULTS = getattr(products, "COMPETITOR_BAUMER_DEFAULTS", {})
 
 
 st.set_page_config(
