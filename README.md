@@ -23,18 +23,18 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 22 Baumer entries and 19 competitor entries. All 41 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 18 Baumer product-family entries and 19 competitor entries. All 41 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
-- **Level:** CleverLevel LBFS-2 (plus exact LBFS-2.01112.0), LBFI, LFFS, PL20 and PL20H; CombiLevel PLP70 and PLP70S
-- **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
+- **Level:** CleverLevel LBFS-2, LBFI, LFFS, PL20 and PL20H; CombiLevel PLP70 and PLP70S
+- **Flow:** FlexFlow PF20, PF20S and PFT23
 - **Temperature:** CombiTemp TE2 example article
-- **Pressure:** PBMN flush-membrane exact article, PP56 exact article, CombiPress PBMH autoclavable and PFMN
-- **Liquid analysis:** exact PAD20H and PAD20S bubble-detector articles, plus CombiLyz AFI4 conductivity sensor
-- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
+- **Pressure:** PBMN flush-membrane family, PP56H family, CombiPress PBMH and PFMN
+- **Liquid analysis:** PAD20H/S bubble-detector family, plus CombiLyz AFI4 conductivity sensor
+- **Force:** DLM20 force-sensor family
 
-These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
+Baumer records are product-family entries only. Where exact-article data is useful, it is shown explicitly as an example variant and must not be assumed to apply to every order code.
 
 The competitor catalogue contains 19 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, FTL33 and FTL50H, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21, VEGABAR 38 and VEGABAR 28; ifm LMT104 (LMT series), LMH610, LMC502, SI5000 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
 
@@ -55,7 +55,7 @@ Generated HTML files are saved to `output/`.
 - Every Baumer catalogue entry includes a manufacturer source URL and an evidence status.
 - Exact article data is labelled as exact-article data; family data is labelled as family-level data.
 - Competitor specifications are included only where a manufacturer source has been recorded.
-- The main comparison aligns equivalent specification labels and shows directly comparable values. Additional manufacturer specifications retain useful one-sided data; an em dash means the cited source does not state a matching value, not that the product lacks the feature.
+- The main comparison aligns equivalent specification labels and shows directly comparable values. Additional manufacturer specifications retain useful one-sided data; an em dash means the cited source does not state a matching value, not that the product lacks the feature. For flow devices, distinguish flow velocity from volumetric flow and a sensor setting range from a calibrated flowmeter range.
 - Candidate competitor models are not automatically treated as technically equivalent. Application fit must be assessed using media, measuring principle, process conditions, connections, approvals, outputs and installation constraints.
 - Do not quote a product configuration from a family-level entry. Confirm the complete article number and current manufacturer documentation first.
 
