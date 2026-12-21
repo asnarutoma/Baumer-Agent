@@ -124,7 +124,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"])
         self.assertIn("KROHNE OPTIFLUX 4300", BAUMER_PRODUCTS["PF75S"]["competitors"])
         self.assertIn("Yokogawa ISC40", BAUMER_PRODUCTS["PAC50S"]["competitors"])
-        self.assertIn("touchscreen", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP43"]["comparison_note"].casefold())
+        self.assertIn("touch display", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP43"]["comparison_note"].casefold())
         self.assertIn("not a touchscreen", COMPETITOR_PRODUCTS["ifm PI2799"]["comparison_note"].casefold())
         self.assertIn("separate", COMPETITOR_PRODUCTS["Yokogawa ISC40"]["comparison_note"].casefold())
 
