@@ -369,15 +369,41 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     specs_a = _comparison_specs(product_a)
     specs_b = _comparison_specs(product_b)
     all_spec_names = list(dict.fromkeys(list(specs_a) + list(specs_b)))
+    shared_spec_names = [name for name in all_spec_names if name in specs_a and name in specs_b]
+    additional_spec_names = [name for name in all_spec_names if (name in specs_a) != (name in specs_b)]
     spec_rows = ""
-    for spec_name in all_spec_names:
-        val_a = escape(specs_a.get(spec_name, "Not specified in cited source"))
-        val_b = escape(specs_b.get(spec_name, "Not specified in cited source"))
+    for spec_name in shared_spec_names:
+        val_a = escape(specs_a[spec_name])
+        val_b = escape(specs_b[spec_name])
         spec_rows += f"""                <tr>
                     <td>{escape(spec_name)}</td>
                     <td class="baumer-col">{val_a}</td>
                     <td>{val_b}</td>
                 </tr>
+"""
+    additional_rows = ""
+    for spec_name in additional_spec_names:
+        val_a = escape(specs_a.get(spec_name, "—"))
+        val_b = escape(specs_b.get(spec_name, "—"))
+        additional_rows += f"""                <tr>
+                    <td>{escape(spec_name)}</td>
+                    <td class="baumer-col">{val_a}</td>
+                    <td>{val_b}</td>
+                </tr>
+"""
+    additional_section = ""
+    if additional_rows:
+        additional_section = f"""        <div class="specs-section">
+            <h3>Additional manufacturer specifications</h3>
+            <p class="evidence-status">These are useful product-specific details that do not have a directly comparable value on both sides. An em dash means the cited source does not state a matching value; it does not mean the product lacks the feature.</p>
+            <table>
+                <tr>
+                    <th>Specification</th>
+                    <th>{escape(product_a["name"])}</th>
+                    <th>{escape(product_b["name"])}</th>
+                </tr>
+{additional_rows}            </table>
+        </div>
 """
 
     baumer_notes = product_a.get("points", [])
@@ -413,7 +439,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         <div class="data-warning">
             <strong>Evidence check:</strong> Values shown as manufacturer-sourced are transcribed from the linked
             source for the named family or article. Family-level values may not apply to every configuration.
-            “Not specified in cited source” means the linked source does not state the value for that model or configuration; it does not mean the product lacks the feature. Competitor notes are limited to the linked model
+            The main table shows directly comparable values present in both cited sources; product-specific details are retained in the additional specifications table. Competitor notes are limited to the linked model
             and source. Confirm exact article numbers, configuration and approvals before making a customer claim.
         </div>
 
@@ -433,6 +459,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
 {spec_rows}            </table>
         </div>
         
+{additional_section}
         <div class="talking-points">
             <h3>Database Notes — Verify Before Use</h3>
             <ul>
