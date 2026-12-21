@@ -21,7 +21,7 @@ BAUMER_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "CleverLevel frequency sweep / frequency deviation",
-            "Process temperature envelope": "Up to 150 °C only on specified cooling-neck variants; standard connections have lower limits (see connection-specific limits below)",
+            "Process temperature": "−40 to +150 °C (family maximum)",
             "Process pressure envelope": "Up to 100 bar on specified process connections; hygienic G 1/2 A is limited to 10 bar (see connection-specific limits below)",
             "Switching outputs": "Output type is configuration-dependent; current LBFS-2 datasheet lists PNP, NPN or PWM variants (not two outputs)",
             "Wetted materials": "PEEK Natura; AISI 316L (1.4404); optional AISI 304 (1.4301) — as stated in LBFS-2 Next Generation datasheet",
