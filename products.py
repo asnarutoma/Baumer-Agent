@@ -59,7 +59,8 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LFFS",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "",
+        "image": "https://ifdesign.com/ifservice/47369/107884/00000000-0000-0000-0000-000000000000/02_LFFS_5788-1-DCH.jpg",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "summary": "CleverLevel point-level sensor variant for high-temperature applications.",
         "points": [
             "Baumer lists process temperatures up to 200 °C for the LFFS family.",
@@ -108,7 +109,8 @@ BAUMER_PRODUCTS = {
         "name": "CombiLevel PLP70",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "",
+        "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "summary": "Continuous potentiometric level measurement for conductive media, including foaming, pasty and adhering homogeneous media.",
         "points": [
             "Baumer specifies suitability for conductive media with conductivity above 5 µS/cm.",
@@ -425,7 +427,8 @@ BAUMER_PRODUCTS = {
         "name": "CombiLyz AFI4 conductivity sensor",
         "family": "Liquid analysis",
         "part": "AFI4 family — select exact configuration",
-        "image": "",
+        "image": "https://static.ticimax.cloud/cdn-cgi/image/width%3D-%2Cquality%3D85/59328/uploads/urunresimleri/buyuk/afi4-5830.4002.0200-baumer-iletkenlik--f79e-2.png",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "summary": "Inductive conductivity and concentration measurement for liquid process analysis.",
         "points": [
             "Baumer's AFI4 datasheet lists 14 selectable conductivity ranges, from a minimum measurable conductivity of 50 µS/cm to a maximum measuring span of 1000 mS/cm.",
@@ -514,7 +517,8 @@ COMPETITOR_PRODUCTS = {
     "IFM SI5000": {
         "name": "ifm SI5000 flow monitor",
         "manufacturer": "ifm",
-        "image": "",
+        "image": "https://media.automation24.com/Artikelbilder/Shop800px/100589_1.jpg",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "family": "Thermal flow monitor",
         "points": [
             "ifm lists SI5000 for monitoring liquids and gases in pipes.",
@@ -539,7 +543,8 @@ COMPETITOR_PRODUCTS = {
     "WIKA TR21-A": {
         "name": "WIKA TR21-A miniature resistance thermometer",
         "manufacturer": "WIKA",
-        "image": "",
+        "image": "https://www.wika.co.jp/upload/WIKA_Thumbnails/Product-Detail-Large/PIC_PR_TR21_A_de_de_29082.jpg.png",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "family": "Sanitary resistance thermometer",
         "points": [
             "WIKA describes TR21-A for sanitary applications including food, beverage, bio and pharmaceutical production.",
@@ -563,7 +568,8 @@ COMPETITOR_PRODUCTS = {
     "HBM C9C": {
         "name": "HBK / HBM C9C force transducer",
         "manufacturer": "HBK (HBM)",
-        "image": "",
+        "image": "https://www.hbm.com/fileadmin/mediapool/images/products/sensors/force/for-c9c-teaser.png",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "family": "Force transducer",
         "points": [
             "HBM's C9C datasheet includes a 100 N nominal-force version.",
@@ -626,7 +632,8 @@ COMPETITOR_PRODUCTS = {
     "ifm LMC502": {
         "name": "ifm LMC502 point-level sensor",
         "manufacturer": "ifm",
-        "image": "",
+        "image": "https://media.ifm.com/CIP/mediadelivery/rendition/fd8dfa03e79fdd4aab9547ea6a24f36a/-B1500-FJPG/LMC502",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "family": "Impedance spectroscopy point-level sensor",
         "points": [
             "ifm describes the LMC502 for level control in tanks and containers, including liquid and viscous media and bulk materials.",
@@ -811,7 +818,8 @@ COMPETITOR_PRODUCTS = {
     "ifm SM6001": {
         "name": "ifm SM6001 magnetic-inductive flow meter",
         "manufacturer": "ifm",
-        "image": "",
+        "image": "https://res.cloudinary.com/allied-electronics-automation/image/upload/b_rgb%3AFFFFFF%2Cc_pad%2Cdpr_2.0%2Cf_auto%2Ch_400%2Cq_auto%2Cw_400/c_pad%2Ch_400%2Cw_400/71479568.jpg?_i=AB&pgw=1",
+        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
         "family": "Magnetic-inductive flow meter",
         "points": [
             "ifm describes SM6001 as measuring flow, consumption and medium temperature.",
