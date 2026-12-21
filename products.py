@@ -776,7 +776,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiFlow PF75H",
         "family": "Flow",
         "part": "Product family — hygienic electromagnetic flowmeter; select DN, connection, liner and transmitter version",
-        "image_source": "Official Baumer PF75H/S product document; contains both family variants (PDF, not a direct product image).",
+        "image_source": "Manual image showing the Baumer PF75H and PF75S product variants together.",
         "summary": "Hygienic electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
         "points": [
             "Baumer specifies a hygienic design for media with conductivity of at least 5 µS/cm and nominal diameters DN3–DN100.",
@@ -806,14 +806,14 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter and output configuration",
         "cova_starter": "If you need accurate hygienic flow measurement without introducing a restriction into the pipe, could the PF75H’s electromagnetic principle and compact hygienic connections suit the process?",
         "competitors": ["Endress+Hauser Promag H 500"]
-        "image": "https://media.baumer.com/mamfile_2173477.pdf",
+        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PF75S": {
         "name": "CombiFlow PF75S",
         "family": "Flow",
         "part": "Product family — industrial electromagnetic flowmeter; select DN, liner, electrodes, connection and transmitter version",
-        "image_source": "Official Baumer PF75H/S product document; contains both family variants (PDF, not a direct product image).",
+        "image_source": "Manual image showing the Baumer PF75H and PF75S product variants together.",
         "summary": "Industrial electromagnetic flowmeter for volumetric flow and velocity measurement in conductive liquids.",
         "points": [
             "Baumer specifies a flow-velocity range of 0.1–10 m/s and a family volumetric range up to 4500 m³/h.",
@@ -842,7 +842,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
         "competitors": ["Endress+Hauser Promag W 300"]
-        "image": "https://media.baumer.com/mamfile_2173477.pdf",
+        "image": "https://s3.manualzz.com/store/data/055317187_1-081c8aed095efd77006481e7dd28d46e.png",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
     "PL20H": {
