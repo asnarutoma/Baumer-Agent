@@ -342,13 +342,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Check exact suffix on product page",
         "competitors": [],
     },
-}
-
-# Competitor records intentionally start empty. Add a competitor only after
-# its exact model, source URL and comparable technical data have been checked.
-# Do not infer equivalence from a manufacturer name or broad product category.
-
-    "PAD20": {
+"PAD20": {
         "name": "PAD20H/S bubble detector",
         "family": "Liquid analysis",
         "part": "Family variants: PAD20H (hygienic), PAD20S (industrial)",
@@ -457,6 +451,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; exact output and connection configuration required",
         "competitors": [],
     },
+}
 
 # Competitor records are model-specific and source-linked. These are candidate
 # comparison products for point-level discussions, not blanket equivalence claims.
