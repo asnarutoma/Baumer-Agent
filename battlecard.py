@@ -366,7 +366,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     discovery_html = "".join(f"<li>{escape(q)}</li>" for q in DISCOVERY_QUESTIONS)
     cova_starter = product_a.get("cova_starter", "")
     cova_html = (
-        f'<section class="discovery cova-starter"><h3>COVA conversation starter</h3>'
+        f'<section class="discovery cova-starter"><h3>COVA Conversation Starter</h3>'
         f'<p>{escape(cova_starter)}</p>'
         f'<p class="evidence-status">Draft prompt — tailor it to the customer’s application.</p></section>'
         if cova_starter else ""
