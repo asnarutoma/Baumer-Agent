@@ -322,7 +322,7 @@ class CatalogueTests(unittest.TestCase):
 
         tcr6 = BAUMER_PRODUCTS["TCR6"]["specs"]
         self.assertIn("−50 to +400 °C", tcr6["Process temperature"])
-        self.assertIn("+600 °C", tcr6["Temperature range"])
+        self.assertIn("+600 °C", tcr6["Process temperature"])
         self.assertIn("Ø4–10 mm", tcr6["Sensor tube diameters"])
 
     def test_full_spec_reference_displays_all_recorded_fields_for_selected_products(self):
