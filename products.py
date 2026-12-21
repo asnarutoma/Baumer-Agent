@@ -21,8 +21,8 @@ BAUMER_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "CleverLevel frequency sweep / frequency deviation",
-            "Process temperature": "Up to 150 °C (family-level published limit; check exact article)",
-            "Process pressure": "Up to 100 bar (family-level published limit; check exact article)",
+            "Process temperature envelope": "Up to 150 °C only on specified cooling-neck variants; standard connections have lower limits (see connection-specific limits below)",
+            "Process pressure envelope": "Up to 100 bar on specified process connections; hygienic G 1/2 A is limited to 10 bar (see connection-specific limits below)",
             "Switching outputs": "Output type is configuration-dependent; current LBFS-2 datasheet lists PNP, NPN or PWM variants (not two outputs)",
             "Wetted materials": "PEEK Natura; AISI 316L (1.4404); optional AISI 304 (1.4301) — as stated in LBFS-2 Next Generation datasheet",
             "Wetted surface finish": "Ra ≤ 0.8 µm",
@@ -33,6 +33,8 @@ BAUMER_PRODUCTS = {
             "Step response time (T90)": "0.1 s typical; 0.2 s maximum",
             "Damping": "0–60 s adjustable",
             "Mounting position": "Any; top, bottom or side",
+            "Connection-specific continuous process limits": "G 1/2 A BSC, G 3/4 A, G 1 A, 3/4-14 NPT: −40…+115 °C and −1…+100 bar; G 1/2 A hygienic: −40…+115 °C and −1…+10 bar; reverse-assembly G 1/2 A and M18 × 1: −40…+85 °C (M18 pressure not stated); DIN 3852-E NBR: 0…+100 °C and −1…+100 bar; DIN 3852-E FKM: 0…+115 °C and −1…+100 bar; DIN 3852-E EPDM: −40…+115 °C and −1…+100 bar; cooling-neck variants: up to +150 °C with pressure derating (−1…+50 bar below 150 °C; −1…+100 bar below 115 °C; hygienic cooling-neck connection −1…+10 bar). Exact code/connection must be checked against the datasheet.",
+
             "Output types": "PNP; NPN; PWM (variant-dependent)",
             "Switching logic": "High-active; low-active",
             "Maximum output current": "50 mA",
@@ -46,7 +48,10 @@ BAUMER_PRODUCTS = {
             "Factory hysteresis": "2.4 %",
             "Factory damping": "0 s",
         },
-        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/c/13561",
+        "source_url": "https://www.baumer.com/int/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-easy-media-detection/lbfs-2/p/47340",
+        "additional_sources": [
+            {"label": "Baumer LBFS-2 Next Generation datasheet (24.04.2025)", "url": "https://www.profess.cz/resource/1533196441924/pci/849/852/100521/files/baumer_lbfs-2-next-generation_en_20250424_ds.pdf"}
+        ],
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer LBFS-2 Next Generation datasheet dated 24.04.2025 checked; connection-dependent process limits retained as variant-specific",
         "spec_sources": {
