@@ -1,8 +1,25 @@
 # Baumer Product Battlecard Generator
 
-A local Python tool for creating source-linked HTML battlecards for Baumer UK & Ireland sales conversations.
+An evidence-led battlecard generator for Baumer UK & Ireland sales conversations. It can be used as a command-line tool or through a browser-based Streamlit interface.
 
-The project is deliberately evidence-led: Baumer family data, exact-article data and competitor data are distinguished; unknown values remain unknown; and the generator does not declare a winner.
+The project distinguishes Baumer family data, exact-article data and competitor data; unknown values remain unknown; and the generator does not declare a winner.
+
+## Online app (Streamlit Community Cloud)
+
+The repository includes a browser interface in `app.py`. To deploy it:
+
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) using the GitHub account that can access this repository.
+2. Choose **Create app** (or **New app**).
+3. Select repository `asnarutoma/Baumer-Agent`, branch `main`, and main file path `app.py`.
+4. In advanced settings, choose Python **3.12** if asked. The repository also includes `runtime.txt`.
+5. Deploy. Streamlit installs the packages listed in `requirements.txt` and builds the app.
+6. Open the app URL Streamlit provides. Save it as a browser bookmark.
+
+The app lets you select a Baumer product and competitor, inspect their evidence links, generate the comparison, preview it, and download the battlecard as HTML. Open the downloaded HTML in a browser and use **Ctrl+P** to print or save it as PDF.
+
+### Important company-data note
+
+The app is intended for the product catalogue and public manufacturer information in this repository. Do not enter or upload confidential customer information, unpublished pricing, personal data or other company-sensitive material. Check your employer's IT and information-security policy before deploying or using a third-party cloud service. A public Streamlit app URL may be accessible to people who have the link; do not assume the app is private.
 
 ## Current catalogue
 
@@ -12,30 +29,22 @@ The starter catalogue contains source-linked Baumer entries covering:
 - **Flow:** FlexFlow PF20 and PFT23; one exact PF20S article
 - **Temperature:** CombiTemp TE2 example article
 - **Pressure:** PBMN flush-membrane exact article, PP56 exact article, CombiPress PBMH autoclavable and PFMN
-- **Liquid analysis:** PAD20H/S bubble detector and CombiLyz AFI4 conductivity sensor\n- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
+- **Liquid analysis:** PAD20H/S bubble detector and CombiLyz AFI4 conductivity sensor
+- **Force:** DLM20-BU.101.CP3.M4 and DLM20-SO
 
 These records are not all at the same level of specificity. Each entry says whether it represents a family, an example configuration or an exact article. Family-level specifications must not be assumed to apply to every order code.
 
-The competitor catalogue now contains 14 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21 and VEGABAR 38; ifm SI5000, LMC502 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
+The competitor catalogue contains 14 source-linked model or product-family records: Endress+Hauser Liquiphant FTL31, Cerabar PMP23, Ceraphant PTP31B, iTHERM TM311 and Picomag; VEGA VEGAPOINT 21, VEGAPULS C 21 and VEGABAR 38; ifm SI5000, LMC502 and SM6001; SICK LFP Inox; WIKA TR21-A; and HBM C9C. These are candidates for application-specific comparison, not blanket equivalents. Several are deliberately marked as adjacent alternatives where the measuring principle or measured variable differs. Manufacturer portfolio articles are identified as such where a dedicated model page was not the source.
 
-## Setup
+## Local command-line setup
 
-Requires Python 3.12 or later. There are no third-party runtime dependencies.
+Requires Python 3.12 or later. The command-line generator has no third-party runtime dependencies.
 
 ```bash
 python battlecard.py --list
-```
-
-## Usage
-
-Generate a battlecard by specifying both products:
-
-```bash
 python battlecard.py "LBFS-2" "VEGAPOINT 21"
 python battlecard.py "LBFS-2" "E+H Liquiphant FTL31"
 ```
-
-The tool rejects ambiguous product matches. If a Baumer product has no sourced competitor candidates, it will tell you rather than invent a comparison.
 
 Generated HTML files are saved to `output/`.
 
