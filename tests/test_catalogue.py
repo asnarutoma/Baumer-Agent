@@ -48,7 +48,23 @@ class CatalogueTests(unittest.TestCase):
 
     def test_exact_baumer_lookup(self):
         self.assertEqual(find_baumer_product("LBFS-2")["key"], "LBFS-2")
-        self.assertEqual(find_baumer_product("DLM20-BU.101.CP3.M4")["key"], "DLM20-BU.101.CP3.M4")
+        self.assertEqual(find_baumer_product("DLM20")["key"], "DLM20")
+        self.assertEqual(find_baumer_product("PP56H")["key"], "PP56H")
+        self.assertEqual(find_baumer_product("PBMN")["key"], "PBMN")
+        self.assertEqual(find_baumer_product("PF20S")["key"], "PF20S")
+
+    def test_baumer_catalogue_contains_families_not_order_codes(self):
+        forbidden = ["LBFS-2.01112.0", "PF20S-11.010.T447.23.0.0000.0", "DLM20-BU.101.CP3.M4", "PBMN-24B19RA21448202000", "PP56H-2.BB81R.D214.812021.0010", "PAD20H-B01.33A030.213.0030", "PAD20S-B01.33G070.301.0000"]
+        for key in forbidden:
+            with self.subTest(key=key):
+                self.assertNotIn(key, BAUMER_PRODUCTS)
+
+    def test_ifm_si5000_flow_velocity_ranges_are_present(self):
+        si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
+        self.assertIn("3...300 cm/s", si["Liquid setting range"])
+        self.assertIn("200...3000 cm/s", si["Gas setting range"])
+        self.assertIn("3...100 cm/s", si["Liquid greatest sensitivity"])
+        self.assertIn("200...800 cm/s", si["Gas greatest sensitivity"])
 
     def test_ambiguous_partial_baumer_lookup_is_rejected(self):
         self.assertIsNone(find_baumer_product("LBF"))
