@@ -865,7 +865,7 @@ BAUMER_PRODUCTS = {
             "Process pressure": "PN16–PN40 (maximum pressure class depends on nominal diameter and process connection)",
             "Nominal diameter": "DN3–DN400",
             "Process connection": "DIN 228-1 male thread; NPT male thread; EN 1092-1; ASME B16.5 Class 150 (variant-dependent)",
-            "Wetted liner materials": "PTFE; PP; ebonite; Rilsan (available options depend on configuration)",
+            "Wetted liner materials": "PTFE; PP; ebonite; Abral (available options depend on configuration)",
             "Electrode material": "AISI 316L; Hastelloy C; titanium; tantalum (configuration-dependent)",
             "Damping": "0.2–1000 s"
         },
