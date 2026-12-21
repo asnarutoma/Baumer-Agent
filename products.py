@@ -293,7 +293,8 @@ BAUMER_PRODUCTS = {
         "name": "DLM20-BU.101.CP3.M4 force sensor",
         "family": "Force",
         "part": "DLM20-BU.101.CP3.M4",
-        "image": "",
+        "image": "https://media.baumer.com/mamfile_1640365_720Wx540H_retina.png",
+        "image_source": "Baumer DLM20-BU family image; pictured variant is DLM20-BU.500, representative of the button-style family (not the exact 100 N suffix)",
         "summary": "Button-style strain-gauge force sensor, 0–100 N, with compression force direction.",
         "points": [
             "Baumer specifies a 0–100 N measuring range for this exact article.",
