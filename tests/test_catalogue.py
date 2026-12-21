@@ -255,6 +255,22 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("FKM", html)
         self.assertIn("Baumer LBFS-2 Next Generation datasheet", html)
 
+    def test_configuration_dependent_specs_use_published_family_envelopes_where_available(self):
+        pf75s = BAUMER_PRODUCTS["PF75S"]["specs"]
+        self.assertIn("−20 to +100 °C", pf75s["Process temperature"])
+        self.assertIn("PN16–PN40", pf75s["Process pressure"])
+        self.assertEqual("DN3–DN400", pf75s["Nominal diameter"])
+        self.assertNotEqual("Configuration-dependent", pf75s["Process temperature"])
+
+        pbmh = BAUMER_PRODUCTS["PBMH"]["specs"]
+        self.assertIn("±0.04–0.1 % FSR", pbmh["Standard error of measurement"])
+        self.assertIn("±0.1–0.25 % FSR", pbmh["Maximum measuring error"])
+
+        tcr6 = BAUMER_PRODUCTS["TCR6"]["specs"]
+        self.assertIn("−50 to +400 °C", tcr6["Temperature range"])
+        self.assertIn("+600 °C", tcr6["Temperature range"])
+        self.assertIn("Ø4–10 mm", tcr6["Sensor tube diameters"])
+
     def test_full_spec_reference_displays_all_recorded_fields_for_selected_products(self):
         baumer = find_baumer_product("PF75H")
         competitor = find_competitor_product("Endress+Hauser Promag H 500")
