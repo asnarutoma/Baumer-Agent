@@ -1,4 +1,5 @@
 import unittest
+from urllib.parse import urlparse
 
 from battlecard import find_baumer_product, find_competitor_product, generate_html
 from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS
@@ -25,6 +26,28 @@ class CatalogueTests(unittest.TestCase):
                     self.assertTrue(product.get("image_source"))
                     if product.get("image"):
                         self.assertTrue(product["image"].startswith("https://"))
+
+
+    def test_product_images_use_manufacturer_hosts_and_lbfs_is_not_misrepresented(self):
+        allowed_hosts = (
+            "baumer.com", "endress.com", "ifm.com", "sick.com",
+            "vega.com", "wika.co.jp", "hbm.com",
+        )
+        for catalogue_name, catalogue in (
+            ("Baumer", BAUMER_PRODUCTS),
+            ("competitor", COMPETITOR_PRODUCTS),
+        ):
+            for key, product in catalogue.items():
+                with self.subTest(catalogue=catalogue_name, product=key):
+                    image = product.get("image")
+                    if image:
+                        host = urlparse(image).hostname or ""
+                        self.assertTrue(
+                            any(host == domain or host.endswith("." + domain) for domain in allowed_hosts),
+                            f"{key} image is not hosted by a recognised manufacturer: {host}",
+                        )
+        self.assertIsNone(BAUMER_PRODUCTS["LBFS-2"].get("image"))
+        self.assertIn("placeholder", BAUMER_PRODUCTS["LBFS-2"]["image_source"].casefold())
 
     def test_every_baumer_product_has_a_cova_starter(self):
         for key, product in BAUMER_PRODUCTS.items():
