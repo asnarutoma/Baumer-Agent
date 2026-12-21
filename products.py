@@ -73,7 +73,7 @@ BAUMER_PRODUCTS = {
         },
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need one point-level sensor to cope with changing or difficult media, would the LBFS-2’s frequency-sweep detection and broad media response be worth testing on your process?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfs-01111.0.png",
         "image_source": "Distributor product photograph of Baumer LBFS-2; standard compact probe without cooling neck.",
     },
@@ -111,7 +111,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Source article: LBFI-21.010.G07020.1.4000.0",
         "cova_starter": "Where product changes or build-up make fixed switching points unreliable, could the LBFI’s adaptive trigger help maintain dependable level detection without repeated manual adjustment?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://media.rs-online.com/image/upload/bo_1.5px_solid_white%2Cb_auto%2Cc_pad%2Cdpr_2%2Cf_auto%2Ch_399%2Cq_auto%2Cw_710/c_pad%2Ch_399%2Cw_710/Y0334764-01?pgw=1",
         "image_source": "Kempston Controls hosted Baumer LBFI datasheet; product image is embedded in the document (PDF page 1).",
     },
@@ -163,7 +163,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If your process runs at elevated temperatures, would a point-level sensor rated up to 200 °C help you simplify the installation while retaining hygienic level detection?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://ifdesign.com/ifservice/47369/107884/00000000-0000-0000-0000-000000000000/02_LFFS_5788-1-DCH.jpg",
         "image_source": "Official Baumer LFFS operating instructions; product image is embedded in the document (PDF page 1).",
     },
@@ -196,7 +196,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "When the medium changes regularly, could the PL20’s adaptive trigger and IO-Link make changeovers easier by allowing the sensor to learn the process rather than relying only on a fixed threshold?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://media.baumer.com/mamfile_1945034_720Wx540H_c.png",
         "image_source": "RS product image for Baumer PL20H; representative CleverLevel PL20-family product photograph.",
     },
@@ -228,7 +228,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you struggle to measure continuous level in foaming, pasty or adhering conductive products, could potentiometric measurement at conductivities above 5 µS/cm give you a more stable level signal?",
-        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21"],
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"],
     },
     "PF20": {
         "name": "FlexFlow PF20",
@@ -261,7 +261,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer portfolio page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need reliable flow monitoring in a closed water-based circuit, would a compact calorimetric sensor with flow and temperature information reduce the number of measurement points in your machine?",
-        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001", "ifm SA5000"],
         "image": "https://media.baumer.com/mamfile_1520791_720Wx540H_retina.png",
         "image_source": "Official Baumer PF20H hygienic FlexFlow product image; representative PF20 family variant.",
     },
@@ -310,7 +310,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific Baumer article page checked; article-specific specs shown as example variant",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If your cooling circuit uses water-glycol mixtures, could Glycol Smart Adaption help maintain flow monitoring without needing a separate correction strategy for the changing glycol concentration?",
-        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001", "ifm SA5000"],
     },
     "PF20S": {
         "name": "FlexFlow PF20S",
@@ -347,7 +347,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Family-level entry; example article values explicitly identified",
         "article_number_status": "Product family; select exact PF20S article before confirming outputs, connection and approvals",
         "cova_starter": "If you currently install separate instruments for flow and fluid temperature, could a PF20S configuration that measures both help reduce installation points and simplify machine diagnostics?",
-        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001", "ifm SA5000"],
     },
     "TE2": {
         "name": "CombiTemp TE2 compact temperature transmitter",
@@ -384,7 +384,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Example article: TE2-1.3.7020.0050.0",
         "cova_starter": "If you need a compact hygienic temperature measurement point, would the TE2’s choice of Pt100 or integrated 4–20 mA transmitter and configurable insertion length simplify your installation?",
-        "competitors": ["WIKA TR21-A", "Endress+Hauser iTHERM TM311"],
+        "competitors": ["WIKA TR21-A", "Endress+Hauser iTHERM TM311", "ifm TA2502"],
         "image": "https://gtsgauges.com.au/cdn/shop/products/baumer-te2-temperature-transmitter.jpg",
     },
     "PBMH": {
@@ -468,7 +468,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer datasheet checked",
         "article_number_status": "Family format; complete order code required",
         "cova_starter": "If you need hygienic pressure measurement with a flush membrane and configurable pressure ranges, could the PFMN’s touchscreen setup and optional HART or relay functionality simplify commissioning and operation?",
-        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B"],
+        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "ifm PI2799", "MP-SENSOR P.Touch", "WIKA UPT-21", "Yokogawa EJA530E", "VEGA VEGABAR 82", "Siemens SITRANS P320/P420"],
         "image": "https://www.marval-srl.com/sito/wp-content/uploads/2023/11/Trasmettitore-di-pressione-PFMN.png",
         "image_source": "Distributor product photograph explicitly identified as Baumer PFMN.",
     },
@@ -581,7 +581,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
         "article_number_status": "Family entry; the cited 0–4 bar article is an example variant only",
         "cova_starter": "If product build-up or cleaning residue makes a conventional pressure port difficult to keep clean, would this PBMN’s flush hygienic diaphragm and G 1/2 A hygienic connection suit your process better?",
-        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28"],
+        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 82", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
         "image": "https://media.baumer.com/mamfile_238713_720Wx540H_retina.png",
         "image_source": "Official Baumer flush-membrane pressure sensor product image; representative PBMN flush family.",
     },
@@ -624,7 +624,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
         "article_number_status": "Family entry; the cited −1…15 bar article is an example variant only",
         "cova_starter": "If you want pressure, switching status and diagnostic information available to the control system, could the PP56H family’s hygienic design, touchscreen and IO-Link Dual Channel simplify commissioning and diagnostics?",
-        "competitors": ["VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B"],
+        "competitors": ["VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "ifm PI2799", "MP-SENSOR P.Touch", "WIKA UPT-21", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
         "image": "https://media.baumer.com/mamfile_2175977_1680Wx525H_c.png",
         "image_source": "Official Baumer PP56H hygienic pressure sensor product image.",
     },
@@ -676,7 +676,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked",
         "article_number_status": "Family entry; exact probe, display and output configuration required",
         "cova_starter": "If you need to distinguish products or control chemical concentration in-line, could the PAC50S’s 1 µS/cm sensitivity and programmable concentration measurement help you identify media changes earlier?",
-        "competitors": ["Endress+Hauser Indumax CLS54D", "Endress+Hauser Memosens CLS82E"]
+        "competitors": ["Endress+Hauser Indumax CLS54D", "Endress+Hauser Memosens CLS82E", "Yokogawa ISC40"]
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
@@ -727,7 +727,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official product page and datasheet checked",
         "article_number_status": "Family entry; exact output and connection configuration required",
         "cova_starter": "If you need to monitor both conductivity and concentration across different process fluids, could the AFI4’s 14 selectable conductivity ranges and IO-Link-programmable concentration functions give operators more useful process visibility?",
-        "competitors": ["Endress+Hauser Indumax CLS54D"],
+        "competitors": ["Endress+Hauser Indumax CLS54D", "Yokogawa ISC40"],
         "image": "https://www.baumerdistributors.com/pub/media/catalog/product/b/a/baumer-afi4-conductivity-measurement-sensor.jpg?height=700&image-type=image&store=baumerdistributors&width=700",
         "image_source": "Distributor product photograph explicitly identified as Baumer AFI4 CombiLyz.",
     },
@@ -768,7 +768,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and 2025 datasheet checked; configuration-dependent values explicitly labelled",
         "article_number_status": "Family entry; select exact sensor element, insert, connection and transmitter",
         "cova_starter": "If you need a configurable industrial RTD with a DIN form B head, would the TCR6’s Pt100/Pt1000 options and integrated transmitter choices suit the installation and control system?",
-        "competitors": ["Endress+Hauser iTHERM TM131"],
+        "competitors": ["Endress+Hauser iTHERM TM131", "WIKA TR10-B", "Siemens SITRANS TS500"],
         "image": "https://static-data2.manualslib.com/product-images/1fb/1652366/baumer-tcr6.jpg",
         "image_source": "Product image for Baumer TCR6 from its operating-instructions listing.",
     },
@@ -841,7 +841,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and operating instructions checked; configuration-dependent values explicitly labelled",
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "If you need continuous volumetric flow measurement in an industrial liquid line, could the PF75S’s electromagnetic measurement and wide velocity range meet the process requirements?",
-        "competitors": ["Endress+Hauser Promag W 300"],
+        "competitors": ["Endress+Hauser Promag W 300", "KROHNE OPTIFLUX 1050", "KROHNE OPTIFLUX 4300", "Siemens SITRANS FMS500", "ABB ProcessMaster FEP300", "Yokogawa ADMAG AXG", "Endress+Hauser Promag W 400"],
         "image": "https://technical-avenue.com/wp-content/uploads/2026/02/Technical-Avenue-Baumer-PF75S.webp",
         "image_source": "Baumer CombiFlow PF75H/S product image showing both H and S variants in manufacturer operating manual.",
     },
@@ -876,7 +876,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Specific official Baumer product page checked",
         "article_number_status": "PL20H variant; check exact article number and connection",
         "cova_starter": "If your product changes frequently, could the PL20H’s adaptive trigger and analogue output help you move beyond a simple fixed point-level switch?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://media.baumer.com/mamfile_1945034_720Wx540H_c.png",
         "image_source": "RS product image for Baumer PL20H, exact family match.",
     },
@@ -922,7 +922,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family datasheet checked; variant-specific output details labelled",
         "article_number_status": "Family entry; exact rod length, housing and outputs to be configured",
         "cova_starter": "If you need continuous level measurement in a short tank containing low-conductivity or adhering homogeneous media, could the PLP70S’s potentiometric principle and defined empty registration improve measurement reliability?",
-        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21"]
+        "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63", "SICK LFP Inox", "VEGA VEGAPULS C 21", "Endress+Hauser Micropilot FMR20B"]
     },
 
 }
@@ -1982,3 +1982,509 @@ COMPETITOR_PRODUCTS = {
         "image_source": "DirectIndustry product photograph for VEGA VEGACAL 63 capacitance level sensor.",
     },
 }
+
+
+# Additional manufacturer-backed competitor families added in the December 2026 research expansion.
+COMPETITOR_PRODUCTS.update({
+    "ifm PI2799": {
+        "name": "ifm PI2799 flush pressure sensor with display",
+        "manufacturer": "ifm",
+        "family": "Hygienic flush-diaphragm pressure sensor with display",
+        "image": "https://media.ifm.com/CIP/mediadelivery/rendition/b506c1a197013b419fda7c768eedd4bd/-B1500-FJPG/PI2799",
+        "image_source": "Official ifm product image",
+        "points": [
+            "Flush-mounted pressure sensor intended for food and beverage applications, including viscous media and liquids with suspended particles.",
+            "Four-digit local display; two digital outputs and one scalable 4–20 mA output, with IO-Link parameterisation.",
+            "A strong functional comparison for Baumer flush-diaphragm pressure products, but it is not a touchscreen and the cited PI2799 range is only −1…+1 bar."
+        ],
+        "specs": {
+            "Measuring principle": "Ceramic pressure measuring cell",
+            "Measuring range": "−1…+1 bar (cited PI2799 article)",
+            "Display": "Four-digit alphanumeric display; programming button",
+            "Process connection": "G 1 external thread, Aseptoflex Vario sealing contour",
+            "Process temperature": "−25…+125 °C; +145 °C for max. 1 h",
+            "Pressure rating": "10 bar",
+            "Outputs": "2 × configurable digital outputs; 1 × scalable 4–20 mA output",
+            "Communication": "IO-Link",
+            "Wetted materials": "Ceramic Al₂O₃; 316L stainless steel; PTFE (variant details per datasheet)"
+        },
+        "source_url": "https://www.ifm.com/gb/en/product/PI2799",
+        "source_label": "ifm GB — PI2799 product page and technical data",
+        "evidence_status": "Official ifm UK product page and PI2799 technical data checked",
+        "comparison_note": "Closer functional match to PFMN/PBMN than a basic compact pressure transmitter because PI2799 combines a flush hygienic installation, local display and configurable outputs. It is not a touchscreen, and the cited PI2799 article is limited to −1…+1 bar; compare the actual pressure range, connection, accuracy and temperature before treating it as a candidate."
+    },
+    "MP-SENSOR P.Touch": {
+        "name": "MP-SENSOR P.Touch pressure sensor",
+        "manufacturer": "MP-SENSOR",
+        "family": "Touchscreen pressure switch / transmitter",
+        "image": "https://www.data-panel.eu/media/image/3b/fe/1f/P-Touch_a_ANG.png",
+        "image_source": "Data Panel distributor product photograph of MP-SENSOR P.Touch",
+        "points": [
+            "Integrated TFT touchscreen with virtual scroll-wheel operation; pressure and switching points are displayed and configured locally.",
+            "Two configurable outputs can be used for switching, analogue signalling or IO-Link, depending on configuration.",
+            "This is the strongest touchscreen-interface comparison in this expansion, but its G 1/4 connection and compact pressure-switch architecture are not a hygienic flush-diaphragm equivalent to PFMN or PP56H."
+        ],
+        "specs": {
+            "Measuring principle": "Ceramic pressure measuring cell",
+            "Pressure range": "−1…+600 bar across the family; selected ranges vary by article",
+            "Display": "0.96-inch TFT touchscreen; 160 × 80 pixel display",
+            "Process connection": "G 1/4 male or female thread",
+            "Process temperature": "−25…+100 °C",
+            "Accuracy": "±0.5 % FS (manufacturer specification)",
+            "Outputs": "Two configurable outputs: PNP/NPN/push-pull switching, analogue or IO-Link (configuration-dependent)",
+            "Communication": "IO-Link 1.1",
+            "Supply voltage": "9…30 V DC",
+            "Ingress protection": "IP67/IP68 (manufacturer / variant specification)"
+        },
+        "source_url": "https://www.mp-sensor.de/en/p.touch/5-10-1131-010000MA",
+        "source_label": "MP-SENSOR — P.Touch manufacturer product page; distributor image from Data Panel",
+        "evidence_status": "Manufacturer product page and published P.Touch specifications checked",
+        "comparison_note": "Best feature-level comparison for the touchscreen on Baumer PFMN/PP56H: both provide local pressure display and local adjustment. It is not a drop-in hygienic replacement: P.Touch is a compact G 1/4 pressure switch/transmitter with a ceramic cell, not a flush hygienic process diaphragm. Check range, wetted materials, connection and output configuration."
+    },
+    "WIKA UPT-21": {
+        "name": "WIKA UPT-21 universal process transmitter with flush diaphragm",
+        "manufacturer": "WIKA",
+        "family": "Flush-diaphragm process pressure transmitter",
+        "image": "https://www.lesman.com/media/catalog/product/5/0/500-wika-52859841-upt-21-universal-pressure-transmitter-display.jpg?bg-color=255%2C255%2C255&canvas=500%3A500&fit=bounds&height=500&quality=80&width=500",
+        "image_source": "Lesman distributor product photograph identified as WIKA UPT-21",
+        "points": [
+            "UPT-21 is the flush-diaphragm member of WIKA's universal process transmitter family and is offered for process, pharmaceutical, hygienic and food applications.",
+            "An integrated 4½-digit LCD is an option; the transmitter supports 4–20 mA and 4–20 mA with HART.",
+            "A strong process-transmitter comparison for PFMN/PBMN, but the LCD is not a touchscreen and the selected diaphragm seal and process connection determine hygienic suitability."
+        ],
+        "specs": {
+            "Measuring principle": "Piezoresistive metallic measuring cell",
+            "Process connection": "Flush diaphragm; hygienic connection options including G 1 / G 1/2 variants",
+            "Display": "Optional integrated 4½-digit LCD",
+            "Output": "4–20 mA; 4–20 mA with HART (variant-dependent)",
+            "Accuracy": "0.15 % of span (standard)",
+            "Turndown": "20:1 stated on WIKA product page; verify exact datasheet revision",
+            "Wetted material": "Stainless steel; UPT-21 seal options include NBR, EPDM and FKM"
+        },
+        "source_url": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
+        "source_label": "WIKA UK — UPT-20 / UPT-21 product page and PE 86.05 datasheet",
+        "evidence_status": "Official WIKA UK product page and manufacturer datasheet checked; display and flush options are configuration-dependent",
+        "comparison_note": "One of the closer process-instrument comparisons for PFMN/PBMN because UPT-21 offers a flush diaphragm, process-transmitter functionality and an optional local display. It does not have the Baumer touchscreen interface; compare the actual hygienic fitting, seal, range, wetted materials and display option."
+    },
+    "Yokogawa EJA530E": {
+        "name": "Yokogawa EJA530E in-line gauge pressure transmitter",
+        "manufacturer": "Yokogawa",
+        "family": "Industrial gauge pressure transmitter",
+        "image": "https://web-material3.yokogawa.com/23/641/files/595_596_597_623_624_625.jpg",
+        "image_source": "Yokogawa product photograph",
+        "points": [
+            "EJA530E is an in-line-mounted gauge pressure transmitter for industrial process pressure measurement.",
+            "Yokogawa publishes ±0.055 % accuracy, 90 ms response time and a local indicator option.",
+            "This is an industrial process-pressure alternative, not a flush-diaphragm hygienic equivalent; its local indicator is not a touchscreen."
+        ],
+        "specs": {
+            "Measuring principle": "DPharp resonant silicon pressure sensor",
+            "Pressure type": "Gauge pressure",
+            "Accuracy": "±0.055 % (manufacturer headline specification)",
+            "Response time": "90 ms",
+            "Display": "Optional local indicator; programmable display of process values and diagnostics",
+            "Output / communication": "4–20 mA HART (variant-dependent)"
+        },
+        "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/",
+        "source_label": "Yokogawa UK — EJA530E product page",
+        "evidence_status": "Official Yokogawa UK product page checked",
+        "comparison_note": "A credible industrial pressure-transmitter alternative for PBMN/PFMN where a process transmitter, accuracy and local indication matter. It is not a hygienic flush-diaphragm sensor and should not be positioned as a direct replacement for PFMN or PP56H without checking process connection and wetted design."
+    },
+    "VEGA VEGABAR 82": {
+        "name": "VEGA VEGABAR 82 pressure transmitter",
+        "manufacturer": "VEGA",
+        "family": "Ceramic-cell process pressure transmitter",
+        "image": "https://www.vega.com/-/media/images/products/sensors/f-br82-pressure-sensor-with-ceramic-measuring-cell-vegabar82-flange-amx.png",
+        "image_source": "Official VEGA product image",
+        "points": [
+            "VEGABAR 82 uses a ceramic measuring cell and is intended for measuring gases, vapours and liquids across industrial applications.",
+            "The ceramic cell is described by VEGA as resistant to temperature shocks and abrasion.",
+            "It is a broad industrial pressure alternative rather than a like-for-like touchscreen or hygienic flush-diaphragm match."
+        ],
+        "specs": {
+            "Measuring principle": "Ceramic measuring cell",
+            "Application": "Gauge / process pressure measurement in gases, vapours and liquids",
+            "Measuring cell feature": "Abrasion-resistant ceramic; resistant to temperature shocks",
+            "System capability": "Can be combined with other VEGABAR Series 80 sensors for electronic differential-pressure measurement"
+        },
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
+        "source_label": "VEGA UK — VEGABAR 82 manufacturer product page",
+        "evidence_status": "Official VEGA UK product page checked",
+        "comparison_note": "Useful broad process-pressure alternative for PBMN/PFMN applications where a ceramic cell is suitable. It is not the closest comparison for the Baumer touchscreen, and the selected process connection, display option, measuring range and wetted materials must be checked against the exact VEGABAR configuration."
+    },
+    "Siemens SITRANS P320/P420": {
+        "name": "Siemens SITRANS P320 / P420 digital pressure transmitter",
+        "manufacturer": "Siemens",
+        "family": "Digital industrial pressure transmitter",
+        "image": "https://www.quicktimeonline.com/assets/images/products/7mf0300-1te01-5am2-z%20a00e01h01c11y01.jpg",
+        "image_source": "QuickTime distributor product photograph of Siemens SITRANS P320",
+        "points": [
+            "P320/P420 cover gauge, absolute and differential pressure, and can also be applied to level, volume-flow and mass-flow measurement.",
+            "Siemens publishes accuracy up to 0.055 % for P320 and 0.04 % for P420, with measuring ranges from 10 mbar to 700 bar depending on the measuring cell.",
+            "A large local display and four buttons support local operation; this is not a touchscreen or a hygienic flush-diaphragm sensor."
+        ],
+        "specs": {
+            "Measuring principle": "Digital pressure transmitter; measuring cell depends on variant",
+            "Measurement types": "Gauge, absolute and differential pressure",
+            "Measuring range": "10 mbar to 700 bar (variant-dependent)",
+            "Accuracy": "Up to 0.055 % (P320); up to 0.04 % (P420)",
+            "Response time": "Down to 105 ms",
+            "Display / operation": "Large local display with four operating buttons",
+            "Output / communication": "4–20 mA HART; PROFIBUS PA; FOUNDATION Fieldbus; PROFINET over Ethernet-APL (variant-dependent)",
+            "Approvals": "SIL2/SIL3 and hazardous-area approvals (variant-dependent)"
+        },
+        "source_url": "https://www.siemens.com/en-gb/products/sitrans/p320-p420/",
+        "source_label": "Siemens UK — SITRANS P320/P420 product page",
+        "evidence_status": "Official Siemens UK product page checked; exact ranges, outputs and approvals depend on measuring cell and order configuration",
+        "comparison_note": "A strong industrial process-pressure competitor for PBMN/PFMN where accuracy, diagnostics and digital communications are important. It is not a hygienic flush-diaphragm or touchscreen equivalent; compare the sensor cell, process connection, diaphragm, display and required approvals."
+    },
+    "ifm SA5000": {
+        "name": "ifm SA5000 flow sensor",
+        "manufacturer": "ifm",
+        "family": "Thermal flow sensor with temperature measurement",
+        "image": "https://media.ifm.com/CIP/mediadelivery/rendition/674a97d018b7cc4399ab20a7b1b15341/-B1500-FJPG/SA5000",
+        "image_source": "Official ifm product image",
+        "points": [
+            "SA5000 measures flow and temperature and is specified for water, oils and air.",
+            "It combines two digital outputs, one analogue output and IO-Link, with a local red/green display.",
+            "This is a much closer comparison for Baumer calorimetric PF20/PF20S/PFT23 than a magnetic flowmeter, but compare the exact medium and measuring range."
+        ],
+        "specs": {
+            "Measuring principle": "Thermal / calorimetric",
+            "Media": "Water, oils and air (application-dependent)",
+            "Measured variables": "Flow and temperature",
+            "Outputs": "2 × digital outputs; 1 × analogue output",
+            "Communication": "IO-Link 1.1",
+            "Process connection": "M18 × 1.5 internal thread",
+            "Display": "Four-digit red/green measured-value display",
+            "Ingress protection": "IP65 / IP67"
+        },
+        "source_url": "https://www.ifm.com/gb/en/product/SA5000",
+        "source_label": "ifm GB — SA5000 manufacturer product page",
+        "evidence_status": "Official ifm GB product page and technical characteristics checked",
+        "comparison_note": "Strong same-principle candidate for PF20/PF20S/PFT23 because SA5000 is a thermal flow sensor and also measures temperature. It is not automatically equivalent across all media or flow ranges; confirm the selected medium setting, probe, process connection, output mode and actual flow range."
+    },
+    "KROHNE OPTIFLUX 1050": {
+        "name": "KROHNE OPTIFLUX 1050 electromagnetic flowmeter",
+        "manufacturer": "KROHNE",
+        "family": "Compact electromagnetic flowmeter",
+        "image": "https://www.conaut.com.br/images/produtos/vazao/medidores-de-vazao-eletromagneticos/OPTIFLUX-1050/medidor-de-vazao-eletromagnetico-optiflux-1050-remoto-02.png",
+        "image_source": "Conaut distributor product photograph of KROHNE OPTIFLUX 1050",
+        "points": [
+            "OPTIFLUX 1050 is an economical wafer-style electromagnetic flowmeter for conductive liquids, including water and wastewater.",
+            "KROHNE specifies minimum conductivity of 5 µS/cm, DN10…DN150 and process temperatures up to +120 °C.",
+            "This is a direct measuring-principle competitor for PF75S in basic industrial liquid-flow applications; it is not a hygienic-specific meter."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measuring range / size": "DN10…DN150",
+            "Minimum conductivity": "5 µS/cm",
+            "Process temperature": "Up to +120 °C",
+            "Maximum pressure": "PN40 / ASME Class 300 (configuration-dependent)",
+            "Accuracy": "±0.5 % of measured value or ±1 mm/s",
+            "Liner": "Reinforced PFA",
+            "Outputs / communication": "4–20 mA, pulse, frequency, status, HART, Modbus (configuration-dependent)"
+        },
+        "source_url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
+        "source_label": "KROHNE — OPTIFLUX 1050 manufacturer product page",
+        "evidence_status": "Official KROHNE product page checked; regional page is global/US but product specification is manufacturer-published",
+        "comparison_note": "A direct electromagnetic-principle comparison for PF75S on conductive liquids, particularly water and wastewater. The wafer construction and DN10…150 envelope differ from Baumer PF75S configurations; compare line size, liner, electrode materials, conductivity, pressure, temperature and transmitter options."
+    },
+    "KROHNE OPTIFLUX 4300": {
+        "name": "KROHNE OPTIFLUX 4300 electromagnetic flowmeter",
+        "manufacturer": "KROHNE",
+        "family": "Advanced process electromagnetic flowmeter",
+        "image": "https://img.directindustry.es/images_di/photo-mg/5863-19852032.jpg",
+        "image_source": "DirectIndustry product photograph identified as KROHNE OPTIFLUX 4300",
+        "points": [
+            "OPTIFLUX 4300 is an electromagnetic flowmeter for demanding process and custody-transfer applications.",
+            "KROHNE highlights low-conductivity measurement, abrasive or aggressive media, high solids content and advanced diagnostics.",
+            "This is a direct measuring-principle competitor for PF75S; the actual sensor, liner, electrodes and converter must be configured for the service."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Nominal diameter": "DN2.5…DN3000 (variant-dependent)",
+            "Minimum conductivity": "Greater than 1 µS/cm (manufacturer stated capability)",
+            "Process temperature": "Up to +180 °C (configuration-dependent)",
+            "Accuracy": "Up to ±0.2 %",
+            "Liner / electrodes": "Multiple liner and electrode material options",
+            "Outputs / communication": "4–20 mA, HART, Modbus, FOUNDATION Fieldbus, PROFIBUS and PROFINET options"
+        },
+        "source_url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
+        "source_label": "KROHNE — OPTIFLUX 4300 manufacturer product page",
+        "evidence_status": "Official KROHNE product page checked; limits depend on selected construction and application",
+        "comparison_note": "A high-performance electromagnetic competitor for PF75S in demanding process services. Do not compare family maxima without selecting the actual liner, electrodes, nominal diameter and converter; the OPTIFLUX 4300 has broader process/custody-transfer options than a basic compact meter."
+    },
+    "Siemens SITRANS FMS500": {
+        "name": "Siemens SITRANS FMS500 electromagnetic flow sensor",
+        "manufacturer": "Siemens",
+        "family": "Electromagnetic flow sensor for water and wastewater",
+        "image": "https://www.dmsltd.com/upload/editor/24112613565414358.jpg",
+        "image_source": "DMS UK distributor product photograph of Siemens SITRANS FMS500",
+        "points": [
+            "FMS500 is Siemens' electromagnetic sensor for water and wastewater applications including abstraction, treatment, distribution, irrigation and wastewater.",
+            "Siemens highlights low-flow sensitivity for leak detection and flexible installation in buried or flooded environments.",
+            "The sensor is paired with a separate SITRANS FMT020 transmitter to form the system; do not compare the sensor alone with a complete meter/transmitter package."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Application": "Water abstraction, treatment, distribution, irrigation and wastewater",
+            "System architecture": "FMS500 sensor paired with SITRANS FMT020 transmitter",
+            "Key capability": "Low-flow sensitivity for water-network leak detection",
+            "Liner / approvals": "Liner and drinking-water approvals are configuration-dependent"
+        },
+        "source_url": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
+        "source_label": "Siemens UK — SITRANS FMS500 manufacturer product page",
+        "evidence_status": "Official Siemens UK product page checked; use current FMS500 rather than legacy MAG 5100 W",
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. FMS500 is a sensor that requires a compatible transmitter; compare the complete configured system, nominal diameter, liner, approvals, accuracy and installation environment."
+    },
+    "ABB ProcessMaster FEP300": {
+        "name": "ABB ProcessMaster FEP300 electromagnetic flowmeter",
+        "manufacturer": "ABB",
+        "family": "Industrial electromagnetic flowmeter",
+        "image": "https://fieldinstruments.lk/storage/product-images/4683-0.png",
+        "image_source": "Field Instruments distributor product photograph of ABB ProcessMaster FEP300",
+        "points": [
+            "FEP300 is a modular electromagnetic flowmeter for industrial process applications across chemical, power, oil and gas, pulp and paper, and metals and mining.",
+            "ABB specifies DN3…DN2000, standard measuring error of 0.4 % of rate and an optional 0.2 % version.",
+            "The transmitter offers through-glass configuration, soft keys and diagnostics; this is an industrial process alternative, not a hygienic-specific design."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Nominal diameter": "DN3…DN2000",
+            "Accuracy": "0.4 % of rate standard; optional 0.2 %",
+            "Process connections": "Flanges to DIN/EN, ASME, JIS and AS2129",
+            "Nominal pressure": "PN10…PN100; ASME classes 150…2500 (variant-dependent)",
+            "Liner": "Hard/soft rubber, PTFE, PFA, ETFE and Linatex options",
+            "Communication": "HART, PROFIBUS PA, FOUNDATION Fieldbus",
+            "Display / operation": "LCD display; through-glass setup and soft-key operation"
+        },
+        "source_url": "https://new.abb.com/products/measurement-products/flow/electromagnetic-flowmeters/processmaster/processmaster-fep300",
+        "source_label": "ABB — ProcessMaster FEP300 manufacturer product page",
+        "evidence_status": "Official ABB product page and published general specifications checked",
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in industrial process applications. FEP300 has a broad size, pressure and liner portfolio; compare the exact sensor body, liner, electrode alloy, transmitter mounting, accuracy and communications."
+    },
+    "Yokogawa ADMAG AXG": {
+        "name": "Yokogawa ADMAG AXG magnetic flowmeter",
+        "manufacturer": "Yokogawa",
+        "family": "Industrial electromagnetic flowmeter",
+        "image": "https://ueeshop.ly200-cdn.com/u_file/UPBH/UPBH533/2603/19/products/YOKOGAWA-ADMAG-AXG-Magnetic-Flow-Meters-5.jpg",
+        "image_source": "Yokogawa distributor product photograph",
+        "points": [
+            "ADMAG AXG is Yokogawa's electromagnetic flowmeter for industrial process lines, including chemical, oil and gas, food and beverage, pulp and paper, and mining applications.",
+            "The manufacturer describes its dual-frequency excitation technology and SIL2 functional-safety capability.",
+            "It is a direct electromagnetic-principle competitor for PF75S; exact sizes, liner, electrodes, transmitter and approvals depend on configuration."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic / magnetic flow measurement",
+            "Application": "Industrial liquid flow measurement",
+            "Excitation technology": "Dual-frequency excitation",
+            "Functional safety": "SIL2 capability in simplex configuration; SIL3 in redundant configuration (manufacturer statement)",
+            "Configuration": "Sensor and transmitter options vary by model and installation"
+        },
+        "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/flow-meters/magnetic-flowmeters/admag-total-insight/admag-axg-admagti-magnetic-flowmeters/",
+        "source_label": "Yokogawa UK — ADMAG AXG manufacturer product page",
+        "evidence_status": "Official Yokogawa UK product page checked",
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in industrial liquid applications. Compare the selected nominal diameter, liner, electrode materials, accuracy, pressure/temperature limits, transmitter and safety requirements; do not assume the entire AXG range shares one specification."
+    },
+    "Endress+Hauser Promag W 400": {
+        "name": "Endress+Hauser Proline Promag W 400",
+        "manufacturer": "Endress+Hauser",
+        "family": "Electromagnetic flowmeter for water and wastewater",
+        "image": "https://www.uk.endress.com/__image/a/22159/k/ebfe1a78aef1dd7cc122dc48fee595f478789e1d/ar/1-1/w/344/t/jpg/b/ffffff/n/true/fn/Proline%20Promag%20W%20400%20%2F%205W4C%20with%20flange%20connections%20for%20the%20water%20%26%20wastewater%20industry%20-%20PP01.jpg",
+        "image_source": "Official Endress+Hauser UK product image",
+        "points": [
+            "Promag W 400 is designed for drinking water, utility water and industrial or municipal wastewater measurement.",
+            "The family covers DN25…DN3000 and offers a remote or compact transmitter architecture.",
+            "The transmitter has a four-line backlit display with touch control; this is a strong industrial magmeter competitor for PF75S, not a hygienic PF75H equivalent."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Nominal diameter": "DN25…DN3000",
+            "Application": "Drinking water, utility water and industrial / municipal wastewater",
+            "Display / operation": "Four-line backlit display with touch control",
+            "Ingress protection": "Compact / remote sensor IP66/IP67; IP68 option for remote sensor",
+            "Outputs": "4–20 mA HART and pulse/frequency/switch options (configuration-dependent)",
+            "Digital communication": "HART, PROFIBUS DP, EtherNet/IP and Modbus RS485 options"
+        },
+        "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
+        "source_label": "Endress+Hauser UK — Proline Promag W 400 product page",
+        "evidence_status": "Official Endress+Hauser UK product page checked",
+        "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. Promag W 400 has touch-control operation on the transmitter, but that does not make it a touchscreen sensor; compare the full configured sensor/transmitter, DN, liner, electrode materials, approvals and installation."
+    },
+    "WIKA TR10-B": {
+        "name": "WIKA TR10-B resistance thermometer",
+        "manufacturer": "WIKA",
+        "family": "Industrial resistance thermometer for thermowell",
+        "image": "https://www.wika.com/media/Images/Product_700x700/Temperature/tr10_b_en_co.jpg",
+        "image_source": "Official WIKA product image",
+        "points": [
+            "TR10-B is a modular resistance thermometer intended for use with a separate thermowell or protection tube.",
+            "It supports Pt100 or Pt1000 elements and a published sensor range of −196…+600 °C.",
+            "Head-mounted analogue or digital WIKA transmitters can be fitted; this is a strong configurable RTD comparison for TCR6, but compare the complete assembly."
+        ],
+        "specs": {
+            "Measuring principle": "Resistance thermometer (RTD)",
+            "Sensor element": "Pt100 or Pt1000",
+            "Sensor range": "−196…+600 °C (sensor/configuration-dependent)",
+            "Installation": "For use with additional thermowell / protection tube",
+            "Measuring insert": "Spring-loaded, replaceable",
+            "Transmitter": "Optional analogue or digital head-mounted transmitter",
+            "Approvals": "Explosion-protected versions available; exact approval depends on configuration"
+        },
+        "source_url": "https://www.wika.com/en-gb/tr10_b.WIKA",
+        "source_label": "WIKA UK — TR10-B manufacturer product page and TE 60.02 datasheet",
+        "evidence_status": "Official WIKA UK product page checked",
+        "comparison_note": "A close industrial RTD assembly comparison for TCR6. TR10-B is a modular thermometer designed for an additional thermowell, whereas TCR6 has its own Baumer configuration architecture; compare sensor element, insertion length, thermowell, process connection, transmitter, response time and approvals."
+    },
+    "Siemens SITRANS TS500": {
+        "name": "Siemens SITRANS TS500 temperature sensor",
+        "manufacturer": "Siemens",
+        "family": "Modular industrial resistance thermometer / thermocouple",
+        "image": "https://www.plc-city.com/shop/549698-thickbox_default/siemens-7mc7500-1ne16-0ba1-nfs.jpg",
+        "image_source": "PLC-City distributor product photograph identified as Siemens SITRANS TS500",
+        "points": [
+            "TS500 is a modular industrial temperature assembly with Pt100 and thermocouple options, a broad choice of process connections and thermowell forms.",
+            "The Pt100 measuring-point range extends from −50…+400 °C in the basic version and −196…+600 °C in the extended version.",
+            "Optional head-mounted transmitters and local indicators are available; this is a configurable industrial RTD comparison for TCR6."
+        ],
+        "specs": {
+            "Measuring principle": "RTD Pt100 or thermocouple (variant-dependent)",
+            "Pt100 range": "−50…+400 °C basic; −196…+600 °C extended",
+            "Thermocouple range": "Up to +1250 °C depending on thermocouple and thermowell",
+            "Output": "Direct sensor signal; optional 4–20 mA, HART or PROFIBUS PA transmitter",
+            "Display": "Optional local indicator via selected connection head",
+            "Ingress protection": "IP54…IP68 depending on head and cable gland",
+            "Approvals": "ATEX, IECEx, cCSAus and SIL2/3 options (variant-dependent)"
+        },
+        "source_url": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
+        "source_label": "Siemens UK — SITRANS TS500 product page",
+        "evidence_status": "Official Siemens UK product page checked; exact values depend on sensor, head and thermowell",
+        "comparison_note": "A strong modular industrial RTD competitor for TCR6. TS500 offers broader thermocouple and thermowell combinations; compare the selected Pt100 class, insert diameter, immersion length, thermowell, transmitter, local display and hazardous-area approvals."
+    },
+    "ifm TA2502": {
+        "name": "ifm TA2502 temperature transmitter",
+        "manufacturer": "ifm",
+        "family": "Compact hygienic temperature transmitter",
+        "image": "https://media.ifm.com/CIP/mediadelivery/rendition/76bb837eec5f8047a15c54af5004daa9/-B600-FJPG/TA2502",
+        "image_source": "Official ifm product image",
+        "points": [
+            "TA2502 is a compact temperature transmitter for hygienic applications, with a G 1/2 external thread and sealing cone.",
+            "The published measuring range is −50…+200 °C, with a scalable analogue output.",
+            "It is a compact integrated temperature transmitter comparison for TE2 rather than a modular head-mounted RTD assembly."
+        ],
+        "specs": {
+            "Measuring principle": "Integrated temperature sensing element and transmitter",
+            "Measuring range": "−50…+200 °C",
+            "Process connection": "G 1/2 external thread with sealing cone",
+            "Output": "Analogue output, 4–20 mA (family product category)",
+            "Application": "Hygienic process temperature measurement",
+            "Factory setting": "0…+200 °C (listed article configuration)"
+        },
+        "source_url": "https://www.ifm.com/gb/en/product/TA2502",
+        "source_label": "ifm GB — TA2502 product page and temperature sensor selection guide",
+        "evidence_status": "Official ifm GB product page and manufacturer selection guide checked",
+        "comparison_note": "Relevant compact hygienic temperature-transmitter comparison for TE2. It is not a modular RTD assembly like TCR6; compare the selected measuring range, sensor accuracy, process connection, insertion length, output scaling and response time."
+    },
+    "Endress+Hauser Liquiphant FTL51B": {
+        "name": "Endress+Hauser Liquiphant FTL51B",
+        "manufacturer": "Endress+Hauser",
+        "family": "Vibronic point-level switch with extension tube",
+        "image": "https://www.de.endress.com/__image/a/7345410/ar/1-1/w/512/t/jpg/b/ffffff/n/true/fn/FTL51B_with_BT_module.jpg",
+        "image_source": "Official Endress+Hauser product image",
+        "points": [
+            "FTL51B is a vibronic point-level switch for liquids, including extended-probe and hygienic process-connection variants.",
+            "The manufacturer specifies −50…+150 °C, vacuum to 100 bar and minimum medium density of 0.5 g/cm³ (0.4 g/cm³ optional).",
+            "It is a functional point-level competitor to CleverLevel, but its vibrating-fork principle differs from Baumer frequency-sweep measurement."
+        ],
+        "specs": {
+            "Measuring principle": "Vibronic / vibrating fork",
+            "Application": "Point-level detection of liquids",
+            "Process temperature": "−50…+150 °C",
+            "Process pressure": "Vacuum to +100 bar",
+            "Minimum medium density": "0.5 g/cm³; 0.4 g/cm³ optional",
+            "Process connections": "Threads, flanges and hygienic connections including Tri-Clamp",
+            "Wetted material": "316L stainless steel; alloy options",
+            "Safety / approvals": "SIL2/SIL3, WHG overfill protection and hazardous-area approvals (variant-dependent)"
+        },
+        "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
+        "source_label": "Endress+Hauser UK — Liquiphant FTL51B product page",
+        "evidence_status": "Official Endress+Hauser UK product page checked",
+        "comparison_note": "A credible functional point-level competitor for LBFS-2/LFFS in liquid service, particularly where high pressure, SIL or overfill protection matters. It uses a vibrating fork rather than Baumer frequency sweep and does not replicate CleverLevel's response to pasty, sticky or solid media; verify density, build-up and connection."
+    },
+    "VEGA VEGASWING 63": {
+        "name": "VEGA VEGASWING 63 vibrating level switch",
+        "manufacturer": "VEGA",
+        "family": "Vibrating-fork point-level switch with tube extension",
+        "image": "https://cdn-images.yodify.com/productimages/VEGA/Vegaswing-63-Vibrating-Level-Switch/Thumbs/400_main_Vega_Vegaswing_63_Vibrating_Level_Switch.png",
+        "image_source": "Telematic / distributor product photograph of VEGA VEGASWING 63",
+        "points": [
+            "VEGASWING 63 is a vibrating-fork level switch for liquids, with a tube extension that can place the switching point up to 6 m from the installation point.",
+            "VEGA specifies liquid density from 0.5 to 2.5 g/cm³, process temperatures from −50…+250 °C and pressure from −1…+64 bar.",
+            "This is a functional point-level competitor to CleverLevel, not a same-principle equivalent."
+        ],
+        "specs": {
+            "Measuring principle": "Vibrating fork",
+            "Application": "Point-level detection of liquids; full/empty, overfill and pump protection",
+            "Extension length": "Switching point up to 6 m from installation point",
+            "Medium density": "0.5…2.5 g/cm³",
+            "Process temperature": "−50…+250 °C",
+            "Process pressure": "−1…+64 bar",
+            "Wetted materials": "316L, PFA, Alloy C22 and other options",
+            "Protection": "IP66/IP67; IP66/IP68 options"
+        },
+        "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/vibration/vegaswing-63",
+        "source_label": "VEGA UK — VEGASWING 63 manufacturer product page",
+        "evidence_status": "Official VEGA UK product page and technical specification table checked",
+        "comparison_note": "Useful functional competitor for CleverLevel point-level applications involving liquid detection, long extension lengths or elevated process temperatures. It uses a vibrating fork and requires liquid-density suitability; it is not a direct alternative for all CleverLevel media, especially pastes, sticky products or solids."
+    },
+    "Endress+Hauser Micropilot FMR20B": {
+        "name": "Endress+Hauser Micropilot FMR20B",
+        "manufacturer": "Endress+Hauser",
+        "family": "80 GHz free-space radar continuous level sensor",
+        "image": "https://portal.endress.com/webapp/picturepool/500/0/FMR20B.jpg",
+        "image_source": "Endress+Hauser product image",
+        "points": [
+            "FMR20B provides continuous non-contact level measurement using 80 GHz radar technology.",
+            "The compact sensor measures liquids and solids up to 30 m and is intended for applications including tanks, IBCs, open basins and silos.",
+            "This is a functional alternative to continuous-level PLP70/PLP70S where non-contact radar is acceptable; it is not a same-principle or drop-in equivalent."
+        ],
+        "specs": {
+            "Measuring principle": "80 GHz free-space radar",
+            "Measurement type": "Continuous, non-contact level measurement",
+            "Measuring range": "Up to 30 m",
+            "Media": "Liquids and solids",
+            "Applications": "Open basins, river monitoring, pump stations, IBCs, storage tanks and silos",
+            "Commissioning / communication": "Guided setup; Bluetooth connectivity and Heartbeat Technology"
+        },
+        "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
+        "source_label": "Endress+Hauser UK — Micropilot FMR20B product page",
+        "evidence_status": "Official Endress+Hauser UK product page checked",
+        "comparison_note": "Functional alternative for continuous level measurement where the customer is open to non-contact radar instead of Baumer potentiometric measurement. It does not share PLP70/PLP70S's measuring principle or conductive-media behaviour; compare vessel geometry, dielectric properties, foam, build-up, nozzle and measurement range."
+    },
+    "Yokogawa ISC40": {
+        "name": "Yokogawa ISC40 inductive conductivity sensor",
+        "manufacturer": "Yokogawa",
+        "family": "Toroidal / electrodeless conductivity sensor",
+        "image": "https://web-material3.yokogawa.com/zoom_product_percent_concentration_electrodeless_torodial_inductive_conductivity_sensors_product_ISC40.png",
+        "image_source": "Official Yokogawa product image",
+        "points": [
+            "ISC40 is an inductive (toroidal / electrodeless) conductivity sensor; its sensing coils do not contact the process liquid.",
+            "Yokogawa describes a broad conductivity range up to 2 S/cm, with PEEK or PFA sensor materials and resistance to fouling and polarisation errors.",
+            "It is a same-principle comparison for PAC50S/AFI4, but ISC40 is designed to work with a separate Yokogawa conductivity analyser and is not a self-contained IO-Link transmitter."
+        ],
+        "specs": {
+            "Measuring principle": "Inductive / toroidal / electrodeless",
+            "Conductivity range": "1 µS/cm to 2 S/cm (manufacturer stated rangeability; accuracy is reduced at the very low end)",
+            "Accuracy": "0.5 % of reading + 0.5 µS/cm (manufacturer statement)",
+            "Process temperature": "−20…+130 °C (sensor / installation-dependent)",
+            "Wetted sensor material": "PEEK or PFA",
+            "System architecture": "Sensor used with a compatible Yokogawa conductivity analyser / transmitter",
+            "Application": "High conductivity, fouling-prone, slurry and chemical process services"
+        },
+        "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/analyzers/liquid-analyzers/conductivity-sensors/inductive-torodial-electrodeless-conductivity-sensor-isc40/",
+        "source_label": "Yokogawa UK — ISC40 manufacturer product page",
+        "evidence_status": "Official Yokogawa UK product page and manufacturer general specifications checked",
+        "comparison_note": "Strong same-principle competitor for PAC50S/AFI4 because both use inductive conductivity measurement. The ISC40 is a sensor that requires a separate analyser/transmitter, whereas Baumer PAC50S integrates its measurement and IO-Link interface; compare the complete measurement system, conductivity range, temperature, process fitting and concentration functionality."
+    }
+})
