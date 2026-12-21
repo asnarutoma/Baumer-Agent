@@ -156,7 +156,7 @@ BAUMER_PRODUCTS = {
             "Protection": "IP67 with appropriate cable",
             "Approvals caveat": "3-A/EHEDG applicability depends on connection and mounting accessories; Ex options are order-code-specific",
         },
-        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/c/13561",
+        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-high-temperature-applications/lffs-022-0/p/45803",
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
@@ -366,7 +366,7 @@ BAUMER_PRODUCTS = {
             "Process pressure": "Up to 100 bar (family specification; verify selected article and connection)",
             "Example article reference": "PF20S-11.010.T447.23.0.0000.0; article-specific values above are not guaranteed across all variants"
         },
-        "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/flow-measurement/c/42368",
+        "source_url": "https://www.baumer.com/int/en/product-overview/process-sensors/flow-measurement/flow-measurement/flow-sensor-for-industrial-applications/pf20s/p/36425",
         "source_label": "Baumer — FlexFlow flow measurement portfolio (PF20S family)",
         "additional_sources": [
             {"label": "Baumer PF20S example article", "url": "https://www.baumer.com/gb/en/p/45685"}
@@ -600,7 +600,7 @@ BAUMER_PRODUCTS = {
             "Example article process connection": "G 1/2 A hygienic",
             "Example article wetted materials": "AISI 316L (1.4404); membrane AISI 316L (1.4435)",
         },
-        "source_url": "https://www.baumer.com/us/en/product-overview/process-sensors/pressure-sensors/hygienic-pressure-sensors/c/13626",
+        "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/pressure-sensors/with-flush-membrane/with-flush-membrane/pbmn-flush---configurator/p/35474",
         "additional_sources": [{"label": "Baumer PBMN flush family", "url": "https://www.baumer.com/it/en/product-overview/process-sensors/pressure-sensors/with-flush-membrane/c/35487"}, {"label": "PBMN example article", "url": "https://www.baumer.com/gb/en/product-overview/process-sensors/pressure-sensors/hygienic-pressure-sensors/with-flush-membrane/pbmn-24b19ra21448202000/p/63703"}],
         "source_label": "Baumer — PBMN Flush family (family portfolio plus example article)",
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
