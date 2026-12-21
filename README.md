@@ -23,7 +23,7 @@ The app is intended for the product catalogue and public manufacturer informatio
 
 ## Current catalogue
 
-The catalogue currently contains 18 Baumer product-family entries and 19 competitor entries. All 37 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
+The catalogue currently contains 19 Baumer product-family entries and 19 competitor entries. All 38 catalogue entries have a product image, with image attribution recorded; the images appear in the selector and exported HTML battlecards. Some photographs are representative family images rather than an exact article photograph, and are labelled accordingly.
 
 The Baumer catalogue contains source-linked entries covering:
 
@@ -31,7 +31,7 @@ The Baumer catalogue contains source-linked entries covering:
 - **Flow:** FlexFlow PF20, PF20S and PFT23
 - **Temperature:** CombiTemp TE2 family (with clearly labelled example-article data)
 - **Pressure:** PBMN flush-membrane family, PP56H family, CombiPress PBMH and PFMN
-- **Liquid analysis:** PAD20H/S bubble-detector family, plus CombiLyz AFI4 conductivity sensor
+- **Liquid analysis:** PAD20H/S bubble-detector family; CombiLyz AFI4 and PAC50S conductivity sensors
 - **Force:** DLM20 force-sensor family
 
 Baumer records are product-family entries only. Where exact-article data is useful, it is shown explicitly as an example variant and must not be assumed to apply to every order code.
