@@ -109,6 +109,8 @@ class CatalogueTests(unittest.TestCase):
 
     def test_expanded_mappings_preserve_important_application_differences(self):
         self.assertIn("MP-SENSOR P.Touch", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertNotIn("Endress+Hauser Cerabar PMP23", BAUMER_PRODUCTS["PFMN"]["competitors"])
+        self.assertIn("Baumer CTX", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP23"]["comparison_note"])
         self.assertIn("ifm PI2799", BAUMER_PRODUCTS["PFMN"]["competitors"])
         self.assertIn("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"])
         self.assertIn("KROHNE OPTIFLUX 4300", BAUMER_PRODUCTS["PF75S"]["competitors"])
