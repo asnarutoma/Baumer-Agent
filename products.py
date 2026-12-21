@@ -80,7 +80,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LBFI",
         "family": "Level",
         "part": "Family entry — see official product selector for article variants",
-        "image_source": "RS distributor photograph identified as Baumer LBFI; exact order-code variant is not independently verified.",
+        "image_source": "Official Baumer LBFH/LBFI product image showing the shared CleverLevel design; not an article-specific rendering.",
         "summary": "CleverLevel point-level sensor variant for applications with frequent media changes.",
         "points": [
             "Baumer's official product page identifies LBFI under the CleverLevel point-level range.",
@@ -111,7 +111,7 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Source article: LBFI-21.010.G07020.1.4000.0",
         "cova_starter": "During frequent product changeovers, could the LBFI’s adaptive trigger learn the new medium and reduce the need to manually reset a fixed switching threshold?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
-        "image": "https://media.rs-online.com/image/upload/bo_1.5px_solid_white%2Cb_auto%2Cc_pad%2Cdpr_2%2Cf_auto%2Ch_399%2Cq_auto%2Cw_710/c_pad%2Ch_399%2Cw_710/Y0334764-01?pgw=1",
+        "image": "https://www.baumer.com/medias/sys_master/images-content/images-content/h25/h70/8889037324318/PR-LBFH-LBFI-IO-Link-ATEX.jpg",
     },
     "LFFS": {
         "name": "CleverLevel LFFS",
@@ -793,8 +793,8 @@ BAUMER_PRODUCTS = {
         "article_number_status": "Family entry; select exact sensor element, insert, connection and transmitter",
         "cova_starter": "When replacing or specifying an industrial temperature point, could the TCR6’s DIN form B head, Pt100/Pt1000 element options and choice of direct RTD or transmitter output match your existing thermowell and control input?",
         "competitors": ["Endress+Hauser iTHERM TM131", "WIKA TR10-B", "Siemens SITRANS TS500"],
-        "image": "https://static-data2.manualslib.com/product-images/1fb/1652366/baumer-tcr6.jpg",
-        "image_source": "Product image for Baumer TCR6 from its operating-instructions listing.",
+        "image": "https://media.baumer.com/mamfile_194675_720Wx540H_c.png",
+        "image_source": "Official Baumer TCR6 product image from a Baumer article page; representative configured TCR6 variant.",
     },
     "PF75H": {
         "name": "CombiFlow PF75H",
