@@ -22,9 +22,9 @@ BAUMER_PRODUCTS = {
         "specs": {
             "Measuring principle": "CleverLevel frequency sweep / frequency deviation",
             "Process temperature": "−40 to +150 °C (family maximum)",
-            "Process pressure envelope": "Up to 100 bar on specified process connections; hygienic G 1/2 A is limited to 10 bar (see connection-specific limits below)",
+            "Process pressure": "Up to 100 bar (family maximum)",
             "Switching outputs": "Output type is configuration-dependent; current LBFS-2 datasheet lists PNP, NPN or PWM variants (not two outputs)",
-            "Wetted materials": "PEEK Natura; AISI 316L (1.4404); optional AISI 304 (1.4301) — as stated in LBFS-2 Next Generation datasheet",
+            "Wetted materials": "PEEK Natura; AISI 316L (1.4404); optional AISI 304 (1.4301)",
             "Wetted surface finish": "Ra ≤ 0.8 µm",
             "Trigger modes": "Single Point; Two Point; Window trigger",
             "Media dielectric constant": "DC > 1.5",
