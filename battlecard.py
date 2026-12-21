@@ -215,6 +215,8 @@ def _canonical_spec_label(product: dict, label: str, value: str = "") -> str:
     key = "".join(ch for ch in label.casefold() if ch.isalnum())
     family = product.get("family", "").casefold()
     value_text = str(value).casefold()
+    if not value_text:
+        value_text = str(product.get("specs", {}).get(label, "")).casefold()
 
     aliases = {
         # Process conditions.
