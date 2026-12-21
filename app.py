@@ -173,12 +173,12 @@ def product_category(product: dict) -> str:
     ).lower()
 
     categories = (
-        ("Conductivity", ("conductivity", "combil yz", "combil yz".replace(" ", ""))),
-        ("Temperature", ("temperature", "thermometer", "thermocouple", "itherm", "combit emp".replace(" ", ""))),
-        ("Pressure", ("pressure", "pressostat", "combi press".replace(" ", ""))),
+        ("Level", ("level", "liquiphant", "vegapoint", "vegapuls", "lmt", "lmh", "lmc")),
+        ("Conductivity", ("conductivity", "combilyz")),
+        ("Pressure", ("pressure", "pressostat", "combipress")),
         ("Flow", ("flow", "flowmeter", "flow meter")),
         ("Force", ("force", "load cell", "strain")),
-        ("Level", ("level", "liquiphant", "vegapoint", "vegapuls", "lmt", "lmh", "lmc")),
+        ("Temperature", ("temperature", "thermometer", "thermocouple", "itherm", "combitemp")),
     )
     for category, terms in categories:
         if any(term in description for term in terms):
