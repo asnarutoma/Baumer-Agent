@@ -142,7 +142,7 @@ def find_baumer_product(query: str) -> dict | None:
 
 
 def find_competitor_product(query: str) -> dict | None:
-    return _find_unique(query, COMPETITOR_PRODUCTS)
+    return _find_unique(query, COMPETITOR_PRODUCTS, baumer=True)
 
 
 def matching_names(query: str, database: dict) -> list[str]:
