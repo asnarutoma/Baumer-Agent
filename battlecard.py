@@ -371,6 +371,14 @@ def _canonical_spec_label(product: dict, label: str) -> str:
     return label
 
 
+def _spec_source_link(product: dict, canonical_label: str) -> str:
+    """Return a manufacturer source link for a displayed specification, when mapped."""
+    for original_label, url in product.get("spec_sources", {}).items():
+        if _canonical_spec_label(product, original_label) == canonical_label:
+            return f' <a class="spec-source" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">source</a>'
+    return ""
+
+
 def _comparison_specs(product: dict) -> dict:
     """Return comparison-ready specs, combining only true label synonyms."""
     result = {}
@@ -391,8 +399,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     additional_spec_names = [name for name in all_spec_names if (name in specs_a) != (name in specs_b)]
     spec_rows = ""
     for spec_name in shared_spec_names:
-        val_a = escape(specs_a[spec_name])
-        val_b = escape(specs_b[spec_name])
+        val_a = escape(specs_a[spec_name]) + _spec_source_link(product_a, spec_name)
+        val_b = escape(specs_b[spec_name]) + _spec_source_link(product_b, spec_name)
         spec_rows += f"""                <tr>
                     <td>{escape(spec_name)}</td>
                     <td class="baumer-col">{val_a}</td>
@@ -401,8 +409,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
 """
     additional_rows = ""
     for spec_name in additional_spec_names:
-        val_a = escape(specs_a.get(spec_name, "—"))
-        val_b = escape(specs_b.get(spec_name, "—"))
+        val_a = escape(specs_a.get(spec_name, "—")) + _spec_source_link(product_a, spec_name)
+        val_b = escape(specs_b.get(spec_name, "—")) + _spec_source_link(product_b, spec_name)
         additional_rows += f"""                <tr>
                     <td>{escape(spec_name)}</td>
                     <td class="baumer-col">{val_a}</td>
