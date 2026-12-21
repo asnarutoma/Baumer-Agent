@@ -161,6 +161,10 @@ CSS = """
         .discovery h3 { color: var(--baumer-blue); font-size: 18px; margin-bottom: 15px; }
         .discovery ol { padding-left: 20px; }
         .discovery li { padding: 8px 0; }
+        .source-link { margin-top: 10px; font-size: 13px; }
+        .source-link a { color: var(--baumer-blue-light); text-decoration: underline; }
+        .evidence-status { font-size: 12px; color: #555; margin: 8px 0; font-weight: 600; }
+        .comparison-note { background: #f4f4f4; border-left: 3px solid #888; padding: 10px; margin: 10px 0; font-size: 13px; }
         .data-warning {
             background: #fff4d6;
             border: 1px solid #e5c46b;
@@ -248,11 +252,27 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
         image_html = '<div class="product-image-placeholder">Product image</div>'
 
     points_html = "".join(f"<li>{escape(p)}</li>" for p in product.get("points", []))
+    source_url = product.get("source_url")
+    source_label = product.get("source_label", "Manufacturer source")
+    source_html = (
+        f'<p class="source-link"><a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">{escape(source_label)}</a></p>'
+        if source_url else '<p class="source-link">No manufacturer source recorded.</p>'
+    )
+    status_html = f'<p class="evidence-status">{escape(product.get("evidence_status", "Evidence status not recorded"))}</p>'
+    summary_html = f'<p>{escape(product.get("summary", ""))}</p>' if product.get("summary") else ""
+    comparison_html = (
+        f'<p class="comparison-note">{escape(product["comparison_note"])}</p>'
+        if product.get("comparison_note") else ""
+    )
 
     return f"""            <div class="{card_class}">
                 <h2{heading_style}>{escape(product["name"])}{family_tag}</h2>
                 <div class="part-number" style="background: {part_bg};">{escape(product.get("part", product.get("manufacturer", "")))}</div>
                 {image_html}
+                {status_html}
+                {summary_html}
+                {comparison_html}
+                {source_html}
                 <ul class="talking-points" style="margin-top: 15px;">
                     {points_html}
                 </ul>
@@ -305,10 +325,10 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         </div>
         
         <div class="data-warning">
-            <strong>Evidence check:</strong> This comparison is generated from a manually maintained draft database.
-            Specifications and product notes have not been independently verified here. “Not listed in database”
-            means no value was supplied; it does not mean the product lacks that capability. Confirm exact article
-            numbers, configuration and current datasheets before making a customer claim.
+            <strong>Evidence check:</strong> Values shown as manufacturer-sourced are transcribed from the linked
+            source for the named family or article. Family-level values may not apply to every configuration.
+            “Not listed in database” means unknown, not absent. Competitor notes are limited to the linked model
+            and source. Confirm exact article numbers, configuration and approvals before making a customer claim.
         </div>
 
         <div class="products">
@@ -396,10 +416,14 @@ def main() -> None:
             product_b = available[0]
             print(f"Suggested comparison: {product_b['name']}")
         else:
-            print(f"Choose a competitor for {product_a['name']} rather than using an arbitrary default:")
-            for candidate in available:
-                print(f"  - {candidate['name']}")
-            print(f'Run: python battlecard.py "{product_a["key"]}" "competitor name"')
+            if not available:
+                print(f"No sourced competitor candidates are currently mapped for {product_a['name']}.")
+                print("The Baumer entry is available, but a defensible competitor comparison has not yet been researched.")
+            else:
+                print(f"Choose a competitor for {product_a['name']} rather than using an arbitrary default:")
+                for candidate in available:
+                    print(f"  - {candidate['name']}")
+                print(f'Run: python battlecard.py "{product_a["key"]}" "competitor name"')
             sys.exit(2)
 
     name_a = product_a["name"].replace(" ", "_").replace("/", "_")
