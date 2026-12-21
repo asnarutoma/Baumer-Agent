@@ -54,6 +54,16 @@ class CatalogueTests(unittest.TestCase):
                 self.assertIn(key, BAUMER_PRODUCTS)
                 self.assertIn(competitor, BAUMER_PRODUCTS[key]["competitors"])
 
+    def test_level_and_conductivity_mappings_preserve_measurement_principles(self):
+        self.assertIn("potentiometric", BAUMER_PRODUCTS["PLP70S"]["specs"]["Measuring principle"].casefold())
+        for key in ("PLP70", "PLP70S"):
+            self.assertIn("Endress+Hauser Liquicap FMI21", BAUMER_PRODUCTS[key]["competitors"])
+            self.assertIn("VEGA VEGACAL 63", BAUMER_PRODUCTS[key]["competitors"])
+        self.assertIn("inductive", BAUMER_PRODUCTS["PAC50S"]["specs"]["Measuring principle"].casefold())
+        self.assertIn("Endress+Hauser Indumax CLS54D", BAUMER_PRODUCTS["PAC50S"]["competitors"])
+        self.assertIn("Endress+Hauser Memosens CLS82E", BAUMER_PRODUCTS["PAC50S"]["competitors"])
+        self.assertIn("not a like-for-like", COMPETITOR_PRODUCTS["VEGA VEGACAL 63"]["comparison_note"].casefold())
+
     def test_competitor_records_have_sources_and_comparison_notes(self):
         self.assertGreaterEqual(len(COMPETITOR_PRODUCTS), 12)
         required = {"name", "manufacturer", "family", "points", "specs", "source_url", "evidence_status", "comparison_note"}
