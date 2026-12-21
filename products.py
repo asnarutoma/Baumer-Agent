@@ -3205,7 +3205,7 @@ COMPETITOR_PRODUCTS.update({
             "It is a broad industrial pressure alternative rather than a like-for-like touchscreen or hygienic flush-diaphragm match."
         ],
         "specs": {
-            "Measuring principle": "Ceramic-capacitive CERTEC measuring cell",
+            "Measuring principle": "Ceramic-capacitive CERTEC / Mini-CERTEC measuring cell",
             "Application": "Gauge / process pressure measurement in gases, vapours and liquids",
             "Measuring cell feature": "Abrasion-resistant ceramic; resistant to temperature shocks",
             "System capability": "Can be combined with other VEGABAR Series 80 sensors for electronic differential-pressure measurement",
