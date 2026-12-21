@@ -293,7 +293,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Baumer portfolio page checked",
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "If you need reliable flow monitoring in a closed water-based circuit, would a compact calorimetric sensor with flow and temperature information reduce the number of measurement points in your machine?",
-        "competitors": ["ifm SA5000", "IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["Siemens SITRANS FM100", "ifm SM6001"],
         "image": "https://media.baumer.com/mamfile_1520791_720Wx540H_retina.png",
         "image_source": "Official Baumer PF20H hygienic FlexFlow product image; representative PF20 family variant.",
     },
@@ -613,7 +613,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Family-level portfolio entry with a clearly labelled example article",
         "article_number_status": "Family entry; the cited 0–4 bar article is an example variant only",
         "cova_starter": "If product build-up or cleaning residue makes a conventional pressure port difficult to keep clean, would this PBMN’s flush hygienic diaphragm and G 1/2 A hygienic connection suit your process better?",
-        "competitors": ["ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "VEGA VEGABAR 82", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
+        "competitors": ["WIKA UPT-21"],
         "image": "https://media.baumer.com/mamfile_238713_720Wx540H_retina.png",
         "image_source": "Official Baumer flush-membrane pressure sensor product image; representative PBMN flush family.",
     },
@@ -708,7 +708,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked",
         "article_number_status": "Family entry; exact probe, display and output configuration required",
         "cova_starter": "If you need to distinguish products or control chemical concentration in-line, could the PAC50S’s 1 µS/cm sensitivity and programmable concentration measurement help you identify media changes earlier?",
-        "competitors": ["Endress+Hauser Indumax CLS54D", "Endress+Hauser Memosens CLS82E", "Yokogawa ISC40"]
+        "competitors": ["Endress+Hauser Smartec CLD18", "Endress+Hauser Indumax CLS54D"]
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
@@ -2047,29 +2047,32 @@ COMPETITOR_PRODUCTS.update({
     },
     
     "WIKA UPT-21": {
-        "name": "WIKA UPT-21 universal process transmitter with flush diaphragm",
+        "name": "WIKA UPT-21 flush-diaphragm process transmitter",
         "manufacturer": "WIKA",
         "family": "Flush-diaphragm process pressure transmitter",
         "image": "https://www.lesman.com/media/catalog/product/5/0/500-wika-52859841-upt-21-universal-pressure-transmitter-display.jpg?bg-color=255%2C255%2C255&canvas=500%3A500&fit=bounds&height=500&quality=80&width=500",
-        "image_source": "Lesman distributor product photograph identified as WIKA UPT-21",
+        "image_source": "Distributor product photograph identified as WIKA UPT-21",
         "points": [
-            "UPT-21 is the flush-diaphragm member of WIKA's universal process transmitter family and is offered for process, pharmaceutical, hygienic and food applications.",
-            "An integrated 4½-digit LCD is an option; the transmitter supports 4–20 mA and 4–20 mA with HART.",
-            "A strong process-transmitter comparison for PFMN/PBMN, but the LCD is not a touchscreen and the selected diaphragm seal and process connection determine hygienic suitability."
+            "UPT-21 is WIKA's flush-diaphragm process transmitter; UPT-20 is the separate version with a conventional pressure port.",
+            "The UPT-21 is offered with G 1/2 B and G 1 flush connections, including hygienic connection variants; seal and temperature capability depend on the selected configuration.",
+            "It is a close PBMN comparison because both use a flush diaphragm and provide a pressure-transmitter output."
         ],
         "specs": {
-            "Measuring principle": "Piezoresistive metallic measuring cell",
-            "Process connection": "Flush diaphragm; hygienic connection options including G 1 / G 1/2 variants",
-            "Display": "Optional integrated 4½-digit LCD",
-            "Output": "4–20 mA; 4–20 mA with HART (variant-dependent)",
-            "Accuracy": "0.15 % of span (standard)",
-            "Turndown": "20:1 stated on WIKA product page; verify exact datasheet revision",
-            "Wetted material": "Stainless steel; UPT-21 seal options include NBR, EPDM and FKM"
+            "Measuring principle": "Piezoresistive",
+            "Measuring range": "UPT-21 gauge ranges up to 600 bar; exact range depends on configuration",
+            "Accuracy": "0.15 % of span standard; 0.1 % and 0.2 % options listed in family literature",
+            "Turndown": "Up to 5:1 while maintaining stated specifications; higher turndown may restrict basic accuracy",
+            "Process connection": "Flush diaphragm; G 1/2 B and G 1 options, including hygienic connection",
+            "Process temperature": "Up to +150 °C for specified EHEDG / advanced EPDM connection; other seals have lower limits",
+            "Output / communication": "4–20 mA; 4–20 mA HART (variant-dependent)",
+            "Display": "Optional 4½-digit LCD",
+            "Ingress protection": "IP66/IP67",
+            "Wetted material / seals": "Stainless steel; UPT-21 seal options include NBR, EPDM and FKM"
         },
         "source_url": "https://www.wika.com/en-gb/upt_20_upt_21.WIKA",
         "source_label": "WIKA UK — UPT-20 / UPT-21 product page and PE 86.05 datasheet",
-        "evidence_status": "Official WIKA UK product page and manufacturer datasheet checked; display and flush options are configuration-dependent",
-        "comparison_note": "One of the closer process-instrument comparisons for PFMN/PBMN because UPT-21 offers a flush diaphragm, process-transmitter functionality and an optional local display. It does not have the Baumer touchscreen interface; compare the actual hygienic fitting, seal, range, wetted materials and display option."
+        "evidence_status": "Official WIKA UK product page and manufacturer PE 86.05 data checked",
+        "comparison_note": "Primary PBMN candidate: UPT-21 shares the flush-diaphragm pressure-transmitter architecture and offers hygienic G 1 connections. Its range can extend beyond PBMN's 400 bar family maximum, but compare the selected range, seal, process temperature and accuracy. The optional LCD is not a touchscreen."
     },
     "Yokogawa EJA530E": {
         "name": "Yokogawa EJA530E in-line gauge pressure transmitter",
@@ -2521,6 +2524,61 @@ COMPETITOR_PRODUCTS.update({
         "evidence_status": "Official Yokogawa UK product page and manufacturer general specifications checked",
         "comparison_note": "Strong same-principle competitor for PAC50S/AFI4 because both use inductive conductivity measurement. The ISC40 is a sensor that requires a separate analyser/transmitter, whereas Baumer PAC50S integrates its measurement and IO-Link interface; compare the complete measurement system, conductivity range, temperature, process fitting and concentration functionality."
     }
+    "Siemens SITRANS FM100": {
+        "name": "Siemens SITRANS FM100 compact electromagnetic flowmeter",
+        "manufacturer": "Siemens",
+        "family": "Compact electromagnetic flowmeter with integrated temperature measurement",
+        "image_source": "No manufacturer image URL recorded in this comparison entry.",
+        "points": [
+            "FM100 combines electromagnetic flow measurement and an integrated PT1000 temperature sensor in one compact instrument, with IO-Link.",
+            "Siemens lists DN15, DN20, DN25 and DN50 sizes, a flow range of 0.015–650 l/min and accuracy below ±0.8 % of reading plus 0.5 % of full scale.",
+            "This is a functional PFT23 alternative for conductive liquids where combined flow and temperature data matter; it does not share PFT23's thermal measuring principle or Glycol Smart Adaptation."
+        ],
+        "specs": {
+            "Measuring principle": "Electromagnetic",
+            "Measurement": "Volumetric flow and temperature",
+            "Nominal sizes": "DN15, DN20, DN25, DN50",
+            "Flow range": "0.015–650 l/min",
+            "Accuracy": "<±0.8 % of reading + 0.5 % of full scale",
+            "Process temperature": "−20…+70 °C",
+            "Maximum operating pressure": "16 bar",
+            "Temperature measurement": "Integrated PT1000",
+            "Communication": "IO-Link; two configurable outputs",
+            "Wetted material": "Stainless steel 1.4404",
+            "Ingress protection": "IP67"
+        },
+        "source_url": "https://www.siemens.com/en-gb/products/sitrans/fm100/",
+        "source_label": "Siemens — SITRANS FM100 product page",
+        "evidence_status": "Official Siemens product page checked",
+        "comparison_note": "Closest compact all-in-one functional candidate found for PFT23 because both provide flow and temperature from one device and support IO-Link. FM100 uses electromagnetic measurement and requires a sufficiently conductive liquid; it is not a like-for-like replacement for PFT23's thermal measurement, oil capability or glycol-specific adaptation. Its published process-temperature ceiling is also lower."
+    },
+    "Endress+Hauser Smartec CLD18": {
+        "name": "Endress+Hauser Smartec CLD18 compact conductivity measuring system",
+        "manufacturer": "Endress+Hauser",
+        "family": "Integrated toroidal / inductive conductivity measuring system",
+        "image_source": "No manufacturer image URL recorded in this comparison entry.",
+        "points": [
+            "CLD18 combines the inductive conductivity sensor and transmitter in one compact hygienic measuring system, making its overall architecture a closer PAC50S comparison than a sensor-only probe.",
+            "It is designed for beverage applications, CIP return monitoring, concentration control, product monitoring and leakage monitoring.",
+            "Its measuring range is 200 µS/cm–1000 mS/cm; PAC50S reaches down to 1 µS/cm, so CLD18 is not suitable for the full low-conductivity range covered by PAC50S."
+        ],
+        "specs": {
+            "Measuring principle": "Toroidal / inductive conductivity",
+            "Measuring range": "200 µS/cm…1000 mS/cm",
+            "Process temperature": "−10…+110 °C; sterilisation up to 130 °C for max. 60 min at 6 bar abs",
+            "Process pressure": "13 bar abs up to 50 °C; 7.75 bar abs at 110 °C",
+            "Temperature sensor": "Pt1000, Class B",
+            "Response time": "Conductivity t95 <1.5 s; temperature t90 <50 s",
+            "Outputs / communication": "0/4–20 mA; optional IO-Link",
+            "Wetted material": "FDA-certified virgin PEEK sensor; 316L process connection; EPDM seal",
+            "Hygienic approvals": "3-A; EHEDG; food-contact compliance",
+            "Application": "Hygienic beverage processing, CIP control, concentration and phase separation"
+        },
+        "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
+        "source_label": "Endress+Hauser — Smartec CLD18 product page and technical information",
+        "evidence_status": "Official Endress+Hauser product page and published technical data checked",
+        "comparison_note": "Primary PAC50S functional comparison: both are compact integrated inductive conductivity systems for hygienic process monitoring. CLD18 has the same broad sensing principle and integrated transmitter architecture, but its 200 µS/cm lower limit is far above PAC50S's 1 µS/cm; its standard process-temperature limit is also lower. Check the actual medium, concentration curve, process fitting and IO-Link option."
+    },
 })
 
 
@@ -2573,6 +2631,10 @@ COMPARISON_RELATIONSHIPS = {
     ("PLP70S", "VEGA VEGAPULS C 21"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
     ("PLP70S", "Endress+Hauser Micropilot FMR20B"): "Different measuring principle — non-contact radar rather than potentiometric measurement.",
     ("PFMN", "Endress+Hauser Cerabar PMP43"): "Strong functional/application match — hygienic flush-membrane pressure transmitter, with important measuring-range and configuration differences.",
+    ("PBMN", "WIKA UPT-21"): "Strong flush-diaphragm pressure-transmitter match — verify exact range, hygienic connection, seal, temperature and output configuration.",
+    ("PFT23", "Siemens SITRANS FM100"): "Functional alternative — both combine flow and temperature measurement with IO-Link, but FM100 is electromagnetic rather than thermal and has no published Glycol Smart Adaptation.",
+    ("PAC50S", "Endress+Hauser Smartec CLD18"): "Closest integrated-system functional match — both use inductive conductivity measurement; CLD18 has a much higher minimum conductivity and lower standard process-temperature ceiling.",
+    ("PAC50S", "Endress+Hauser Indumax CLS54D"): "Same inductive conductivity principle and hygienic application fit, but CLS54D is a sensor requiring a compatible transmitter rather than an integrated compact unit."
     ("PF75H", "Endress+Hauser Promag H 500"): "Same electromagnetic measuring principle — hygienic flowmeter comparison; verify configuration, range and approvals.",
     ("PF75S", "Endress+Hauser Promag W 300"): "Same electromagnetic measuring principle — industrial flowmeter comparison; verify configuration and range.",
     ("TCR6", "Endress+Hauser iTHERM TM131"): "Comparable industrial RTD assembly — verify sensor element, thermowell, connection and transmitter configuration.",
