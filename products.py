@@ -519,6 +519,7 @@ BAUMER_PRODUCTS = {
             "Baumer lists two individually adjustable switching outputs with IO-Link; an optional 360° multicolour process display is available.",
         ],
         "specs": {
+            "Measuring principle": "Dielectric-constant-based bubble detection (DC value)",
             "Measuring task": "Air and gas bubble detection in liquid media",
             "Media dielectric constant": "DK > 1.5",
             "Variants": "PAD20H hygienic; PAD20S industrial",
@@ -632,7 +633,7 @@ BAUMER_PRODUCTS = {
             "The family combines conductivity, temperature, 4–20 mA and IO-Link data; process conditions and selected output configuration must be checked."
         ],
         "specs": {
-            "Measuring principle": "Conductivity measurement",
+            "Measuring principle": "Inductive conductivity",
             "Minimum measurable conductivity": "1 µS/cm",
             "Maximum measuring span": "1000 mS/cm",
             "Maximum measuring error": "≤ ±2.0 % of measured value ±15 µS/cm",
@@ -667,7 +668,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Official Baumer family page and datasheet checked",
         "article_number_status": "Family entry; exact probe, display and output configuration required",
         "cova_starter": "If you need to distinguish products or control chemical concentration in-line, could the PAC50S’s 1 µS/cm sensitivity and programmable concentration measurement help you identify media changes earlier?",
-        "competitors": ["Endress+Hauser Memosens CLS82E"]
+        "competitors": ["Endress+Hauser Indumax CLS54D", "Endress+Hauser Memosens CLS82E"]
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
@@ -1866,7 +1867,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
         "source_label": "Endress+Hauser — Memosens CLS82E",
         "evidence_status": "Official manufacturer product page and technical information checked",
-        "comparison_note": "Closest E+H contacting-conductivity comparison for PAC50S. Both cover low-conductivity process media, but CLS82E is a four-electrode Memosens sensor while PAC50S provides its own integrated measurement/transmitter and IO-Link/analogue options. Compare the full concentration, temperature, pressure, connection and integration requirements."
+        "comparison_note": "Functional alternative only, not a same-principle equivalent. CLS82E uses contacting four-electrode conductive measurement, whereas PAC50S uses inductive measurement. The published conductivity ranges overlap at the low end, but compare the actual medium, fouling risk, conductivity range, installation, temperature/pressure limits and transmitter architecture before treating them as alternatives."
     },
     "Endress+Hauser Indumax CLS54D": {
         "name": "Endress+Hauser Indumax CLS54D",
