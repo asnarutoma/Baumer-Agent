@@ -289,12 +289,13 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(find_competitor_product("VEGAPOINT 21")["name"], "VEGA VEGAPOINT 21")
 
 
-    def test_comparison_normalises_equivalent_specification_labels(self):
+    def test_comparison_keeps_ambiguous_temperature_labels_separate(self):
         from battlecard import _comparison_specs
         baumer = {"family": "Temperature", "specs": {"Process temperature": "−50 to +125 °C"}}
         competitor = {"family": "Temperature", "specs": {"Temperature range": "−30 to +250 °C"}}
         self.assertIn("Process temperature", _comparison_specs(baumer))
-        self.assertIn("Process temperature", _comparison_specs(competitor))
+        self.assertIn("Temperature range", _comparison_specs(competitor))
+        self.assertNotIn("Process temperature", _comparison_specs(competitor))
 
     def test_generated_battlecard_shows_all_manufacturer_sources(self):
         baumer = find_baumer_product("PP56H")
