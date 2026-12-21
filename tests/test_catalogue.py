@@ -321,7 +321,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("±0.1–0.25 % FSR", pbmh["Maximum measuring error"])
 
         tcr6 = BAUMER_PRODUCTS["TCR6"]["specs"]
-        self.assertIn("−50 to +400 °C", tcr6["Temperature range"])
+        self.assertIn("−50 to +400 °C", tcr6["Process temperature"])
         self.assertIn("+600 °C", tcr6["Temperature range"])
         self.assertIn("Ø4–10 mm", tcr6["Sensor tube diameters"])
 
