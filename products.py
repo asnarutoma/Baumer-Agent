@@ -11,8 +11,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LBFS-2",
         "family": "Level",
         "part": "Product family — select exact article number for application",
-        "image": "https://static-data2.manualslib.com/product-images/905/2001990/baumer-cleverlevel-lbfs-series.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Point-level detection using Baumer CleverLevel frequency-sweep technology.",
         "points": [
             "The LBFS-2 datasheet publishes connection-specific process limits: the 150 °C and 100 bar maxima are not valid for every connection or at the same time.",
@@ -80,8 +79,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LBFI",
         "family": "Level",
         "part": "Family entry — see official product selector for article variants",
-        "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfi-21.010.g07020.1.0000.0.png",
-        "image_source": "Distributor product photograph; exact LBFI family variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "CleverLevel point-level sensor variant for applications with frequent media changes.",
         "points": [
             "Baumer's official product page identifies LBFI under the CleverLevel point-level range.",
@@ -117,8 +115,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel LFFS",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "https://ifdesign.com/ifservice/47369/107884/00000000-0000-0000-0000-000000000000/02_LFFS_5788-1-DCH.jpg",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "CleverLevel point-level sensor variant for high-temperature applications.",
         "points": [
             "Baumer lists process temperatures up to 200 °C for the LFFS family.",
@@ -168,8 +165,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel PL20",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "https://static.wixstatic.com/media/1a5f78_883876526692449d8087f9735eaeb2c0~mv2.png/v1/fill/w_720%2Ch_540%2Cal_c%2Cq_90%2Cenc_avif%2Cquality_auto/1a5f78_883876526692449d8087f9735eaeb2c0~mv2.png",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "CleverLevel point-level sensor family for frequent media changes, with IO-Link and analogue-output variants described by Baumer.",
         "points": [
             "Baumer lists two adjustable switching outputs plus IO-Link for the PL20 / LBFx Ex family group.",
@@ -200,8 +196,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiLevel PLP70",
         "family": "Level",
         "part": "Family entry — select exact article number",
-        "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Continuous potentiometric level measurement for conductive media, including foaming, pasty and adhering homogeneous media.",
         "points": [
             "Baumer specifies suitability for conductive media with conductivity above 5 µS/cm.",
@@ -230,8 +225,7 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PF20",
         "family": "Flow",
         "part": "Family entry — select exact article number",
-        "image": "https://www.profess.cz/resource/1533196441924/pci/849/12393/13651/flexflow-pf20s.webp",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Flow-rate sensor family for aqueous media in closed systems, for hygienic and industrial applications.",
         "points": [
             "Baumer describes PF20 for aqueous media in closed systems, independent of conductivity.",
@@ -264,8 +258,7 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PFT23",
         "family": "Flow",
         "part": "Family entry — select exact article number",
-        "image": "https://media.baumer.com/mamfile_2287581_720Wx540H_c.png",
-        "image_source": "Official Baumer PFT23 product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Compact sensor combining flow-rate and temperature measurement, including water-glycol applications.",
         "points": [
             "Baumer identifies PFT23 for flow-rate measurement and temperature monitoring in one sensor.",
@@ -311,8 +304,7 @@ BAUMER_PRODUCTS = {
         "name": "FlexFlow PF20S",
         "family": "Flow",
         "part": "Product family — select exact PF20S article and output configuration",
-        "image": "https://media.baumer.com/mamfile_1520792_720Wx540H_retina.png",
-        "image_source": "Official Baumer FlexFlow PF20S product photograph",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Calorimetric flow and temperature sensor family; capabilities and outputs vary by article.",
         "points": [
             "Baumer PF20S documentation lists a water flow-velocity range of 10–400 cm/s.",
@@ -348,8 +340,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiTemp TE2 compact temperature transmitter",
         "family": "Temperature",
         "part": "Family entry — example article TE2-1.3.7020.0050.0",
-        "image": "https://gtsgauges.com.au/cdn/shop/products/baumer-te2-temperature-transmitter.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Compact temperature transmitter with Pt100 sensing and 4–20 mA output in the cited example configuration.",
         "points": [
             "The cited Baumer GB example article specifies a process temperature range of −50 to 125 °C.",
@@ -386,8 +377,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiPress PBMH autoclavable",
         "family": "Pressure",
         "part": "Product code family: PBMH-2############200#",
-        "image": "https://img.directindustry.com/images_di/photo-g/179-12707881.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Fully autoclavable pressure transmitter for hygienic applications and common sterilisation processes.",
         "points": [
             "Baumer's datasheet describes the product as fully autoclavable.",
@@ -425,8 +415,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiPress PFMN",
         "family": "Pressure",
         "part": "Family format: PFMN-##.###.####.####.####",
-        "image": "https://img.directindustry.com/images_di/photo-g/179-19475781.jpg",
-        "image_source": "DirectIndustry product photograph of Baumer CombiPress PFMN; product family image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Fully welded pressure transmitter with flush membrane and touchscreen.",
         "points": [
             "Baumer's datasheet identifies a flush-membrane design and cavity-free process connection.",
@@ -470,8 +459,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer DLM20 force sensor family",
         "family": "Force",
         "part": "Product family — BU button, SO screw-on and IN inline designs; choose force range and mechanical variant",
-        "image": "https://media.baumer.com/mamfile_1640365_720Wx540H_retina.png",
-        "image_source": "Official Baumer DLM20-BU family image; representative of the DLM20 family",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Compact strain-gauge force sensor family with button, screw-on and inline designs.",
         "points": [
             "Baumer documentation shows DLM20 variants spanning 50 to 2000 N; available force steps depend on the design and variant.",
@@ -510,8 +498,7 @@ BAUMER_PRODUCTS = {
         "name": "PAD20H/S bubble detector",
         "family": "Liquid analysis",
         "part": "Family variants: PAD20H (hygienic), PAD20S (industrial)",
-        "image": "https://media.baumer.com/mamfile_2095559_720Wx540H_retina.png",
-        "image_source": "Official Baumer PAD20 product photograph",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Analysis sensor for detecting air and gas bubbles in liquid media.",
         "points": [
             "Baumer describes PAD20H/S as suitable for hygienic and industrial applications, including media from liquid to viscous.",
@@ -546,8 +533,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer PBMN flush-membrane pressure sensor",
         "family": "Pressure",
         "part": "Product family — select pressure range, pressure type, process connection and output",
-        "image": "https://www.instronline.com/product_image/1786.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Hygienic pressure sensor family with flush diaphragm and configurable pressure ranges and process connections.",
         "points": [
             "Baumer lists PBMN Flush family measuring ranges from −1…0 bar through 0…400 bar.",
@@ -582,8 +568,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer PP56H hygienic pressure sensor",
         "family": "Pressure",
         "part": "Product family — select pressure range, pressure type, hygienic connection and output",
-        "image": "https://www.willsensors.com/web/image/product.template/7208/image_1024?unique=fac1633",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Fully welded hygienic pressure sensor family with flush diaphragm and touchscreen display.",
         "points": [
             "Baumer lists the PP56H family pressure measuring range as −1…60 bar and precision class ≤0.3 % FS.",
@@ -624,8 +609,7 @@ BAUMER_PRODUCTS = {
         "name": "Baumer PAC50S conductivity sensor",
         "family": "Liquid analysis",
         "part": "Product family — PAC50S standard variant; select probe length, orientation, display and output configuration",
-        "image": "https://www.baumer.com/medias/sys_master/images/images/h21/hbd/9213149347870/PAC50-Produktrendering-bg-screen.png",
-        "image_source": "Official Baumer PAC50 product rendering",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Conductivity and temperature sensor for media differentiation and programmable concentration measurement.",
         "points": [
             "Baumer specifies conductivity measurement from a minimum of 1 µS/cm up to a maximum measuring span of 1000 mS/cm.",
@@ -674,8 +658,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiLyz AFI4 conductivity sensor",
         "family": "Liquid analysis",
         "part": "AFI4 family — select exact configuration",
-        "image": "https://static.ticimax.cloud/cdn-cgi/image/width%3D-%2Cquality%3D85/59328/uploads/urunresimleri/buyuk/afi4-5830.4002.0200-baumer-iletkenlik--f79e-2.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Inductive conductivity and concentration measurement for liquid process analysis.",
         "points": [
             "Baumer's AFI4 datasheet lists 14 selectable conductivity ranges, from a minimum measurable conductivity of 50 µS/cm to a maximum measuring span of 1000 mS/cm.",
@@ -834,8 +817,7 @@ BAUMER_PRODUCTS = {
         "name": "CleverLevel PL20H",
         "family": "Level",
         "part": "PL20H — adaptive trigger variant",
-        "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
-        "image_source": "Official Baumer CleverLevel PL20 family image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "CleverLevel variant with adaptive trigger, analogue output and IO-Link.",
         "points": [
             "Baumer lists adaptive and window trigger modes, with analogue output capability.",
@@ -868,8 +850,7 @@ BAUMER_PRODUCTS = {
         "name": "CombiLevel PLP70S",
         "family": "Level",
         "part": "PLP70S family — exact rod length and output configuration required",
-        "image": "https://media.baumer.com/mamfile_1945086_720Wx540H_c.png",
-        "image_source": "Official Baumer CombiLevel product image (representative family image)",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "summary": "Potentiometric continuous level sensor for homogeneous conductive media, including low-conductivity applications.",
         "points": [
             "Baumer specifies a 200–3000 mm measuring range and media conductivity of at least 5 µS/cm.",
@@ -917,8 +898,7 @@ COMPETITOR_PRODUCTS = {
     "E+H Liquiphant FTL33": {
         "name": "Endress+Hauser Liquiphant FTL33",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.uk.endress.com/__image/a/563412/k/95ff70fd46b849a89653d4b8dfca7edc6e0c84aa/ar/1-1/w/100/t/jpg/b/ffffff/n/true/fn/Liquiphant_FTL33_PP_1.jpg",
-        "image_source": "Official Endress+Hauser FTL33 product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic vibronic point-level switch",
         "points": [
             "Designed specifically for hygienic food and beverage liquid applications, including overfill and pump dry-run protection.",
@@ -953,8 +933,7 @@ COMPETITOR_PRODUCTS = {
     "E+H Liquiphant FTL50H": {
         "name": "Endress+Hauser Liquiphant FTL50H",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.uk.endress.com/__image/a/32864/k/88bc6c81f051aa9f0c1053e1c6725e3c4682afe6/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/Liquiphant_FTL50H_PP_1.jpg",
-        "image_source": "Official Endress+Hauser FTL50H product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic / hazardous-area vibronic point-level switch",
         "points": [
             "Premium point-level switch for liquids, particularly food, beverage and life-science applications, with a completely welded housing concept.",
@@ -991,8 +970,7 @@ COMPETITOR_PRODUCTS = {
     "ifm LMH610": {
         "name": "ifm LMH610 high-temperature point-level sensor",
         "manufacturer": "ifm",
-        "image": "https://media.ifm.com/dam/019ef143-206a-76c4-89b0-12b6f8831e18/original%2Cf_avif%2Cw_576%2Ch_576%2Cbc_white/LMH610.avif",
-        "image_source": "Official ifm LMH610 product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "High-temperature impedance-spectroscopy point-level sensor",
         "points": [
             "LMH610 is part of ifm's LMH family for hygienic level control in liquids, viscous media and bulk materials.",
@@ -1047,8 +1025,7 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGABAR 28": {
         "name": "VEGA VEGABAR 28 pressure sensor",
         "manufacturer": "VEGA",
-        "image": "https://www.vega.com/-/media/images/products/sensors/p-vegabar-28-ab-m.png",
-        "image_source": "Official VEGA VEGABAR 28 product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Pressure transmitter with switching function",
         "points": [
             "VEGA describes VEGABAR 28 as a universal pressure sensor for gases, vapours and liquids, using a ceramic measuring cell.",
@@ -1087,8 +1064,7 @@ COMPETITOR_PRODUCTS = {
     "E+H Liquiphant FTL31": {
         "name": "Endress+Hauser Liquiphant FTL31",
         "manufacturer": "Endress+Hauser",
-        "image": "https://static-eu-data.manualslib.com/product-images/563/183464/endress-hauser-liquiphant-ftl31-switch.jpg",
-        "image_source": "ManualsLib product photograph of Endress+Hauser Liquiphant FTL31",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Vibronic point-level switch",
         "points": [
             "Endress+Hauser describes FTL31 as a vibronic point-level switch for liquids.",
@@ -1125,8 +1101,7 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGAPOINT 21": {
         "name": "VEGA VEGAPOINT 21",
         "manufacturer": "VEGA",
-        "image": "https://www.vega.com/-/media/images/products/sensors/p-vegapoint-21-ab-m.png?hash=0B3464529A1C3642BD0F8C20328A80A9&mh=800&mw=800",
-        "image_source": "Official VEGA VEGAPOINT 21 product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Capacitive point-level switch",
         "points": [
             "VEGA describes VEGAPOINT 21 as a compact capacitive limit switch for water-based liquids.",
@@ -1167,8 +1142,7 @@ COMPETITOR_PRODUCTS = {
     "IFM SI5000": {
         "name": "ifm SI5000 flow monitor",
         "manufacturer": "ifm",
-        "image": "https://media.automation24.com/Artikelbilder/Shop800px/100589_1.jpg",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Thermal flow monitor",
         "points": [
             "ifm lists SI5000 for monitoring liquids and gases in pipes.",
@@ -1250,8 +1224,7 @@ COMPETITOR_PRODUCTS = {
     "WIKA TR21-A": {
         "name": "WIKA TR21-A miniature resistance thermometer",
         "manufacturer": "WIKA",
-        "image": "https://www.wika.co.jp/upload/WIKA_Thumbnails/Product-Detail-Large/PIC_PR_TR21_A_de_de_29082.jpg.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Sanitary resistance thermometer",
         "points": [
             "WIKA describes TR21-A for sanitary applications including food, beverage, bio and pharmaceutical production.",
@@ -1280,8 +1253,7 @@ COMPETITOR_PRODUCTS = {
     "HBM C9C": {
         "name": "HBK / HBM C9C force transducer",
         "manufacturer": "HBK (HBM)",
-        "image": "https://www.hbm.com/fileadmin/mediapool/images/products/sensors/force/for-c9c-teaser.png",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Force transducer",
         "points": [
             "HBM's C9C datasheet includes a 100 N nominal-force version.",
@@ -1322,8 +1294,7 @@ COMPETITOR_PRODUCTS = {
     "ifm LMT104": {
         "name": "ifm LMT104 hygienic point-level sensor",
         "manufacturer": "ifm",
-        "image": "https://media.automation24.com/Artikelbilder/Shop800px/101609_2.jpg",
-        "image_source": "Automation24 product photograph; model LMT104",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Capacitive hygienic point-level sensor (LMT series)",
         "points": [
             "ifm identifies LMT104 as a hygienic point-level sensor for liquids, viscous media and powders, with deposit and foam suppression.",
@@ -1376,8 +1347,7 @@ COMPETITOR_PRODUCTS = {
     "ifm LMC502": {
         "name": "ifm LMC502 point-level sensor",
         "manufacturer": "ifm",
-        "image": "https://media.ifm.com/CIP/mediadelivery/rendition/fd8dfa03e79fdd4aab9547ea6a24f36a/-B1500-FJPG/LMC502",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Impedance spectroscopy point-level sensor",
         "points": [
             "ifm describes the LMC502 for level control in tanks and containers, including liquid and viscous media and bulk materials.",
@@ -1425,8 +1395,7 @@ COMPETITOR_PRODUCTS = {
     "SICK LFP Inox": {
         "name": "SICK LFP Inox level sensor",
         "manufacturer": "SICK",
-        "image": "https://cdn.sick.com/media/pim/7/17/417/IM0058417.png",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Guided-wave radar level sensor",
         "points": [
             "SICK describes LFP Inox for hygienic level measurement, with a rod probe that can be cut to length up to 4,000 mm.",
@@ -1460,8 +1429,7 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGAPULS C 21": {
         "name": "VEGA VEGAPULS C 21 radar level sensor",
         "manufacturer": "VEGA",
-        "image": "https://img.directindustry.com/images_di/photo-g/4560054-18519443.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Non-contact radar level sensor",
         "points": [
             "VEGA identifies VEGAPULS C 21 as a wired radar sensor for continuous level measurement.",
@@ -1495,8 +1463,7 @@ COMPETITOR_PRODUCTS = {
     "VEGA VEGABAR 38": {
         "name": "VEGA VEGABAR 38 pressure sensor",
         "manufacturer": "VEGA",
-        "image": "https://antletstech.com/cdn/shop/files/VEGA_VEGABAR_38_Pressure_sensor_with_switching_functionAedbfdb5ffd424fabb4c332b3eb32b0c04_1024x1024.webp?v=1730282037",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Pressure sensor with switching function",
         "points": [
             "VEGA's product overview lists VEGABAR 38 with a switching function and a 0.3 % deviation.",
@@ -1538,8 +1505,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Cerabar PMP23": {
         "name": "Endress+Hauser Cerabar PMP23 pressure transmitter",
         "manufacturer": "Endress+Hauser",
-        "image": "https://media.automation24.com/Artikelbilder/ShopWebP800px/106240_2.webp",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic pressure transmitter",
         "points": [
             "Endress+Hauser describes PMP23 as a compact absolute or gauge pressure transmitter for hygienic applications.",
@@ -1571,8 +1537,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Ceraphant PTP31B": {
         "name": "Endress+Hauser Ceraphant PTP31B pressure switch",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.quicktimeonline.com/assets/images/products/endress-hauser-ptp31b.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Electronic pressure switch",
         "points": [
             "Endress+Hauser describes PTP31B as a pressure switch for monitoring absolute and gauge pressure in gases, steam and liquids.",
@@ -1616,8 +1581,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser iTHERM TM311": {
         "name": "Endress+Hauser iTHERM CompactLine TM311",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.digikey.com/-/media/Images/Product%20Highlights/E/Endress%20Hauser/iTHERM%20CompactLine%20TM311%20Series%20Transmitters/Endress-Hauser-TM311-Temperature-Transmitters-large.jpg?la=en&ts=22c49367-435b-481c-997b-e9a21afd91a0",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic compact temperature sensor",
         "points": [
             "Endress+Hauser identifies TM311 as a process temperature sensor for hygienic and sterile applications.",
@@ -1653,8 +1617,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Picomag": {
         "name": "Endress+Hauser Picomag electromagnetic flowmeter",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.se.endress.com/__image/a/4396107/ar/16-9/w/800/t/jpg/b/ffffff/n/true/fn/Picomag%20%28DMA%29%20The%20economical%20flowmeter%20for%20process%20quality%20control%20and%20monitoring%20-%20PP01.jpg",
-        "image_source": "Product photograph located from product imagery search; verify exact configuration against the linked manufacturer page",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Compact electromagnetic flowmeter",
         "points": [
             "Endress+Hauser describes Picomag as a compact electromagnetic flowmeter for conductive liquids in secondary circuits.",
@@ -1689,8 +1652,7 @@ COMPETITOR_PRODUCTS = {
     "ifm SM6001": {
         "name": "ifm SM6001 magnetic-inductive flow meter",
         "manufacturer": "ifm",
-        "image": "https://res.cloudinary.com/allied-electronics-automation/image/upload/b_rgb%3AFFFFFF%2Cc_pad%2Cdpr_2.0%2Cf_auto%2Ch_400%2Cq_auto%2Cw_400/c_pad%2Ch_400%2Cw_400/71479568.jpg?_i=AB&pgw=1",
-        "image_source": "Product image located from manufacturer/distributor product imagery search; verify current image rights and exact variant",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Magnetic-inductive flow meter",
         "points": [
             "ifm describes SM6001 as measuring flow, consumption and medium temperature.",
@@ -1758,8 +1720,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Promag H 500": {
         "name": "Endress+Hauser Proline Promag H 500",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.endress.com/__image/a/1580860/k/d7023f7bf2d62add1bcf48785bf54088fd636f0f/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/Proline%20Promag%20H%20500%20%2F%205H5B%20with%20Tri-Clamp%20connections%20for%20the%20food%20%26%20beverages%20and%20life%20sciences%20industries%20-%20PP01.jpg",
-        "image_source": "Official Endress+Hauser product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic electromagnetic flowmeter",
         "points": [
             "Promag H 500 is designed for hygienic food, beverage and life-science applications, with CIP/SIP-cleanable wetted materials.",
@@ -1788,8 +1749,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Promag W 300": {
         "name": "Endress+Hauser Proline Promag W 300",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.uk.endress.com/__image/a/6298986/k/c29016f8fd45f864c994f0e597dadfa616ab242b/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/Proline%20Promag%20W%20300%20%205W3B%20with%20flange%20connections%20for%20the%20water%20%26%20wastewater%20industry%20-%20PP01.jpg",
-        "image_source": "Official Endress+Hauser product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Industrial electromagnetic flowmeter",
         "points": [
             "Promag W 300 is intended for industrial and municipal water and wastewater measurement.",
@@ -1845,8 +1805,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Memosens CLS82E": {
         "name": "Endress+Hauser Memosens CLS82E",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.endress.com/__image/a/9315777/k/0c3776a3cee3fab26a8e2f33c68f8501f4f0dbc4/ar/3-4/w/240/t/jpg/b/ffffff/n/true/fn/CLS82E-conductivity-sensor-12mm.jpg",
-        "image_source": "Official Endress+Hauser product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic 4-electrode conductive conductivity sensor",
         "points": [
             "CLS82E is a hygienic four-electrode contacting conductivity sensor for applications with widely varying conductivity.",
@@ -1872,8 +1831,7 @@ COMPETITOR_PRODUCTS = {
     "Endress+Hauser Indumax CLS54D": {
         "name": "Endress+Hauser Indumax CLS54D",
         "manufacturer": "Endress+Hauser",
-        "image": "https://www.endress.com/__image/a/23679/k/7ba0b6fb7981e557e542210a0dbf777fc1459063/ar/1-1/w/100/t/jpg/b/ffffff/n/true/fn/CLS54D_front.jpg",
-        "image_source": "Official Endress+Hauser product image",
+        "image_source": "No manufacturer-verified image stored for this exact product family; a neutral placeholder is shown",
         "family": "Hygienic inductive conductivity sensor",
         "points": [
             "CLS54D is an inductive/toroidal conductivity sensor designed for hygienic and sterile food, beverage and life-science applications.",
