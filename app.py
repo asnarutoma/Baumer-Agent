@@ -20,113 +20,45 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-      
-
-      :root {
-        --baumer-blue: #0045A5;
-        --baumer-blue-dark: #003B86;
-        --baumer-blue-light: #EEF5FB;
-        --ink: #15263a;
-        --muted: #68788b;
-        --line: #e4eaf1;
-        --surface: #ffffff;
-        --canvas: #f7f9fc;
-      }
-
-      html, body, [class*="css"] {
-        font-family: Arial, Helvetica, sans-serif;
-        color: var(--ink);
-      }
-      .stApp { background: #f5f7f9; }
-      [data-testid="stHeader"] { background: rgba(255,255,255,.92); }
-      [data-testid="stToolbar"] { right: 1rem; }
-      .block-container { max-width: 1180px; padding-top: 1.1rem; padding-bottom: 2.5rem; }
-
-      .topbar {
-        display:flex; align-items:center; justify-content:space-between;
-        padding: .8rem 0 1rem; border-top:6px solid var(--baumer-blue);
-        border-bottom:1px solid var(--line); margin-bottom:1.4rem;
-      }
-      .brand-lockup { display:flex; align-items:center; gap:11px; }
-      .brand-logo { display:block; width:145px; height:auto; object-fit:contain; }
-      .brand-tagline { color:#8290a0; font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; margin-top:4px; }
-      .topbar-right { color:#6b7b8e; font-size:.78rem; font-weight:600; letter-spacing:.04em; }
-
-      .hero { padding:.2rem 0 1.2rem; }
-      .eyebrow {
-        display:inline-flex; align-items:center; gap:8px; color:var(--baumer-blue);
-        font-size:.72rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase;
-        margin-bottom:.65rem;
-      }
-      .eyebrow-dot { width:7px; height:7px; background:#1786c9; border-radius:50%; display:inline-block; }
-      .hero h1 {
-        font-family: Arial, Helvetica, sans-serif; font-size:2.65rem; line-height:1.08;
-        letter-spacing:-.075em; color:#132b45; font-weight:700; margin:0 0 .55rem;
-      }
-      .hero p { color:#66778a; font-size:1rem; margin:0; max-width:700px; }
-      .stats { display:flex; gap:9px; flex-wrap:wrap; margin-top:1.15rem; }
-      .stat-pill {
-        border:1px solid #e1eaf3; background:#ffffff; color:#50647a; border-radius:4px;
-        padding:6px 11px; font-size:.74rem; font-weight:600;
-      }
-      .stat-pill strong { color:#0045A5; margin-right:4px; }
-
-      .section-heading { display:flex; align-items:center; gap:10px; margin:1.15rem 0 .7rem; }
-      .section-number {
-        width:25px; height:25px; display:inline-flex; align-items:center; justify-content:center;
-        border-radius:4px; background:#EEF5FB; color:#0045A5; font-size:.76rem; font-weight:700;
-      }
-      .section-title { font-family:Arial, Helvetica, sans-serif; font-size:1.08rem; font-weight:700; color:#263746; }
-      .section-hint { color:#8290a0; font-size:.78rem; margin-left:auto; }
-
-      div[data-testid="stSelectbox"] label { color:#43566b; font-size:.78rem; font-weight:700; }
-      div[data-testid="stSelectbox"] [data-baseweb="select"] > div {
-        border:1px solid #dbe5ef; border-radius:6px; min-height:45px; box-shadow:none;
-      }
-      div[data-testid="stSelectbox"] [data-baseweb="select"] > div:focus-within {
-        border-color:#3988c8; box-shadow:0 0 0 3px rgba(0,91,158,.09);
-      }
-      div[data-testid="stCaptionContainer"] p { color:#7a8999; font-size:.74rem; }
-
-      [data-testid="stVerticalBlockBorderWrapper"] {
-        border-color:#e3eaf2 !important; border-radius:8px !important;
-      }
-      .product-kicker { color:#7b8b9d; text-transform:uppercase; letter-spacing:.12em; font-size:.65rem; font-weight:700; }
-      .product-name { font-family:Arial, Helvetica, sans-serif; color:#263746; font-size:1.05rem; font-weight:700; margin:.2rem 0 .1rem; }
-      .product-family { color:#718196; font-size:.78rem; }
-      .mapped-chip {
-        display:inline-block; background:#edf6fd; color:#0045A5; border-radius:999px;
-        padding:4px 9px; font-size:.68rem; font-weight:700; margin-top:.45rem;
-      }
-      .unmapped-chip {
-        display:inline-block; background:#f2f4f7; color:#677587; border-radius:999px;
-        padding:4px 9px; font-size:.68rem; font-weight:700; margin-top:.45rem;
-      }
-
-      div.stButton > button[kind="primary"] {
-        background:#0045A5; color:white;
-        border:0; border-radius:6px; min-height:46px; font-weight:700;
-        box-shadow:none;
-      }
-      div.stButton > button[kind="primary"]:hover {
-        background:#003B86; border:0;
-        box-shadow:none;
-      }
-      .stDownloadButton button {
-        border-radius:6px !important; border-color:#cbdced !important;
-        color:#0045A5 !important; font-weight:700 !important;
-      }
-      [data-testid="stExpander"] { border:1px solid #e3eaf2; border-radius:7px; }
-      .footer-brand {
-        display:flex; align-items:center; gap:9px; color:#8290a0; font-size:.72rem;
-        padding-top:1rem; border-top:1px solid var(--line); margin-top:2rem;
-      }
-      .footer-brand strong { color:#0045A5; font-family:Arial, Helvetica, sans-serif; font-size:1rem; }
-      @media (max-width: 700px) {
-        .hero h1 { font-size:2.1rem; }
-        .topbar-right { display:none; }
-        .section-hint { display:none; }
-      }
+      :root { --baumer-blue:#0045A5; --baumer-blue-dark:#003B86; --ink:#263746; --muted:#6F7E8C; --line:#D9E1E8; --pale-blue:#F3F7FB; }
+      html, body, [class*="css"] { font-family:Arial, Helvetica, sans-serif; color:var(--ink); }
+      .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] { background:#FFFFFF !important; }
+      [data-testid="stHeader"] { border-bottom:0; }
+      [data-testid="stToolbar"] { right:1rem; }
+      .block-container { max-width:1120px; padding-top:1.15rem; padding-bottom:2.5rem; }
+      .topbar { display:flex; align-items:center; justify-content:space-between; padding:.25rem 0 1rem; border-bottom:1px solid var(--line); margin-bottom:1.65rem; background:#FFFFFF; }
+      .brand-lockup { display:flex; align-items:center; gap:16px; }
+      .brand-logo { display:block; width:150px; height:auto; object-fit:contain; background:#FFFFFF; }
+      .brand-tagline { color:#6F7E8C; font-size:.68rem; letter-spacing:.11em; text-transform:uppercase; }
+      .topbar-right { color:#788795; font-size:.72rem; font-weight:600; letter-spacing:.09em; text-transform:uppercase; }
+      .hero { padding:.1rem 0 1.15rem; }
+      .eyebrow { color:var(--baumer-blue); font-size:.68rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; margin-bottom:.45rem; }
+      .hero h1 { font-family:Arial, Helvetica, sans-serif; font-size:2.15rem; line-height:1.15; letter-spacing:-.035em; color:var(--baumer-blue); font-weight:600; margin:0 0 .4rem; }
+      .hero p { color:#687987; font-size:.94rem; margin:0; max-width:760px; line-height:1.55; }
+      .stats { display:flex; gap:22px; flex-wrap:wrap; margin-top:.85rem; }
+      .stat-pill { color:#71808D; font-size:.72rem; padding:0; border:0; background:transparent; }
+      .stat-pill strong { color:var(--baumer-blue); margin-right:4px; font-weight:700; }
+      .section-heading { display:flex; align-items:center; gap:10px; margin:1.45rem 0 .75rem; padding-bottom:.5rem; border-bottom:1px solid var(--line); }
+      .section-number { color:var(--baumer-blue); font-size:.72rem; font-weight:700; letter-spacing:.06em; }
+      .section-title { font-family:Arial, Helvetica, sans-serif; font-size:1rem; font-weight:700; color:#263746; }
+      .section-hint { color:#82909B; font-size:.72rem; margin-left:auto; }
+      div[data-testid="stSelectbox"] label { color:#4E5F6D; font-size:.73rem; font-weight:700; letter-spacing:.04em; }
+      div[data-testid="stSelectbox"] [data-baseweb="select"] > div { border:1px solid #CDD8E1; border-radius:2px; min-height:46px; box-shadow:none; background:#FFFFFF; }
+      div[data-testid="stSelectbox"] [data-baseweb="select"] > div:focus-within { border-color:var(--baumer-blue); box-shadow:0 0 0 2px rgba(0,69,165,.08); }
+      div[data-testid="stCaptionContainer"] p { color:#7A8792; font-size:.72rem; }
+      [data-testid="stVerticalBlockBorderWrapper"] { border-color:#DCE3E9 !important; border-radius:2px !important; box-shadow:none !important; }
+      .product-kicker { color:#788795; text-transform:uppercase; letter-spacing:.11em; font-size:.64rem; font-weight:700; }
+      .product-name { font-family:Arial, Helvetica, sans-serif; color:var(--baumer-blue); font-size:1.08rem; font-weight:700; margin:.2rem 0 .1rem; }
+      .product-family { color:#71808D; font-size:.76rem; }
+      .mapped-chip, .unmapped-chip { display:inline-block; background:var(--pale-blue); color:var(--baumer-blue); border-radius:2px; padding:3px 7px; font-size:.63rem; font-weight:700; margin-top:.4rem; }
+      .unmapped-chip { background:#F3F4F5; color:#677582; }
+      div.stButton > button[kind="primary"] { background:var(--baumer-blue); color:white; border:1px solid var(--baumer-blue); border-radius:2px; min-height:46px; font-weight:700; box-shadow:none; }
+      div.stButton > button[kind="primary"]:hover { background:var(--baumer-blue-dark); border-color:var(--baumer-blue-dark); box-shadow:none; }
+      .stDownloadButton button { border-radius:2px !important; border-color:#B8C8D7 !important; color:var(--baumer-blue) !important; font-weight:700 !important; background:#FFFFFF !important; }
+      [data-testid="stExpander"] { border:1px solid #DCE3E9; border-radius:2px; background:#FFFFFF; }
+      .footer-brand { display:flex; align-items:center; gap:12px; color:#82909B; font-size:.7rem; padding-top:1rem; border-top:1px solid var(--line); margin-top:2rem; background:#FFFFFF; }
+      .footer-brand strong { color:var(--baumer-blue); font-family:Arial, Helvetica, sans-serif; font-size:.95rem; }
+      @media (max-width:700px) { .hero h1 { font-size:1.8rem; } .topbar-right,.section-hint { display:none; } .brand-logo { width:125px; } }
     </style>
     """,
     unsafe_allow_html=True,
@@ -139,7 +71,7 @@ st.markdown(
         <img class="brand-logo" src="https://images.seeklogo.com/logo-png/44/1/baumer-logo-png_seeklogo-446989.png" alt="Baumer logo">
         <div class="brand-tagline">Passion for Sensors</div>
       </div>
-      <div class="topbar-right">PROCESS SENSOR INTELLIGENCE &nbsp; / &nbsp; UK + IRELAND</div>
+      <div class="topbar-right">Process automation sensors &nbsp; / &nbsp; UK + Ireland</div>
     </div>
     """,
     unsafe_allow_html=True,
@@ -148,13 +80,13 @@ st.markdown(
 st.markdown(
     f"""
     <div class="hero">
-      <div class="eyebrow"><span class="eyebrow-dot"></span> Sales enablement workspace</div>
-      <h1>Battlecard Studio</h1>
-      <p>Build clear, evidence-led product comparisons. Select a Baumer instrument, choose a competitor and generate a source-linked battlecard for your next customer conversation.</p>
+      <div class="eyebrow">Sales enablement workspace</div>
+      <h1>Product battlecard generator</h1>
+      <p>Build clear, evidence-led comparisons between Baumer instruments and competitor products. Select the two products below to prepare a source-linked battlecard for your next customer conversation.</p>
       <div class="stats">
-        <span class="stat-pill"><strong>{len(BAUMER_PRODUCTS)}</strong> Baumer product entries</span>
+        <span class="stat-pill"><strong>{len(BAUMER_PRODUCTS)}</strong> Baumer product families</span>
         <span class="stat-pill"><strong>{len(COMPETITOR_PRODUCTS)}</strong> competitor references</span>
-        <span class="stat-pill"><strong>Evidence-led</strong> technical comparisons</span>
+        <span class="stat-pill"><strong>Manufacturer-linked</strong> technical evidence</span>
       </div>
     </div>
     """,
