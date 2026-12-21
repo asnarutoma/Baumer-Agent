@@ -48,6 +48,10 @@ st.markdown(
       div[data-testid="stSelectbox"] [data-baseweb="select"] > div:hover { border-color:#9FB4C9; }
       div[data-testid="stSelectbox"] [data-baseweb="select"] > div:focus-within { border-color:var(--baumer-blue); box-shadow:0 0 0 3px rgba(0,69,165,.09); }
       div[data-testid="stCaptionContainer"] p { color:#7A8792; font-size:.72rem; }
+      [data-testid="stToggle"] { padding-top:.55rem; }
+      [data-testid="stToggle"] label { color:var(--ink) !important; }
+      [data-testid="stToggle"] [role="switch"][aria-checked="true"] { background-color:var(--ink) !important; border-color:var(--ink) !important; }
+      [data-testid="stToggle"] [role="switch"]:focus-visible { box-shadow:0 0 0 3px rgba(38,55,70,.14) !important; }
       [data-testid="stVerticalBlockBorderWrapper"] { border:1px solid #E2E8EF !important; border-radius:var(--radius) !important; box-shadow:0 5px 18px rgba(27,55,82,.045) !important; background:#FFFFFF !important; overflow:hidden; }
       [data-testid="stVerticalBlockBorderWrapper"] > div { border-radius:var(--radius) !important; }
       [data-testid="stExpander"] { border:1px solid #E2E8EF; border-radius:var(--radius-sm); background:#FFFFFF; overflow:hidden; }
