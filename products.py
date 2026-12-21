@@ -53,7 +53,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — LBFI-21.010.G07020.1.4000.0",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Source article: LBFI-21.010.G07020.1.4000.0",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"],
     },
     "LFFS": {
         "name": "CleverLevel LFFS",
@@ -77,7 +77,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"],
     },
     "PL20": {
         "name": "CleverLevel PL20",
@@ -102,7 +102,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — CleverLevel point-level sensors",
         "evidence_status": "Baumer family page checked",
         "article_number_status": "Family entry; exact configured article required",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502"],
     },
     "PLP70": {
         "name": "CombiLevel PLP70",
@@ -174,7 +174,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer — PFT23 flow-rate measurement",
         "evidence_status": "Baumer portfolio page checked",
         "article_number_status": "Family entry; exact configured article required",
-        "competitors": ["Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
     },
     "PF20S-11.010.T447.23.0.0000.0": {
         "name": "FlexFlow PF20S-11.010.T447.23.0.0000.0",
@@ -204,7 +204,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — PF20S-11.010.T447.23.0.0000.0",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Exact article number",
-        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38"],
+        "competitors": ["IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
     },
     "TE2": {
         "name": "CombiTemp TE2 compact temperature transmitter",
@@ -255,7 +255,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer datasheet — PBMH autoclavable",
         "evidence_status": "Official Baumer datasheet checked",
         "article_number_status": "Product-code family; complete order code required",
-        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "Endress+Hauser Ceraphant PTP31B"],
+        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38"],
     },
     "PFMN": {
         "name": "CombiPress PFMN",
@@ -280,7 +280,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer datasheet — PFMN",
         "evidence_status": "Official Baumer datasheet checked",
         "article_number_status": "Family format; complete order code required",
-        "competitors": [],
+        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38", "Endress+Hauser Ceraphant PTP31B"],
     },
     "DLM20-BU.101.CP3.M4": {
         "name": "DLM20-BU.101.CP3.M4 force sensor",
@@ -393,7 +393,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — PBMN-24B19RA21448202000",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Exact article number",
-        "competitors": [],
+        "competitors": ["Endress+Hauser Cerabar PMP23", "VEGA VEGABAR 38"],
     },
     "PP56H-2.BB81R.D214.812021.0010": {
         "name": "PP56H-2.BB81R.D214.812021.0010 pressure sensor",
@@ -419,7 +419,7 @@ BAUMER_PRODUCTS = {
         "source_label": "Baumer GB — PP56H-2.BB81R.D214.812021.0010",
         "evidence_status": "Specific official article page checked",
         "article_number_status": "Exact article number",
-        "competitors": [],
+        "competitors": ["VEGA VEGABAR 38", "Endress+Hauser Ceraphant PTP31B"],
     },
     "AFI4": {
         "name": "CombiLyz AFI4 conductivity sensor",
