@@ -543,5 +543,16 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("GS01E22A01-01EN.pdf", yokogawa["spec_sources"]["Accuracy"])
 
 
+    def test_competitor_specifications_are_complete_and_concise(self):
+        for key, product in COMPETITOR_PRODUCTS.items():
+            with self.subTest(competitor=key):
+                specs = product.get("specs", {})
+                self.assertGreaterEqual(len(specs), 12, f"{key} has too few specification fields")
+                words = sum(len(str(value).split()) for value in specs.values())
+                self.assertGreaterEqual(words, 60, f"{key} specification detail is too sparse")
+                self.assertLessEqual(words, 300, f"{key} specification detail is too verbose")
+                self.assertTrue(all(str(value).strip() for value in specs.values()))
+
+
 if __name__ == "__main__":
     unittest.main()
