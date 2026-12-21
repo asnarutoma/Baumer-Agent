@@ -346,7 +346,7 @@ BAUMER_PRODUCTS = {
         "cova_starter": "If you need a compact hygienic temperature measurement point, would the TE2’s choice of Pt100 or integrated 4–20 mA transmitter and configurable insertion length simplify your installation?",
         "competitors": ["WIKA TR21-A", "Endress+Hauser iTHERM TM311"],
     },
-    "PBMH-AUTOCLAVABLE": {
+    "PBMH": {
         "name": "CombiPress PBMH autoclavable",
         "family": "Pressure",
         "part": "Product code family: PBMH-2############200#",
