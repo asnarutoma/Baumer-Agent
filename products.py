@@ -2532,6 +2532,9 @@ COMPETITOR_PRODUCTS = {
         "specs": {
             "Measuring principle": "Vibronic / vibrating fork",
             "Application": "Point-level detection of liquids; hygienic, aseptic and hazardous-area applications",
+            "Density measurement option": "Separate density/concentration application using the FTL50H sensor with FML621 density computer; density-specific limits differ from point-level use",
+            "Product status": "Phase-out product; phase-out date November 2025; order stop February 2028; spares listed until May 2031",
+            "Successor": "Liquiphant FTL63; FTL43 also listed by Endress+Hauser as a successor",,
             "Process temperature": "−50 to +150 °C",
             "Process pressure": "Vacuum to 64 bar (−1 to +64 bar)",
             "Minimum medium density": "0.5 g/cm³; 0.4 g/cm³ optional",
@@ -2546,7 +2549,7 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
         "source_label": "Endress+Hauser UK — Liquiphant FTL50H",
-        "evidence_status": "Manufacturer UK product page and detailed specification table checked",
+        "evidence_status": "Re-verified against current Endress+Hauser UK specification table. Confirmed process limits, density function, certificates and product lifecycle: phase-out Nov 2025, order stop Feb 2028, spares through May 2031; FTL63/FTL43 listed as successors.",
         "spec_sources": {
             "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
@@ -2554,6 +2557,9 @@ COMPETITOR_PRODUCTS = {
             "Wetted material": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Hygienic approvals": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Measuring principle": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Density measurement option": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Product status": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
+            "Successor": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Application": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Ambient temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
             "Process connections": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-Liquiphant-FTL50H",
