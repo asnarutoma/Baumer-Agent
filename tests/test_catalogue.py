@@ -652,5 +652,19 @@ class CatalogueTests(unittest.TestCase):
 
 
 
+    def test_every_listed_candidate_pair_has_an_explicit_relationship_classification(self):
+        for baumer_key, product in BAUMER_PRODUCTS.items():
+            for competitor_key in product.get("competitors", []):
+                with self.subTest(baumer=baumer_key, competitor=competitor_key):
+                    self.assertIn((baumer_key, competitor_key), COMPARISON_RELATIONSHIPS)
+                    relationship = COMPARISON_RELATIONSHIPS[(baumer_key, competitor_key)].casefold()
+                    self.assertNotIn("not yet been classified", relationship)
+
+    def test_pad20_bubble_comparison_uses_correct_dielectric_principle(self):
+        note = COMPARISON_RELATIONSHIPS[("PAD20", "Endress+Hauser OUSAF13")].casefold()
+        self.assertIn("dielectric constant", note)
+        self.assertIn("optical", note)
+        self.assertNotIn("frequency-sweep", note)
+
 if __name__ == "__main__":
     unittest.main()
