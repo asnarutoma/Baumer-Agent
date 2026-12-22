@@ -2041,9 +2041,9 @@ BAUMER_PRODUCTS = {
             "Measuring principle": "Electromagnetic flow measurement",
             "Nominal diameter range": "DN3–DN100",
             "Flow velocity range (liquids)": "0.1–10 m/s",
-            "Flow rate range": "0–288 m³/h (maximum family envelope; actual range depends on DN and configuration)",
+            "Flow rate range": "0…288 m³/h across the family (maximum at largest DN); actual range depends on DN and configured measuring range",
             "Maximum flow velocity": "10 m/s",
-            "Minimum measuring span": "0–10.3 l/h",
+            "Minimum measuring span": "0…10.3 l/h (smallest DN, DN3)",
             "Medium conductivity": "≥5 µS/cm (closed systems)",
             "Maximum measuring error": "±0.5 % of reading standard; ±0.2 % of reading optional",
             "Repeatability": "≤0.1 % of reading",
@@ -2052,7 +2052,7 @@ BAUMER_PRODUCTS = {
             "Sampling interval": "≤200 ms",
             "Damping": "0.2–1000 s, adjustable",
             "Process temperature": "−20 to +100 °C; −20 to +150 °C for remote version with water (other media on request)",
-            "Process pressure": "−1 to +16 bar",
+            "Process pressure": "−1…+16 bar; ordering key specifies pressure class PN16"
             "SIP/CIP compatibility": "<30 min, generally at medium temperature up to 130 °C",
             "Process connections": "ISO 2852 Tri-Clamp / DIN 32676-B; BS 4825-3 (ASME BPE) / DIN 32676-C; SMS 1145 male thread; DIN 11851 dairy pipe connection; DIN EN 10357 series A (DIN 11850-2) weldable pipe end",
             "Connection-specific hygiene requirements": "DIN 11851 requires a special gasket from SKS Komponenten System or the Asepto Star k-flex seal from Kieselmann to maintain 3-A conformity; SMS 1145 is for COP (cleaning out of place) only",
@@ -2082,8 +2082,9 @@ BAUMER_PRODUCTS = {
             "Power-up time": "≤30 s standard; ≤15 min warm-up for calibration",
             "Protection class": "Class III",
             "Display": "Optional CombiView DFON graphical LCD; −9999 to 99999 display range; 22 mm max. digit height; polycarbonate; readability −10 to +70 °C; display operating range −20 to +80 °C; update ≤1 s max. / 0.3 s typical; units include m³/h, m/s, l/h, cm/s, °C and °F",
+            "Measuring Instrument Directive (MID)": "Without MID (ordering-key option)",
             "Calibration certificate": "2-point calibration standard; optional 3-, 5- or 10-point certificate",
-            "Compliance and approvals": "EMC IEC 61326-1 / EN 61326-1; 3-A (28-06); FDA conformity"
+            "Compliance and approvals": "EMC IEC 61326-1 / EN 61326-1; 3-A (28-06) available as an ordering-key approval option; FDA conformity"
         },
         "spec_sources": {
           "Measuring principle": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
@@ -2130,6 +2131,7 @@ BAUMER_PRODUCTS = {
           "Power-up time": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
           "Protection class": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
           "Display": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
+          "Measuring Instrument Directive (MID)": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
           "Calibration certificate": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf",
           "Compliance and approvals": "https://media.baumer.com/Baumer_PF75H_EN_20251202_DS.pdf"
 },
