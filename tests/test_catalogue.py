@@ -432,7 +432,7 @@ class CatalogueTests(unittest.TestCase):
         product = find_baumer_product("LBFS-2")
         html = _application_fit_html(product)
         self.assertIn("CleverLevel frequency-sweep", html)
-        self.assertIn("Connection-specific process limits", html)
+        self.assertIn("Connection-specific continuous process limits", html)
         self.assertIn("not an application approval", html)
 
     def test_generated_battlecard_shows_sources_and_unknown_values(self):
