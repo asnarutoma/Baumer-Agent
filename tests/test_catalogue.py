@@ -7,7 +7,7 @@ from battlecard import (
     find_baumer_product, find_competitor_product, generate_html,
     get_comparison_relationship,
 )
-from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS, COMPETITOR_BAUMER_DEFAULTS
+from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS, COMPETITOR_BAUMER_DEFAULTS, BAUMER_PRIMARY_MATCHES
 
 
 class CatalogueTests(unittest.TestCase):
@@ -600,6 +600,54 @@ class CatalogueTests(unittest.TestCase):
         si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
         self.assertIn("Switch-point accuracy", si)
         self.assertIn("Repeatability", si)
+
+
+    def test_primary_matchups_are_unique_and_application_led(self):
+        expected = {
+            "LBFS-2": "E+H Liquiphant FTL31",
+            "LBFI": "E+H Liquiphant FTL33",
+            "LFFS": "ifm LMH610",
+            "PL20": "VEGA VEGAPOINT 21",
+            "PBMH": "Endress+Hauser Cerabar PMP23",
+            "PFMN": "Endress+Hauser Cerabar PMP43",
+            "PBMN": "WIKA UPT-21",
+            "PP56H": "ifm PI2799",
+            "TE2": "WIKA TR21-A",
+            "TCR6": "Endress+Hauser iTHERM TM131",
+            "PF20": "ifm SA5000",
+            "PF20S": "IFM SI5000",
+            "PFT23": "Siemens SITRANS FM100",
+            "PF75H": "Endress+Hauser Promag H 500",
+            "PF75S": "KROHNE OPTIFLUX 1050",
+        }
+        self.assertEqual(expected, {key: BAUMER_PRIMARY_MATCHES[key] for key in expected})
+        for baumer_key, competitor_key in expected.items():
+            with self.subTest(baumer=baumer_key):
+                self.assertIn(competitor_key, BAUMER_PRODUCTS[baumer_key]["competitors"])
+                self.assertEqual(competitor_key, BAUMER_PRODUCTS[baumer_key]["competitors"][0])
+                self.assertEqual(baumer_key, COMPETITOR_BAUMER_DEFAULTS[competitor_key])
+
+        for category_keys in (
+            ("LBFS-2", "LBFI", "LFFS", "PL20"),
+            ("PBMH", "PFMN", "PBMN", "PP56H"),
+            ("TE2", "TCR6"),
+            ("PF20", "PF20S", "PFT23", "PF75H", "PF75S"),
+        ):
+            choices = [BAUMER_PRIMARY_MATCHES[key] for key in category_keys]
+            self.assertEqual(len(choices), len(set(choices)), f"Primary matchups are not unique: {category_keys}")
+
+    def test_level_matchups_distinguish_sensor_principles_and_capabilities(self):
+        self.assertIn("frequency sweep", BAUMER_PRODUCTS["LBFS-2"]["specs"]["Measuring principle"].casefold())
+        self.assertIn("adaptive", BAUMER_PRODUCTS["PL20"]["specs"]["Trigger modes"].casefold())
+        self.assertIn("two", BAUMER_PRODUCTS["PL20"]["specs"]["Switching outputs"].casefold())
+        self.assertIn("200", BAUMER_PRODUCTS["LFFS"]["specs"]["Process temperature"])
+        self.assertIn("capacitive", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
+        lffs_note = COMPARISON_RELATIONSHIPS[("LFFS", "ifm LMH610")].casefold()
+        self.assertIn("capacitive", lffs_note)
+        self.assertNotIn("impedance spectroscopy", lffs_note)
+        self.assertIn(("PL20", "VEGA VEGAPOINT 21"), COMPARISON_RELATIONSHIPS)
+        self.assertIn(("LBFI", "E+H Liquiphant FTL33"), COMPARISON_RELATIONSHIPS)
+
 
 
 if __name__ == "__main__":
