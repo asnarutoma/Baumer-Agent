@@ -2039,7 +2039,7 @@ BAUMER_PRODUCTS = {
             "Sampling interval": "≤200 ms",
             "Damping": "0.2–1000 s, adjustable",
             "Process temperature": "−20 to +100 °C; −20 to +150 °C for remote version with water (other media on request)",
-            "Process pressure": "−1…+16 bar; ordering key specifies pressure class PN16"
+            "Process pressure": "−1…+16 bar; ordering key specifies pressure class PN16",
             "SIP/CIP compatibility": "<30 min, generally at medium temperature up to 130 °C",
             "Process connections": "ISO 2852 Tri-Clamp / DIN 32676-B; BS 4825-3 (ASME BPE) / DIN 32676-C; SMS 1145 male thread; DIN 11851 dairy pipe connection; DIN EN 10357 series A (DIN 11850-2) weldable pipe end",
             "Connection-specific hygiene requirements": "DIN 11851 requires a special gasket from SKS Komponenten System or the Asepto Star k-flex seal from Kieselmann to maintain 3-A conformity; SMS 1145 is for COP (cleaning out of place) only",
