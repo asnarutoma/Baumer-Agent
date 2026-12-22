@@ -2583,7 +2583,6 @@ COMPETITOR_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "Capacitive point-level detection",
-            "Underlying sensing evaluation": "The operating instructions describe analysis of the medium's electrical behaviour by impedance spectroscopy over 50…200 MHz; ifm classifies the product's measuring principle as capacitive",
             "Application": "Liquids, viscous media and powder; designed to suppress deposits and foam",
             "Factory setting": "Oils and oil-based media",
             "Probe length": "13.7 mm",
@@ -2623,7 +2622,6 @@ COMPETITOR_PRODUCTS = {
         },
         "spec_sources": {
             "Measuring principle": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf",
-            "Underlying sensing evaluation": "https://www.ifm.com/gb/en/shared/technologies/level-sensors/lmh600-lmh610-operating-instructions",
             "Application": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf",
             "Factory setting": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf",
             "Probe length": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf",
@@ -2663,11 +2661,10 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.ifm.com/gb/en/product/LMH610",
         "additional_sources": [
-            {"label": "ifm LMH610-00 datasheet (2026-05-05)", "url": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf"},
-            {"label": "ifm LMH600/LMH610 operating instructions (impedance-spectroscopy explanation and limitations)", "url": "https://www.ifm.com/gb/en/shared/technologies/level-sensors/lmh600-lmh610-operating-instructions"}
+            {"label": "ifm LMH610-00 datasheet (2026-05-05)", "url": "https://media.ifm.com/dam/3c3528ca-ef26-4233-a12f-9f9bf467740d/Original/LMH610-00_EN-GB.pdf"}
         ],
         "source_label": "ifm GB — LMH610 product page and LMH610-00 datasheet",
-        "evidence_status": "Re-verified against ifm LMH610-00 datasheet dated 2026-05-05 and operating instructions. Capacitive product classification is distinguished from the manual's 50–200 MHz impedance-spectroscopy description; accessory-specific process temperatures, ambient conditions, IO-Link, mechanical and environmental data are included.",
+        "evidence_status": "Re-verified against the official ifm LMH610-00 datasheet dated 2026-05-05 and current product page. ifm classifies the measuring principle as capacitive; accessory-specific process temperatures, ambient conditions, IO-Link, mechanical and environmental data are included.",
         "spec_sources": {
             "Measuring principle": "https://www.ifm.com/gb/en/product/LMH610",
             "Process temperature": "https://www.ifm.com/gb/en/product/LMH610",
@@ -2689,7 +2686,7 @@ COMPETITOR_PRODUCTS = {
             "Housing": "https://www.ifm.com/gb/en/product/LMH610",
             "Approvals": "https://www.ifm.com/gb/en/product/LMH610"
         },
-        "comparison_note": "Relevant functional alternative to Baumer CleverLevel for high-temperature point-level detection. ifm classifies LMH610 as capacitive; its operating instructions describe the underlying impedance-spectroscopy evaluation. Its ceramic probe, temperature process value and IO-Link differ from Baumer frequency-sweep sensing. Select the correct sealing kit before using the headline +250 °C limit.",
+        "comparison_note": "Relevant functional alternative to Baumer CleverLevel for high-temperature point-level detection. ifm classifies LMH610 as capacitive. Its ceramic probe, temperature process value and IO-Link differ from Baumer frequency-sweep sensing. Select the correct sealing kit before using the headline +250 °C limit.",
     },
     "VEGA VEGABAR 28": {
         "name": "VEGA VEGABAR 28 pressure sensor",
