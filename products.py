@@ -2909,7 +2909,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.ifm.com/gb/en/product/SI5000",
         "source_label": "ifm GB — SI5000",
         "additional_sources": [{"label": "ifm SI5000-01 official technical data sheet (13 April 2023)", "url": "https://media.ifm.com/dam/4ed2f4cc-5aef-47a3-acca-d8d3b3b07663/Original/SI5000-01_EN-US.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current ifm GB product page and official SI5000-01 technical data sheet dated 13 April 2023. Kept it correctly classified as a thermal flow monitor (not a flowmeter); flow/gas setting ranges, greatest sensitivity, switch-point accuracy, repeatability and water reference conditions are separated.",
         "spec_sources": {
             "Measuring principle": "https://www.ifm.com/gb/en/product/SI5000",
             "Media": "https://www.ifm.com/gb/en/product/SI5000",
@@ -3528,7 +3528,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://trend-event.vega.com/api/sitecore/PdfExport/DownloadPdf?itemid=%7Bd5cd1a2d-c909-4a50-9a71-d4a90cec9147%7D&language=en&siteName=VegaWebsite_EN_AE",
         "source_label": "VEGA — official product comparison overview (VEGAPULS C 21 and VEGABAR 38)",
         "additional_sources": [{"label": "VEGA VEGAPULS C 21 specification sheet, 18 November 2024 (two-wire 4–20 mA/HART)", "url": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1006421&documentGroupId=58353&fileExtension=pdf&languageId=2&softwareVersion=&version=18-11-2024"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current VEGA UK product page and the 18 November 2024 manufacturer specification sheet. 20 m range, ≤2 mm deviation, W-band 80 GHz, 8° beam, −1…+3 bar, −40…+80 °C, PVDF/FKM, 12…35 V DC and separate HART/Modbus/SDI-12 electronics versions are distinguished.",
         "spec_sources": {
             "Measuring principle": "https://trend-event.vega.com/api/sitecore/PdfExport/DownloadPdf?itemid=%7Bd5cd1a2d-c909-4a50-9a71-d4a90cec9147%7D&language=en&siteName=VegaWebsite_EN_AE",
             "Measurement": "https://trend-event.vega.com/api/sitecore/PdfExport/DownloadPdf?itemid=%7Bd5cd1a2d-c909-4a50-9a71-d4a90cec9147%7D&language=en&siteName=VegaWebsite_EN_AE",
@@ -4130,7 +4130,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
         "source_label": "Endress+Hauser UK — Proline Promag W 300",
         "additional_sources": [{"label": "Endress+Hauser Proline Promag W 300 Technical Information TI01414D/EN/05.25 (11 November 2025)", "url": "https://bdih-download.endress.com/file/17a3e6e41c786ab3e91bc616572bb232/TI01414DEN_0525-00.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current Endress+Hauser UK product page and TI01414D/EN/05.25. Flow range, standard/optional accuracy, liner-dependent process temperature, pressure class, electrode materials, DN range, transmitter I/O and 0 × DN option are retained with their configuration conditions.",
         "spec_sources": {
             "Flow velocity range (liquids)": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
             "Ingress protection": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w300-5w3b",
@@ -4394,7 +4394,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/level/capacitive/vegacal-63",
         "source_label": "VEGA UK — VEGACAL 63",
         "additional_sources": [{"label": "VEGA VEGACAL 63 specification sheet, 14 March 2016 (two-wire 4–20 mA/HART); current UK product page also checked", "url": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current VEGA UK product page and the currently linked 14 March 2016 specification sheet. The −1…+64 bar family envelope is not treated as universal: PE/PTFE insulation, concentric/screening-tube variants (PN1/PN16/PN40), flange and thread options must be checked against the selected probe.",
         "spec_sources": {
             "Probe length": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
             "Supply voltage": "https://staging.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=4024&documentGroupId=34606&fileExtension=pdf&languageId=2&softwareVersion=&version=14-03-2016",
@@ -4554,7 +4554,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.yokogawa.com/uk/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/gauge-pressure/eja530e/",
         "source_label": "Yokogawa UK — EJA530E product page",
         "additional_sources": [{"label": "Yokogawa EJA510E/EJA530E General Specifications GS 01C31F01-01EN", "url": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current Yokogawa UK EJA530E product page and official GS 01C31F01-01EN. Capsule-dependent pressure ranges/spans, ±0.055% headline accuracy, 90 ms response, long-term stability, output protocol and SIL conditions remain explicitly variant-dependent.",
         "comparison_note": "A credible industrial pressure-transmitter alternative for PBMN/PFMN where a process transmitter, accuracy and local indication matter. It is not a hygienic flush-diaphragm sensor and should not be positioned as a direct replacement for PFMN or PP56H without checking process connection and wetted design.",
         "spec_sources": {
             "Pressure measuring range": "https://web-material3.yokogawa.com/GS01C31F01-01EN.pdf",
@@ -4601,7 +4601,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/pressure/hydrostatic/vegabar-82",
         "source_label": "VEGA UK — VEGABAR 82 manufacturer product page",
         "additional_sources": [{"label": "VEGA VEGABAR 82 specification sheet, 24 May 2016 (4–20 mA); current UK product page also checked", "url": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=6137&documentGroupId=45060&fileExtension=pdf&languageId=2&softwareVersion=&version=24-05-2016"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current VEGA UK product page and the currently linked 24 May 2016 specification sheet. CERTEC ceramic cell, −1…+100 bar family range, 0.05% headline accuracy, −40…+150 °C, overload factor and connection/material/electronics options are retained; cell and order-code limits still require configuration.",
         "comparison_note": "Useful broad process-pressure alternative for PBMN/PFMN applications where a ceramic cell is suitable. It is not the closest comparison for the Baumer touchscreen, and the selected process connection, display option, measuring range and wetted materials must be checked against the exact VEGABAR configuration.",
         "spec_sources": {
             "Pressure measuring range": "https://www.vega.com/en-uk/products/product-catalog/pressure/electronic-differential-pressure/vegabar-82",
@@ -4763,7 +4763,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
         "source_label": "KROHNE — OPTIFLUX 1050 manufacturer product page",
         "additional_sources": [{"label": "KROHNE OPTIFLUX 1050 current manufacturer product specifications", "url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current KROHNE manufacturer product page. DN10–DN150 wafer design, ≥5 µS/cm conductivity, up to 10% solids, ±0.5% or ±1 mm/s accuracy, +120 °C maximum, PN40/Class 300 envelope and IFC 050 output/communication options are distinguished.",
         "comparison_note": "Entry-level electromagnetic competitor for Baumer PF75S. It offers a wafer design and basic outputs for conductive, low-solids liquids; compare size, accuracy, conductivity, PFA liner, pressure class and converter options rather than assuming the wider OPTIFLUX family specifications apply.",
         "spec_sources": {
             "Nominal diameter": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-1050",
@@ -4814,7 +4814,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
         "source_label": "KROHNE — OPTIFLUX 4300 manufacturer product page",
         "additional_sources": [{"label": "KROHNE OPTIFLUX 4300 current manufacturer product specifications", "url": "https://www.krohne.com/en-us/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current KROHNE manufacturer product page. DN2.5–DN3000, ≥1 µS/cm, up to 70% solids, ±0.2% headline accuracy, +180 °C and standard flange pressure ratings are kept separate from special high-pressure designs and custody-transfer approvals.",
         "comparison_note": "A high-performance electromagnetic competitor for PF75S in demanding process services. Do not compare family maxima without selecting the actual liner, electrodes, nominal diameter and converter; the OPTIFLUX 4300 has broader process/custody-transfer options than a basic compact meter.",
         "spec_sources": {
             "Maximum measuring error": "https://www.krohne.com/en-es/products/flow-measurement/flowmeters/electromagnetic-flowmeters/optiflux-4300",
@@ -4864,7 +4864,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/fms500/",
         "source_label": "Siemens UK — SITRANS FMS500 manufacturer product page",
         "additional_sources": [{"label": "Siemens SITRANS FMS500 Operating Instructions A5E52677520, 07/2025", "url": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current Siemens UK FMS500 product page and 07/2025 operating instructions. DN15–DN2000, 0–10 m/s, ±0.4% standard / ±0.2% calibrated, size-dependent pressure, liner-dependent temperature, immersion/IP and drinking-water approval conditions are retained.",
         "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. FMS500 is a sensor that requires a compatible transmitter; compare the complete configured system, nominal diameter, liner, approvals, accuracy and installation environment.",
         "spec_sources": {
             "Nominal diameter": "https://cache.industry.siemens.com/dl/files/891/109998891/att_1354232/v1/A5E52677520en_SITRANS_FMS500_OI_en-US.pdf",
@@ -4914,7 +4914,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
         "source_label": "ABB — ProcessMaster FEP300 technical data sheet DS/FEP300-EN",
         "additional_sources": [{"label": "ABB ProcessMaster FEP300 Data Sheet DS/FEP300-EN Rev. K (currently accessible manufacturer issue); current ABB product page also checked", "url": "https://library.e.abb.com/public/5996486236d6463ab3375fb48033fd17/DS_FEP300_EN_K.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current ABB product page and accessible manufacturer DS/FEP300-EN Rev. K. Accuracy, DN range, sensor/liner/electrode and transmitter options were checked. The accessible datasheet is an older revision; confirm lifecycle, pressure class and exact option-code availability with ABB before quoting a specific build.",
         "comparison_note": "Industrial electromagnetic alternative for Baumer PF75S. FEP300 offers a very broad diameter, pressure and liner range; compare the selected sensor/transmitter combination and exact accuracy option rather than treating the family maximums as one build.",
         "spec_sources": {
             "Nominal diameter": "https://library.e.abb.com/public/f21ae575f45111a7c1257b0c005517bf/3KXF231300R1001_DS_FEP300_EN_H_05_2012.pdf",
@@ -5032,7 +5032,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
         "source_label": "Endress+Hauser UK — Proline Promag W 400 product page",
         "additional_sources": [{"label": "Endress+Hauser Proline Promag W 400 Technical Information TI01046D/EN/11.26 (01 January 2026)", "url": "https://bdih-download.endress.com/file/ffb0eb0161bc4186c5e3a6c8524b8b72/TI01046DEN_1126-00.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current Endress+Hauser product page and TI01046D/EN/11.26 dated 01 January 2026. DN range, liner-dependent temperature, standard/optional accuracy, pressure classes, IP68 options, drinking-water/custody-transfer approvals and transmitter variants are distinguished.",
         "comparison_note": "Direct electromagnetic-principle competitor for PF75S in water and wastewater. Promag W 400 has touch-control operation on the transmitter, but that does not make it a touchscreen sensor; compare the full configured sensor/transmitter, DN, liner, electrode materials, approvals and installation.",
         "spec_sources": {
             "Flow rate range": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-w400-5w4c",
@@ -5079,7 +5079,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.wika.com/en-gb/tr10_b.WIKA",
         "source_label": "WIKA UK — TR10-B manufacturer product page and TE 60.02 datasheet",
         "additional_sources": [{"label": "WIKA TR10-B data sheet TE 60.02, July 2025", "url": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current WIKA UK TR10-B page and TE 60.02 dated July 2025. Pt100/Pt1000, element accuracy classes and temperature spans, spring-loaded insert, head/transmitter combinations, thermowell dependency and approval variants are retained.",
         "comparison_note": "A close industrial RTD assembly comparison for TCR6. TR10-B is a modular thermometer designed for an additional thermowell, whereas TCR6 has its own Baumer configuration architecture; compare sensor element, insertion length, thermowell, process connection, transmitter, response time and approvals.",
         "spec_sources": {
             "Sensor accuracy class": "https://www.wika.com/media/Data-sheets/Temperature/Resistance-thermometers/ds_te6002_en_co.pdf",
@@ -5130,7 +5130,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
         "source_label": "Siemens UK — SITRANS TS500 product page",
         "additional_sources": [{"label": "Siemens UK SITRANS TS500 current product specifications", "url": "https://www.siemens.com/en-gb/products/sitrans/ts500/"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current Siemens UK TS500 product page. Pt100 basic/extended ranges, thermocouple limits, head/transmitter temperature limits, IP rating and hazardous-area/SIL approvals are all marked as sensor-, thermowell-, head- or transmitter-dependent.",
         "comparison_note": "A strong modular industrial RTD competitor for TCR6. TS500 offers broader thermocouple and thermowell combinations; compare the selected Pt100 class, insert diameter, immersion length, thermowell, transmitter, local display and hazardous-area approvals.",
         "spec_sources": {
             "Sensor range": "https://www.siemens.com/en-gb/products/sitrans/ts500/",
@@ -5184,7 +5184,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.ifm.com/gb/en/product/TA2502",
         "source_label": "ifm GB — TA2502 product page and temperature sensor selection guide",
         "additional_sources": [{"label": "ifm GB TA2502-00 official product technical data (13 April 2023)", "url": "https://www.ifm.com/gb/en/product/TA2502"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against ifm GB TA2502-00 official technical data dated 13 April 2023. Pt1000 Class A, −50…+200 °C, 160 bar rating, 18…32 V DC, 4–20 mA/IO-Link, Ra <0.8 µm, IP67/IP68/IP69K and ambient-temperature derating by medium temperature are distinguished.",
         "comparison_note": "Relevant compact hygienic temperature-transmitter comparison for TE2. It is not a modular RTD assembly like TCR6; compare the selected measuring range, sensor accuracy, process connection, insertion length, output scaling and response time.",
         "spec_sources": {
             "Accuracy": "https://www.ifm.com/gb/en/product/TA2502",
@@ -5347,7 +5347,7 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
         "source_label": "VEGA UK — VEGAPOINT 24 product page and specification sheet",
         "additional_sources": [{"label": "VEGA VEGAPOINT 24 specification sheet, 15 March 2022 (transistor with IO-Link); current UK product page also checked", "url": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1007679&documentGroupId=64727&fileExtension=pdf&languageId=2&softwareVersion=&version=15-03-2022"}],
-        "evidence_status": undefined,
+        "evidence_status": "Re-verified against the current VEGA UK product page and the 15 March 2022 specification sheet. Combined capacitive/conductive sensing, electronics variants, process connections and materials are retained. Pressure is split correctly: standard version −1…+25 bar; full-metal stainless version −1…+64 bar.",
         "spec_sources": {
             "Dielectric constant": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
             "Ambient temperature": "https://www.vega.com/en-uk/products/product-catalog/switching/capacitive/vegapoint-24",
