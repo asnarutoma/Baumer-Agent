@@ -2650,7 +2650,6 @@ COMPETITOR_PRODUCTS = {
         ],
         "source_label": "ifm GB — LMH610 product page and LMH610-00 datasheet",
         "evidence_status": "Re-verified against the official ifm LMH610-00 datasheet dated 2026-05-05 and current product page. ifm classifies the measuring principle as capacitive; accessory-specific process temperatures, ambient conditions, IO-Link, mechanical and environmental data are included.",
-,
         "comparison_note": "Relevant functional alternative to Baumer CleverLevel for high-temperature point-level detection. ifm classifies LMH610 as capacitive, not impedance spectroscopy. Its ceramic probe, temperature process value and IO-Link differ from Baumer frequency-sweep sensing. Select the correct sealing kit before using the headline +250 °C limit.",
     },
     "VEGA VEGABAR 28": {
@@ -2976,7 +2975,6 @@ COMPETITOR_PRODUCTS = {
         ],
         "source_label": "WIKA UK — TR21-A",
         "evidence_status": "Re-verified against WIKA TE 60.26 datasheet dated 2026-02 and UK product page. Sensor class/range, transmitter accuracy, process-connection-dependent pressure, hygienic approval by connection, autoclave, IP and hazardous-area conditions are now separated.",
-,
         "comparison_note": "Candidate sanitary RTD comparison for TE2. Check process connection, insertion length, response time, sensor class and transmitter configuration before claiming equivalence.",
     },
     "HBM C9C": {
@@ -3043,7 +3041,6 @@ COMPETITOR_PRODUCTS = {
         ],
         "source_label": "HBM datasheet — C9C",
         "evidence_status": "Re-verified against HBM C9C datasheet B03868 dated 2025-05-15. Corrected the full 50 N…50 kN force range and added force-dependent mechanical, overload, dynamic, cable and inline-amplifier specifications.",
-,
         "comparison_note": "Candidate 100 N force-transducer comparison for DLM20-BU.101. Compare mounting, load direction, dimensions, overload, fatigue life and signal conditioning before proposing a replacement.",
     },
     "ifm LMT104": {
