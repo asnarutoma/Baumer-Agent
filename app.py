@@ -15,6 +15,7 @@ import products
 BAUMER_PRODUCTS = products.BAUMER_PRODUCTS
 COMPETITOR_PRODUCTS = products.COMPETITOR_PRODUCTS
 COMPETITOR_BAUMER_DEFAULTS = getattr(products, "COMPETITOR_BAUMER_DEFAULTS", {})
+BAUMER_PRIMARY_MATCHES = getattr(products, "BAUMER_PRIMARY_MATCHES", {})
 
 
 st.set_page_config(
@@ -180,7 +181,10 @@ def set_competitor_default_for_baumer() -> None:
         key for key in BAUMER_PRODUCTS.get(baumer_key, {}).get("competitors", [])
         if key in COMPETITOR_PRODUCTS
     ]
-    if mapped:
+    preferred = BAUMER_PRIMARY_MATCHES.get(baumer_key)
+    if preferred in mapped:
+        st.session_state["baumer_first_competitor"] = preferred
+    elif mapped:
         st.session_state["baumer_first_competitor"] = mapped[0]
 
 
@@ -228,8 +232,12 @@ else:
     other_keys = [key for key in COMPETITOR_PRODUCTS if key not in baumer_mapping]
     competitor_keys = baumer_mapping + other_keys
 
+    preferred_competitor = BAUMER_PRIMARY_MATCHES.get(selected_baumer)
     if "baumer_first_competitor" not in st.session_state or st.session_state["baumer_first_competitor"] not in competitor_keys:
-        st.session_state["baumer_first_competitor"] = baumer_mapping[0] if baumer_mapping else competitor_keys[0]
+        st.session_state["baumer_first_competitor"] = (
+            preferred_competitor if preferred_competitor in baumer_mapping
+            else baumer_mapping[0] if baumer_mapping else competitor_keys[0]
+        )
 
     with right_select:
         selected_competitor = st.selectbox(
