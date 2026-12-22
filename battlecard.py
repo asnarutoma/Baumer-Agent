@@ -537,7 +537,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     )
     cova_starter = product_a.get("cova_starter", "")
     cova_html = (
-        f'<details class="compact-detail cova-starter"><summary>COVA conversation starter</summary>'
+        f'<details class="compact-detail cova-starter"><summary>COVA Conversation Starter</summary>'
         f'<div class="detail-body"><p>{escape(cova_starter)}</p>'
         f'<p class="evidence-status">Draft prompt — tailor it to the customer’s application.</p></div></details>'
         if cova_starter else ""
