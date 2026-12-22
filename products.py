@@ -2501,7 +2501,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
         "source_label": "Endress+Hauser UK — Liquiphant FTL33 product page and specifications",
-        "evidence_status": "Manufacturer UK product page and published specification table checked",
+        "additional_sources": [{"label": "Endress+Hauser Liquiphant FTL33 operating instructions BA01286F/EN/03.22 (technical data and process derating)", "url": "https://bdih-download.endress.com/files/DLA/005056A500261EED84E18D23EAEBD5D3/BA01286FEN_0322-00.pdf"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser UK product page and official BA01286F/EN/03.22 documentation. Minimum density, process limits, connection-dependent temperature/pressure derating, electrical variants and hygienic options are retained; confirm the exact connection and electronics order code.",
         "spec_sources": {
             "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
             "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL33",
@@ -2770,7 +2771,7 @@ COMPETITOR_PRODUCTS = {
         "specs": {
             "Measuring principle": "Vibronic (tuning fork)",
             "Application": "Point-level detection of liquids in tanks, vessels and pipes",
-            "Process temperature": "−40 to 150 °C",
+            "Process temperature": "Up to +150 °C; 100 °C and 150 °C versions depend on process connection/configuration",
             "Process pressure": "Vacuum to 40 bar (−1 to +40 bar)",
             "Minimum medium density": ">0.7 g/cm³; >0.5 g/cm³ optional",
             "Process connection": "Threaded",
@@ -2784,7 +2785,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
         "source_label": "Endress+Hauser UK — Liquiphant FTL31",
-        "evidence_status": "Manufacturer product page checked",
+        "additional_sources": [{"label": "Endress+Hauser Liquiphant FTL31 Technical Information TI01147F/EN/05.22", "url": "https://bdih-download.endress.com/files/DLA/005056A500261EED84E19D1264C495EE/TI01147FEN_0522-00.pdf"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser product page and TI01147F/EN/05.22. The 100 °C and 150 °C process-temperature versions, process-connection derating, non-hazardous-area limitation and hygiene distinction versus FTL33 are preserved; verify the exact article.",
         "spec_sources": {
             "Process temperature": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
             "Process pressure": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Vibronic-level-Liquiphant-FTL31",
@@ -3516,7 +3518,6 @@ COMPETITOR_PRODUCTS = {
             "Process pressure": "−1 to +3 bar",
             "Process connection": "G 1½ / 1½ NPT (published overview)",
             "Measuring range": "Up to 20 m",
-            "Frequency": "80 GHz",
             "Beam angle": "8°",
             "Wetted material": "PVDF",
             "Seal material": "FKM",
@@ -3850,7 +3851,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/pt100-temperature-sensor-io-link-tm311",
         "source_label": "Endress+Hauser UK — iTHERM TM311 portfolio description",
-        "evidence_status": "Manufacturer UK product page checked",
+        "additional_sources": [{"label": "Endress+Hauser iTHERM CompactLine TM311 Technical Information TI01439T/EN/05.25 (2025-02-28)", "url": "https://bdih-download.endress.com/file/900c86b52c55f40d3d583ca268712779/TI01439TEN_0525-00.pdf"}],
+        "evidence_status": "Re-verified against current Endress+Hauser product information and TI01439T/EN/05.25. Pt100 Class A 4-wire sensor, 50 bar at 20 °C, IP69 and the electronics-dependent IO-Link/4–20 mA/PNP options are kept distinct.",
         "spec_sources": {
             "Sensor": "https://www.uk.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/pt100-temperature-sensor-io-link-tm311",
             "Accuracy class": "https://www.uk.endress.com/en/field-instruments-overview/temperature-measurement-thermometers-transmitters/pt100-temperature-sensor-io-link-tm311",
@@ -3909,7 +3911,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-picomag-inline-dma",
         "source_label": "Endress+Hauser UK — Picomag portfolio description",
-        "evidence_status": "Manufacturer UK product page checked",
+        "additional_sources": [{"label": "Endress+Hauser UK Picomag Inline DMA current product specification", "url": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-picomag-inline-dma"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser UK Picomag Inline product specification. Flow, temperature and conductivity are separate measured variables; DN-dependent flow ranges, accuracy, 16 bar pressure, +70 °C continuous / +85 °C short-term limit, I/O and IP65/67 conditions are retained.",
         "spec_sources": {
             "Measurement": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-picomag-inline-dma",
             "Communication": "https://www.uk.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-picomag-inline-dma",
@@ -3969,7 +3972,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.ifm.com/gb/en/product/SM6001",
         "source_label": "ifm GB — SM6001",
-        "evidence_status": "Manufacturer product page checked",
+        "additional_sources": [{"label": "ifm GB SM6001-03 official product technical data (13.04.2023)", "url": "https://www.ifm.com/gb/en/product/SM6001"}],
+        "evidence_status": "Re-verified against ifm GB's official SM6001-03 technical data dated 13.04.2023. The 0.1–25 l/min range, ≥20 µS/cm conductivity, 16 bar rating, flow accuracy/repeatability, 0.15 s response, temperature measurement and configurable outputs are retained.",
         "spec_sources": {
             "Measuring principle": "https://www.ifm.com/gb/en/product/SM6001",
             "Measurement": "https://www.ifm.com/gb/en/product/SM6001",
@@ -4077,7 +4081,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-h500-5h5b",
         "source_label": "Endress+Hauser — Proline Promag H 500",
-        "evidence_status": "Official manufacturer product page checked",
+        "additional_sources": [{"label": "Endress+Hauser Proline Promag H 500 Technical Information TI01225D/EN/11.25 (2025-11-11); current product page lists a 2026 revision", "url": "https://bdih-download.endress.com/file/b513c1b7288bb5167acb50fe8c972529/TI01225DEN_1125-00.pdf"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser product page and TI01225D/EN/11.25. Flow range, standard/optional accuracy, DN2–DN150, PFA liner, electrode/seal options, process limits and remote-transmitter I/O architecture are configuration-dependent.",
         "spec_sources": {
             "Measuring principle": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-h500-5h5b",
             "Measuring range": "https://www.endress.com/en/field-instruments-overview/flow-measurement-product-overview/electromagnetic-flowmeter-promag-h500-5h5b",
@@ -4176,7 +4181,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
         "source_label": "Endress+Hauser — OUSAF13 technical information",
-        "evidence_status": "Manufacturer technical information checked; current product-page availability not established",
+        "additional_sources": [{"label": "Endress+Hauser OUSAF13 Bubble Detection Sensor Technical Information TI921C/24/ae", "url": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf"}],
+        "evidence_status": "Technical Information TI921C/24/ae checked for optical principle, path lengths, line sizes, materials, optical windows, lamp and transmitter requirements. Current product-page availability and lifecycle status are not established; treat as a legacy/reference product until Endress+Hauser confirms orderability.",
         "spec_sources": {
             "Optical wavelength": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
             "Window material": "https://portal.endress.com/wa001/dla/5000195/1410/000/00/TI921CAE.pdf",
@@ -4226,7 +4232,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/digital-conductivity-sensor-memosens-cls82e",
         "source_label": "Endress+Hauser — Memosens CLS82E",
-        "evidence_status": "Official manufacturer product page and technical information checked",
+        "additional_sources": [{"label": "Endress+Hauser Memosens CLS82E Technical Information TI01529C/EN/03.24 (2024-04-30)", "url": "https://bdih-download.endress.com/file/06db80ae2260f4381ec05c5656d08d5c/TI01529CEN_0324-00.pdf"}],
+        "evidence_status": "Re-verified against current Endress+Hauser product information and TI01529C/EN/03.24. Four-electrode principle, 1 µS/cm–500 mS/cm range, k = 0.57 cm⁻¹, process/sterilisation limits, pressure derating, Memosens and hygienic approvals are retained.",
         "spec_sources": {
             "Cell constant": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
             "Temperature measurement": "https://bdih-download.endress.com/file/aee3f11f2012c06af951a54a0e459b5a/BA02027CEN_0321-00.pdf",
@@ -4276,7 +4283,8 @@ COMPETITOR_PRODUCTS = {
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
         "source_label": "Endress+Hauser — Indumax CLS54D",
-        "evidence_status": "Official manufacturer product page and technical information checked",
+        "additional_sources": [{"label": "Endress+Hauser Indumax CLS54D Technical Information TI00508C/EN/02.18", "url": "https://bdih-download.endress.com/file/bc9048a40d6bd71e91946ae89c79075c/TI00508CEN_0218.pdf"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser UK product page and TI00508C/EN/02.18. Inductive/toroidal principle, 6.3 cm⁻¹ cell constant, PEEK wetted body, process-temperature and pressure limits, Memosens and hygiene conditions are preserved.",
         "spec_sources": {
             "Cell constant": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
             "Temperature element": "https://www.uk.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-sensor-cls54d",
@@ -5220,7 +5228,8 @@ COMPETITOR_PRODUCTS.update({
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
         "source_label": "Endress+Hauser UK — Liquiphant FTL51B",
-        "evidence_status": "Official Endress+Hauser product page checked; process connection, output and approval options vary by ordered electronics and sensor build.",
+        "additional_sources": [{"label": "Endress+Hauser Liquiphant FTL51B Technical Information TI01661F/EN/07.25 (2025-09-30)", "url": "https://bdih-download.endress.com/file/74cb1801f847acb5ccfd4d08a270ba2f/TI01661FEN_0725-00.pdf"}],
+        "evidence_status": "Re-verified against current Endress+Hauser product information and TI01661F/EN/07.25. Process temperature/pressure, minimum density, extension length, electronics-dependent outputs, HART/Ethernet-APL, SIL and hazardous-area approvals remain variant-dependent.",
         "comparison_note": "A strong vibronic point-level alternative for Baumer LFFS where a fork/tuning-fork principle is acceptable. Compare density threshold, extension length, temperature/pressure envelope, hygienic fitting, electronics/output and SIL/Ex scope; do not assume all listed outputs coexist in one unit.",
         "spec_sources": {
             "Minimum medium density": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Liquiphant-FTL51B",
@@ -5381,7 +5390,8 @@ COMPETITOR_PRODUCTS.update({
         },
         "source_url": "https://www.uk.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
         "source_label": "Endress+Hauser UK — Micropilot FMR20B product page",
-        "evidence_status": "Official Endress+Hauser UK product page checked",
+        "additional_sources": [{"label": "Endress+Hauser Micropilot FMR20B Technical Information TI01796F/EN/03.24 (2024-12-09)", "url": "https://bdih-download.endress.com/files/DLA/005056A500261EDFADD9E09BB863E68F/TI01796FEN_0324-00.pdf"}],
+        "evidence_status": "Re-verified against current Endress+Hauser UK product information and TI01796F/EN/03.24. 80 GHz free-space radar, liquid/solid accuracy, 20 m/30 m antenna-dependent distance, −40…+80 °C, −1…+3 bar, HART/Bluetooth and application limits are retained.",
         "comparison_note": "Functional alternative for continuous level measurement where the customer is open to non-contact radar instead of Baumer potentiometric measurement. It does not share PLP70/PLP70S's measuring principle or conductive-media behaviour; compare vessel geometry, dielectric properties, foam, build-up, nozzle and measurement range.",
         "spec_sources": {
             "Frequency": "https://www.endress.com/en/field-instruments-overview/level-measurement/Level-Micropilot-FMR20B",
@@ -5544,7 +5554,8 @@ COMPETITOR_PRODUCTS.update({
         },
         "source_url": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
         "source_label": "Endress+Hauser — Smartec CLD18 product page and technical information",
-        "evidence_status": "Official Endress+Hauser product page and published technical data checked",
+        "additional_sources": [{"label": "Endress+Hauser Smartec CLD18 Technical Information TI01080C/EN/03.16", "url": "https://bdih-download.endress.com/file/9ef1b052dc9feae9139ce60dd9f3c2d3/TI01080CEN_0316.pdf"}],
+        "evidence_status": "Re-verified against the current Endress+Hauser product page and TI01080C/EN/03.16. The toroidal principle, k = 11.0 cm⁻¹, 200 µS/cm–1000 mS/cm range, temperature/sterilisation and pressure derating, PEEK wetted sensor and output options are distinguished.",
         "spec_sources": {
             "Cell constant": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
             "Temperature element": "https://www.endress.com/en/field-instruments-overview/liquid-analysis-product-overview/conductivity-toroidal-inductive-measuring-system-cld18",
