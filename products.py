@@ -153,7 +153,7 @@ BAUMER_PRODUCTS = {
             "Electrical connection": "M12-A, 4-pin; polycarbonate connector with LED or stainless-steel connector without LED",
             "Supply voltage": "8–36 V DC standard; Ex variants limited to 30 V DC maximum",
             "Current consumption": "25 mA typical; 40 mA maximum, no load",
-            "Power-up time": "<3 s",
+            "Power-up time": "PLP70H: ≤3 s; PLP70S: <3 s",
             "Reverse-polarity protection": "Yes",
             "Operating ambient temperature": "−40 to +85 °C",
             "Storage temperature": "−40 to +85 °C",
