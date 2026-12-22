@@ -120,7 +120,7 @@ class CatalogueTests(unittest.TestCase):
     def test_expanded_mappings_preserve_important_application_differences(self):
         self.assertTrue(BAUMER_PRODUCTS["PFMN"]["competitors"])
         self.assertEqual("Endress+Hauser Cerabar PMP43", BAUMER_PRODUCTS["PFMN"]["competitors"][0])
-        self.assertEqual("ifm SA5000", BAUMER_PRODUCTS["PF20S"]["competitors"][0])
+        self.assertEqual("IFM SI5000", BAUMER_PRODUCTS["PF20S"]["competitors"][0])
         self.assertNotIn("Endress+Hauser Cerabar PMP23", BAUMER_PRODUCTS["PFMN"]["competitors"])
         self.assertIn("Endress+Hauser Cerabar PMP43", COMPETITOR_PRODUCTS)
         self.assertIn("Baumer CTX", COMPETITOR_PRODUCTS["Endress+Hauser Cerabar PMP23"]["comparison_note"])
@@ -135,8 +135,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("separate", COMPETITOR_PRODUCTS["Yokogawa ISC40"]["comparison_note"].casefold())
 
     def test_level_sensor_mappings_are_application_specific(self):
-        self.assertEqual("VEGA VEGAPOINT 24", BAUMER_PRODUCTS["LBFS-2"]["competitors"][0])
-        self.assertEqual("Endress+Hauser Liquiphant FTL51B", BAUMER_PRODUCTS["LFFS"]["competitors"][0])
+        self.assertEqual("E+H Liquiphant FTL31", BAUMER_PRODUCTS["LBFS-2"]["competitors"][0])
+        self.assertEqual("ifm LMH610", BAUMER_PRODUCTS["LFFS"]["competitors"][0])
         self.assertNotEqual(
             BAUMER_PRODUCTS["LBFS-2"]["competitors"][0],
             BAUMER_PRODUCTS["LFFS"]["competitors"][0],
@@ -280,7 +280,7 @@ class CatalogueTests(unittest.TestCase):
         sick = find_competitor_product("SICK LFP Inox")
         self.assertIn("free-space FMCW", get_comparison_relationship(baumer, sick))
         unclassified = find_baumer_product("LBFI")
-        candidate = find_competitor_product(unclassified["competitors"][0])
+        candidate = find_competitor_product("ifm LMT104")
         self.assertIn("not yet been classified", get_comparison_relationship(unclassified, candidate))
         self.assertTrue(COMPARISON_RELATIONSHIPS)
 
@@ -423,8 +423,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Glycol Smart Adaptation", product["specs"])
         self.assertIn("ifm SA5000", product["competitors"])
         self.assertIn("IFM SI5000", product["competitors"])
-        self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["ifm SA5000"])
-        self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["IFM SI5000"])
+        self.assertEqual("PF20", COMPETITOR_BAUMER_DEFAULTS["ifm SA5000"])
+        self.assertEqual("PF20S", COMPETITOR_BAUMER_DEFAULTS["IFM SI5000"])
         self.assertEqual("PFT23", COMPETITOR_BAUMER_DEFAULTS["Siemens SITRANS FM100"])
 
     def test_pf75s_uses_official_baumer_product_image(self):
