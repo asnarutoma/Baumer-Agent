@@ -3,9 +3,10 @@ from html import escape
 from urllib.parse import urlparse
 
 from battlecard import (
-    _canonical_spec_label, _compact_value, _comparison_specs, _spec_source_link,
-    find_baumer_product, find_competitor_product, generate_html,
-    get_comparison_relationship,
+    COVA_STARTERS, _application_fit_html, _canonical_spec_label, _compact_value,
+    _comparison_specs, _spec_source_link, find_baumer_product,
+    find_competitor_product, generate_html, get_comparison_relationship,
+    relationship_classification,
 )
 from products import BAUMER_PRODUCTS, COMPETITOR_PRODUCTS, COMPARISON_RELATIONSHIPS, COMPETITOR_BAUMER_DEFAULTS, BAUMER_PRIMARY_MATCHES
 
@@ -398,6 +399,41 @@ class CatalogueTests(unittest.TestCase):
         html = generate_html(baumer, competitor)
         self.assertIn("Baumer PP56H family datasheet", html)
         self.assertIn("Baumer_PP56H_EN_20241108_DS.pdf", html)
+
+    def test_every_baumer_family_has_three_distinct_cova_conversation_starters(self):
+        self.assertEqual(set(BAUMER_PRODUCTS), set(COVA_STARTERS))
+        expected_labels = ["Capability-led", "Problem-led", "Value-led"]
+        for key, starters in COVA_STARTERS.items():
+            with self.subTest(product=key):
+                self.assertEqual(3, len(starters))
+                self.assertEqual(expected_labels, [label for label, _ in starters])
+                self.assertEqual(3, len({prompt for _, prompt in starters}))
+                self.assertTrue(all(len(prompt.split()) >= 20 for _, prompt in starters))
+
+    def test_cova_is_prominent_and_application_fit_is_expandable(self):
+        baumer = find_baumer_product("PFT23")
+        competitor = find_competitor_product("Siemens SITRANS FM100")
+        html = generate_html(baumer, competitor)
+        self.assertIn("COVA conversation starters", html)
+        self.assertEqual(3, html.count('class="cova-card"'))
+        self.assertIn("Capability-led", html)
+        self.assertIn("Problem-led", html)
+        self.assertIn("Value-led", html)
+        self.assertIn("Application suitability &amp; configuration checks", html)
+        self.assertLess(html.index("COVA conversation starters"), html.index("Full recorded specification reference"))
+
+    def test_relationship_classification_is_conservative(self):
+        self.assertEqual("Functional alternative", relationship_classification("Functional alternative — different principle."))
+        self.assertEqual("Different measuring principle", relationship_classification("Different measuring principle — radar vs capacitive."))
+        self.assertEqual("Unmapped option", relationship_classification("Unmapped catalogue option — exploratory comparison only."))
+        self.assertEqual("Unclassified candidate", relationship_classification("Mapped candidate — the specific relationship has not yet been classified."))
+
+    def test_application_fit_uses_recorded_product_data(self):
+        product = find_baumer_product("LBFS-2")
+        html = _application_fit_html(product)
+        self.assertIn("CleverLevel frequency-sweep", html)
+        self.assertIn("Connection-specific process limits", html)
+        self.assertIn("not an application approval", html)
 
     def test_generated_battlecard_shows_sources_and_unknown_values(self):
         baumer = find_baumer_product("LBFS-2")
