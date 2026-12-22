@@ -741,7 +741,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     )
     cova_html = (
         '<section class="cova-panel">'
-        '<div class="cova-panel-heading"><div><div class="cova-eyebrow">Turn technical features into customer value</div>'
+        '<div class="cova-panel-heading"><div><div class="cova-eyebrow">COVA Conversation Starter · Turn technical features into customer value</div>'
         '<h3>COVA conversation starters</h3></div><span class="cova-count">3 tailored approaches</span></div>'
         '<p class="cova-intro">Choose the angle that best fits the customer. Use the prompt to open a conversation, then validate the application and quantify the outcome.</p>'
         f'<div class="cova-grid">{cova_cards}</div>'
