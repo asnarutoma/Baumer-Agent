@@ -575,7 +575,7 @@ def _application_fit_html(product: dict) -> str:
     specs = product.get("specs", {})
     relevant_labels = (
         "Measuring principle", "Media characteristics", "Media dielectric constant",
-        "Process temperature", "Process pressure", "Connection-specific process limits",
+        "Process temperature", "Process pressure", "Connection-specific process limits", "Connection-specific continuous process limits",
         "Process connection", "Wetted materials", "Conductivity measuring range",
         "Flow rate range", "Flow velocity range", "Output types", "Switching outputs",
         "Communication interface", "Ingress protection", "Approvals",
