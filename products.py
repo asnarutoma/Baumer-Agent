@@ -90,7 +90,7 @@ BAUMER_PRODUCTS = {
         },
         "article_number_status": "Family entry; exact configured article required",
         "cova_starter": "When foam, product build-up or a change in medium causes conventional point-level switches to become unreliable, could the LBFS-2’s frequency-sweep technology help distinguish the actual product from those changing conditions?",
-        "competitors": ["VEGA VEGAPOINT 24", "ifm LMC502", "ifm LMT104", "E+H Liquiphant FTL33", "E+H Liquiphant FTL31"],
+        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 24", "ifm LMC502", "ifm LMT104", "E+H Liquiphant FTL33"],
         "image": "https://www.plastlist.com/upload/catalog_b/cleverlevel-lbfs-point-level-sensor-baumer-lbfs-01111.0.png",
         "image_source": "Distributor photograph identified as Baumer CleverLevel LBFS; representative family image, exact LBFS-2 article variant not independently verified.",
     },
@@ -207,7 +207,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "All published LBFI family specifications checked against Baumer datasheet dated 2025-09-29 and current family page; connection-specific continuous/temporary process limits, output configuration and Ex/IO-Link conditions retained. Exact order code still required for approval.",
         "article_number_status": "Family entry; confirm connection, output, IO-Link and Ex variant from the complete ordering code",
         "cova_starter": "If your process regularly changes between sticky or difficult media, could the LBFI’s adaptive trigger and two independently adjustable outputs reduce the need for manual threshold changes during changeovers?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
+        "competitors": ["E+H Liquiphant FTL33", "E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
     },
     "LFFS": {
         "name": "CleverLevel LFFS",
@@ -311,7 +311,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer LFFS family datasheet dated 2024-09-16 and operating instructions dated 2022-11-24; family-wide process envelopes, four connection-specific pressure/temperature combinations, approval matrix and Ex conditions retained by variant. The LFFS-022.0 source is kept as the BHC DN38 article reference.",
         "article_number_status": "Family entry; select connection and sliding length before applying temperature, pressure or approval ratings",
         "cova_starter": "If your process temperature exceeds the limits of a conventional point-level switch, could one of the LFFS sliding-connection variants provide the required temperature rating while maintaining frequency-sweep detection?",
-        "competitors": ["Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63", "ifm LMH610", "E+H Liquiphant FTL50H"]
+        "competitors": ["ifm LMH610", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63", "E+H Liquiphant FTL50H"]
     },
     "PL20": {
         "name": "CleverLevel PL20H / PL20S",
@@ -436,7 +436,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against PL20H datasheet dated 2025-09-29, PL20S datasheet dated 2025-12-01, shared operating instructions and IODD. H/S ordering-code differences, A030/A032 limits, O-ring derating, external gasket options and H/S approvals are kept distinct.",
         "article_number_status": "Family entry; select H/S variant, process connection, O-ring, outputs and approval options before applying operating limits",
         "cova_starter": "If your product changes frequently or leaves sticky residues on the sensor, could the PL20’s adaptive trigger maintain reliable switching through changeovers without repeatedly teaching a new threshold?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
+        "competitors": ["VEGA VEGAPOINT 21", "E+H Liquiphant FTL31", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
     },
     "PLP70": {
         "name": "CombiLevel PLP70H / PLP70S",
@@ -823,7 +823,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PF20S family datasheet dated 2024-01-09 and official PF20S family/article pages; water/oil ranges, accuracy, process temperatures, outputs and connection variants separated. The T447 example article is explicitly distinguished from family-wide data.",
         "article_number_status": "Product family; select exact PF20S article before confirming outputs, connection and approvals",
         "cova_starter": "If a machine needs both flow-velocity and fluid-temperature feedback, could a suitable PF20S variant combine those measurements in one installation and reduce separate sensor points?",
-        "competitors": ["ifm SA5000", "IFM SI5000", "Endress+Hauser Picomag", "ifm SM6001"],
+        "competitors": ["IFM SI5000", "ifm SA5000", "Endress+Hauser Picomag", "ifm SM6001"],
     },
     "PFT23": {
         "name": "FlexFlow PFT23",
@@ -928,7 +928,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PFT23 G030 and G081 article datasheets dated 2026-10-27, the official product selector and family portfolio. Water/glycol/oil ranges, article-specific accuracy, process conditions, output codes and IO-Link availability are explicitly variant-labelled.",
         "article_number_status": "Family entry; confirm media calibration, process connection, output and article-specific operating limits",
         "cova_starter": "If your cooling circuit uses changing water-glycol mixtures, could the PFT23’s Glycol Smart Adaptation and combined flow/temperature measurement provide more reliable monitoring without adding a separate temperature sensor?",
-        "competitors": ["ifm SA5000", "IFM SI5000", "Siemens SITRANS FM100", "ifm SM6001"]
+        "competitors": ["Siemens SITRANS FM100", "ifm SA5000", "IFM SI5000", "ifm SM6001"]
     },
     "TE2": {
         "name": "CombiTemp TE2 compact temperature transmitter",
@@ -1026,7 +1026,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against TE2 family datasheet dated 2026-05-19, current TE2-1.3.7020.0050.0 article page and operating instructions. Process pressure is connection-specific; 250 °C requires cooling neck; ambient temperature, tip geometry, transmitter and Ex/Pt100 configuration conditions are retained.",
         "article_number_status": "Example article: TE2-1.3.7020.0050.0",
         "cova_starter": "Where a hygienic temperature point has limited installation space, could the TE2’s configurable insertion length and choice of direct Pt100 or integrated 4–20 mA transmitter make it easier to match the sensor to your control system?",
-        "competitors": ["Endress+Hauser iTHERM TM311", "WIKA TR21-A", "ifm TA2502"],
+        "competitors": ["WIKA TR21-A", "Endress+Hauser iTHERM TM311", "ifm TA2502"],
         "image": "https://gtsgauges.com.au/cdn/shop/products/baumer-te2-temperature-transmitter.jpg",
     },
     "PBMH": {
@@ -1640,7 +1640,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PP56H datasheet dated 2024-11-08, current −1…15 bar article page, PP5x IODD manual and 3-A/EHEDG mounting instructions. Family range, pressure proof/burst, electrical, dual-channel IO-Link/analogue, display, hygienic and temperature conditions are expanded; example-article BFSL value is distinguished from family datasheet value.",
         "article_number_status": "Family entry; the cited −1…15 bar article is an example variant only",
         "cova_starter": "If operators need to check pressure locally while the PLC receives process and diagnostic data, could the PP56H’s touchscreen and IO-Link Dual Channel reduce the need for separate indication and communication hardware?",
-        "competitors": ["Endress+Hauser Cerabar PMP43", "ifm PI2799", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
+        "competitors": ["ifm PI2799", "Endress+Hauser Cerabar PMP43", "WIKA UPT-21", "VEGA VEGABAR 38", "VEGA VEGABAR 28", "Endress+Hauser Ceraphant PTP31B", "Yokogawa EJA530E", "Siemens SITRANS P320/P420"],
         "image": "https://media.baumer.com/mamfile_2175977_1680Wx525H_c.png",
         "image_source": "Official Baumer PP56H hygienic pressure sensor product image.",
     },
@@ -2241,7 +2241,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PF75S datasheet dated 2025-12-02, including DN-specific flow envelope, connection-size notes, process-temperature/pressure codes, liner/electrode/gasket options, output/HART, calibration and MID/special-approval selections.",
         "article_number_status": "Family entry; select exact DN, liner, electrodes, connection and transmitter",
         "cova_starter": "On an industrial conductive-liquid line where flow must be measured continuously across changing rates, could the PF75S’s electromagnetic principle and 0.1–10 m/s velocity range cover the operating envelope?",
-        "competitors": ["Endress+Hauser Promag W 300", "KROHNE OPTIFLUX 1050", "KROHNE OPTIFLUX 4300", "Siemens SITRANS FMS500", "ABB ProcessMaster FEP300", "Yokogawa ADMAG AXG", "Endress+Hauser Promag W 400", "Endress+Hauser Picomag", "Siemens SITRANS FM100", "ifm SM6001"],
+        "competitors": ["KROHNE OPTIFLUX 1050", "Endress+Hauser Promag W 300", "KROHNE OPTIFLUX 4300", "Siemens SITRANS FMS500", "ABB ProcessMaster FEP300", "Yokogawa ADMAG AXG", "Endress+Hauser Promag W 400", "Endress+Hauser Picomag", "Siemens SITRANS FM100", "ifm SM6001"],
         "image": "https://media.baumer.com/mamfile_1753352_720Wx540H_c.png",
         "image_source": "Official Baumer product image of CombiFlow PF75S; industrial flanged version.",
     },
@@ -2350,7 +2350,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PL20H datasheet dated 2025-09-29, shared operating instructions and IODD. Connection-specific pressure/temperature limits, external-gasket and O-ring choices, analogue-output ambient derating, IO-Link process data and hygiene approvals are explicitly stated for PL20H only.",
         "article_number_status": "PL20H variant; check exact article number and connection",
         "cova_starter": "If your hygienic process changes between products and the control system needs more than an on/off signal, could the PL20H’s adaptive trigger and 4–20 mA-capable output provide both dependable point detection and a usable analogue value?",
-        "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
+        "competitors": ["VEGA VEGAPOINT 21", "E+H Liquiphant FTL31", "ifm LMC502", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://media.baumer.com/mamfile_1945034_720Wx540H_c.png",
     },
     "PLP70S": {
@@ -5431,16 +5431,38 @@ COMPARISON_RELATIONSHIPS = {
 }
 
 
+# Curated first-choice competitors. These are application-led starting points,
+# not claims of drop-in interchangeability. Keep each core family distinct.
+BAUMER_PRIMARY_MATCHES = {
+    "LBFS-2": "E+H Liquiphant FTL31",
+    "LBFI": "E+H Liquiphant FTL33",
+    "LFFS": "ifm LMH610",
+    "PL20": "VEGA VEGAPOINT 21",
+    "PL20H": "VEGA VEGAPOINT 21",
+    "PBMH": "Endress+Hauser Cerabar PMP23",
+    "PFMN": "Endress+Hauser Cerabar PMP43",
+    "PBMN": "WIKA UPT-21",
+    "PP56H": "ifm PI2799",
+    "TE2": "WIKA TR21-A",
+    "TCR6": "Endress+Hauser iTHERM TM131",
+    "PF20": "ifm SA5000",
+    "PF20S": "IFM SI5000",
+    "PFT23": "Siemens SITRANS FM100",
+    "PF75H": "Endress+Hauser Promag H 500",
+    "PF75S": "KROHNE OPTIFLUX 1050",
+}
+
+
 # Reverse-direction defaults are curated independently of catalogue insertion order.
 # These are the recommended first Baumer matches; users can still change the selection.
 COMPETITOR_BAUMER_DEFAULTS = {
-    "E+H Liquiphant FTL33": "LBFS-2",
+    "E+H Liquiphant FTL33": "LBFI",
     "E+H Liquiphant FTL50H": "LFFS",
     "ifm LMH610": "LFFS",
     "VEGA VEGABAR 28": "PBMH",
     "E+H Liquiphant FTL31": "LBFS-2",
-    "VEGA VEGAPOINT 21": "PL20H",
-    "IFM SI5000": "PFT23",
+    "VEGA VEGAPOINT 21": "PL20",
+    "IFM SI5000": "PF20S",
     "WIKA TR21-A": "TE2",
     "HBM C9C": "DLM20",
     "ifm LMT104": "LBFS-2",
@@ -5466,7 +5488,7 @@ COMPETITOR_BAUMER_DEFAULTS = {
     "Yokogawa EJA530E": "PFMN",
     "VEGA VEGABAR 82": "PFMN",
     "Siemens SITRANS P320/P420": "PFMN",
-    "ifm SA5000": "PFT23",
+    "ifm SA5000": "PF20",
     "KROHNE OPTIFLUX 1050": "PF75S",
     "KROHNE OPTIFLUX 4300": "PF75S",
     "Siemens SITRANS FMS500": "PF75S",
@@ -5491,7 +5513,7 @@ COMPETITOR_BAUMER_DEFAULTS = {
 # relationship honestly; "alternative" does not mean drop-in interchangeability.
 COMPARISON_RELATIONSHIPS.update({
     ("LFFS", "E+H Liquiphant FTL50H"): "Functional point-level alternative — Baumer frequency-sweep sensing versus Endress+Hauser vibronic fork technology; compare temperature, pressure, approvals and connection limits.",
-    ("LFFS", "ifm LMH610"): "Functional high-temperature point-level alternative — Baumer frequency-sweep sensing versus ifm impedance spectroscopy; compare the exact media, temperature envelope and process connection.",
+    ("LFFS", "ifm LMH610"): "Functional high-temperature point-level alternative — Baumer CleverLevel frequency-sweep sensing versus ifm capacitive detection. LMH610 reaches +250 °C with the specified industrial sealing accessory, while LFFS reaches +200 °C only on its 250 mm sliding hygienic variant; compare seals, pressure, connections, outputs and approvals. Not a drop-in replacement.",
     ("PBMH", "VEGA VEGABAR 28"): "Pressure-sensing alternative — compare the exact pressure range, diaphragm construction, hygienic approvals, output and process connection; not an automatic flush-diaphragm match.",
     ("PL20H", "VEGA VEGAPOINT 21"): "Functional point-level alternative — PL20H adds adaptive trigger, IO-Link and analogue-output options; VEGAPOINT 21 uses a different capacitive/conductive sensing architecture.",
     ("PFT23", "IFM SI5000"): "Close same-principle comparison — both use thermal flow measurement; compare media-specific calibration, flow range, temperature measurement, response and process connection.",
@@ -5540,7 +5562,7 @@ COMPARISON_RELATIONSHIPS.update({
 
 COMPARISON_RELATIONSHIPS.update({
     ("LBFS-2", "E+H Liquiphant FTL33"): "Functional hygienic point-level alternative — Baumer frequency-sweep sensing versus Endress+Hauser vibronic fork technology; compare media behaviour, process connection, response and hygiene approvals.",
-    ("PBMH", "Endress+Hauser Cerabar PMP23"): "Hygienic pressure-transmitter comparison — compare process connection, diaphragm material, pressure range, accuracy, process temperature and output; check whether the application requires an autoclavable design.",
+    ("PBMH", "Endress+Hauser Cerabar PMP23"): "Hygienic pressure-transmitter comparison — PBMH is fully autoclavable and supports permanent operation up to +200 °C with its cooling-neck configuration; PMP23 is a compact hygienic metallic-membrane transmitter with process temperature up to +100 °C and +135 °C for 1 h. Compare range, connection, autoclave cycle, seals and output variant.",
     ("PP56H", "Endress+Hauser Ceraphant PTP31B"): "Functional pressure-switch alternative — compare hygienic suitability, pressure range, switching outputs, display, process connection and approvals; the products are not identical in construction.",
     ("TE2", "Endress+Hauser iTHERM TM311"): "Close hygienic compact RTD comparison — compare Pt100 accuracy class, response time, process connection, process pressure, output and hygienic approvals.",
 })
