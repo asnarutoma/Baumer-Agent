@@ -4742,6 +4742,8 @@ COMPETITOR_PRODUCTS.update({
             "Verification": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Functional safety": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf",
             "Explosion protection": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
+        ,
+            "Ambient temperature": "https://web-material3.yokogawa.com/GS01E22A01-01EN.pdf"
         }
     },
 
