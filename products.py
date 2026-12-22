@@ -1443,6 +1443,7 @@ BAUMER_PRODUCTS = {
         ],
         "specs": {
             "Measuring principle": "Piezoresistive pressure measurement; fully welded flush membrane",
+            "Example article configuration": "PBMN-24B19RA21448202000: 0…4 bar relative; ±0.1 % FSR BFSL; ±0.25 % FSR maximum error; G 1/2 A hygienic connection; AISI 316L (1.4404) connection and AISI 316L (1.4435) membrane",,
             "Pressure type": "Absolute or relative (gauge); negative gauge ranges provide vacuum measurement",
             "Measuring range options": "EN bar options: 0…0.1, 0…0.16, 0…0.25, −0.1…0.1, −0.2…0.2, −1…0, −1…0.6, −1…1, −1…1.5, −1…3, −1…5, 0…1.6, 0…2, 0…2.5, 0…4, −1…9, −1…15, 0…6, 0…10, 0…16, 0…20, −1…24, 0…25, −1…39, 0…40, 0…100, −1…399 and 0…400. ANSI psi and mH₂O ranges also available; max span 400 bar; min span 0.1 bar",
             "Accuracy selection": "Ordering key: ±0.10 % FS or ±0.25 % FS",
@@ -1472,7 +1473,7 @@ BAUMER_PRODUCTS = {
             "Operating temperature": "−40…+85 °C",
             "Storage temperature": "−40…+85 °C",
             "Ingress protection": "IP65 with DIN 43650 A; IP67 with cable outlet, connection head or M12-A",
-            "Vibration": "Broad-band random: 0.1 g²/Hz, >10 gRMS (20 Hz…1 kHz), 30 min per axis",
+            "Vibration": "Sinusoidal: 1.5 mm p-p (10…58 Hz), 10 g (58 Hz…2 kHz), 10 cycles (2.5 h) per axis. Broad-band random: 0.1 g²/Hz, >10 gRMS (20 Hz…1 kHz), 30 min per axis",
             "Explosion protection": "Optional ATEX Ex ia; available only with 4–20 mA output. Variants include II 1/2G Ex ia IIC T4/T6 Ga/Gb, T3/T4/T6 with cooling neck; II 1D Ex ia IIIC T(200) 107 °C IP6X Da; and II 1G Ex ia IIC T4/T6 or T3/T4/T6",
             "Ex ia barrier parameters": "Ui ≤30 V DC; Ii 100 mA; Pi 750 mW; Ci 58 nF; Li 0.22 µH",
             "Compliance": "EMC EN 61000-6-3; EU 2014/30/EU (EMC); EU 2014/34/EU (Ex variants). Food regulatory declaration available; hygienic adapter approvals are connection/accessory-dependent",
@@ -1480,6 +1481,7 @@ BAUMER_PRODUCTS = {
             "Display": "Without display (ordering-key option)"
         },
         "spec_sources": {
+            "Example article configuration": "https://www.baumer.com/gb/en/product-overview/process-sensors/pressure-sensors/hygienic-pressure-sensors/with-flush-membrane/pbmn-24b19ra21448202000/p/63703",
             "Measuring principle": "https://media.baumer.com/Baumer_PBMN-flush-Configurator_EN_20260827_DS.pdf",
             "Pressure type": "https://media.baumer.com/Baumer_PBMN-flush-Configurator_EN_20260827_DS.pdf",
             "Measuring range options": "https://media.baumer.com/Baumer_PBMN-flush-Configurator_EN_20260827_DS.pdf",
