@@ -630,7 +630,7 @@ BAUMER_PRODUCTS = {
             "Flow measurement accuracy": "±2 % FSR and ±8 cm/s (manufacturer-stated error terms)",
             "Temperature measuring range": "−25 to +150 °C (temperature measurement)",
             "Process temperature": "−25 to +125 °C for flow measurement; −25 to +150 °C for temperature measurement when flow >0 cm/s",
-            "Process pressure": "−1 to +100 bar across published connections; maximum depends on connection (G 1/2 A hygienic: 100 bar; BHC 3A DN38 and Tri-Clamp: 68 bar; DIN 11851: 25–40 bar; Varivent: 16 bar)",
+            "Process pressure": "Connection-specific: G 1/2 A hygienic (A03): −1…+100 bar; G 1/2 A hygienic sealing (B03): −1…+10 bar; BHC 3A DN38 (B01) and Tri-Clamp Ø34/50.5/64 (C02/C04/C05): −1…+68 bar; DIN 11851 DN25/DN40: −1…+40 bar; DN50: −1…+25 bar; Varivent Type F DN25 and Type N DN32–125: −1…+16 bar",
             "SIP compatibility": "SIP-capable without restrictions up to 150 °C / 24 h",
             "Process connections": "G 1/2 A hygienic; G 1/2 A hygienic sealing; BHC 3A DN38; Tri-Clamp Ø34/50.5/64; DIN 11851 DN25/40/50; Varivent DN25–125 (variant-dependent)",
             "Wetted material": "AISI 316L (1.4404)",
