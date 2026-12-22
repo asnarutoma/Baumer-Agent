@@ -178,7 +178,7 @@ class CatalogueTests(unittest.TestCase):
         }
         self.assertIn("↗ field source", _spec_source_link(product, "Process pressure"))
         product["spec_sources"] = {}
-        self.assertIn("↗ product source", _spec_source_link(product, "Process pressure"))
+        self.assertIn("↗ field source", _spec_source_link(product, "Process pressure"))
 
     def test_temperature_family_range_labels_are_consolidated_without_merging_ambient_temperature(self):
         from battlecard import _comparison_specs
@@ -344,7 +344,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertNotIn("<td>—</td>", comparison_table)
         self.assertIn("Full recorded specification reference", html)
         self.assertIn("<td>—</td>", html)
-        self.assertIn("↗ product source", html)
+        self.assertIn("↗ field source", html)
 
     def test_ifm_si5000_flow_velocity_ranges_are_present(self):
         si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
@@ -404,7 +404,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("Side-by-side technical comparison", html)
         self.assertIn("Wetted materials", html)
         self.assertIn("PEEK Natura", html)
-        self.assertIn("↗ product source", html)
+        self.assertIn("↗ field source", html)
         self.assertIn("Evidence:", html)
         self.assertIn("COVA Conversation Starter", html)
         self.assertIn("comparison-note", html)
