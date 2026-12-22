@@ -2242,6 +2242,10 @@ BAUMER_PRODUCTS = {
             "Measuring Instrument Directive (MID)": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Calibration certificate": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Compliance": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Process connection surface finish": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Optimal display readability temperature": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Altitude": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
+            "Humidity": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf",
             "Display": "https://media.baumer.com/Baumer_PF75S_EN_20251202_DS.pdf"
         },
         "source_url": "https://www.baumer.com/gb/en/product-overview/process-sensors/flow-measurement/volume-flow-measurement/flow-meters-for-industrial-applications/pf75s/p/42442",
