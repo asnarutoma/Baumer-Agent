@@ -282,7 +282,10 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("free-space FMCW", get_comparison_relationship(baumer, sick))
         unclassified = find_baumer_product("LBFI")
         candidate = find_competitor_product("ifm LMT104")
-        self.assertIn("not yet been classified", get_comparison_relationship(unclassified, candidate))
+        lbf_lmt_note = get_comparison_relationship(unclassified, candidate).casefold()
+        self.assertIn("frequency sweep", lbf_lmt_note)
+        self.assertIn("capacitive", lbf_lmt_note)
+        self.assertNotIn("not yet been classified", lbf_lmt_note)
         self.assertTrue(COMPARISON_RELATIONSHIPS)
 
     def test_exact_baumer_lookup(self):
