@@ -3136,7 +3136,7 @@ COMPETITOR_PRODUCTS = {
         "source_url": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf",
         "additional_sources": [
             {"label": "HBK/ HBM C9C force transducer datasheet B03868 (2025-05-15)", "url": "https://www.hbm.com/fileadmin/mediapool/hbmdoc/technical/B03868.pdf"},
-            {"label": "HBK C9C product page", "url": "https://www.hbkworld.com/en/products/transducers/force/c9c"}
+            {"label": "HBK C9C product page", "url": "https://www.hbkworld.com/content/hbkworld/global/en/products/transducers/force/c9c"}
         ],
         "source_label": "HBM datasheet — C9C",
         "evidence_status": "Re-verified against HBM C9C datasheet B03868 dated 2025-05-15. Corrected the full 50 N…50 kN force range and added force-dependent mechanical, overload, dynamic, cable and inline-amplifier specifications.",
