@@ -234,6 +234,10 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
 .compact-detail .section-intro { margin:0 0 10px; }
 .compact-detail .table-scroll { margin:0; }
   .relationship-line { color:#526170; font-size:11px; margin:10px 0 0; padding:9px 11px; background:#F3F7FB; border-left:3px solid var(--baumer-blue-mid); border-radius:6px; }
+.relationship-type { display:inline-block; color:var(--baumer-blue); background:#EEF5FB; border:1px solid #D8E6F3; border-radius:999px; padding:3px 8px; margin:0 6px 5px 0; font-size:9px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+.application-fit-table { width:100%; border-collapse:collapse; }
+.application-fit-table th,.application-fit-table td { padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; font-size:11px; }
+.application-fit-table th { width:22%; color:#526170; background:#F7F9FB; }
   .spec-detail { margin-top:4px; font-size:10px; color:var(--muted); }
   .spec-detail summary { cursor:pointer; color:var(--baumer-blue); font-weight:600; }
   .full-specs-section { padding:0; overflow:hidden; }
@@ -537,6 +541,63 @@ def _render_spec_value(label: str, value: str) -> str:
     return escape(text)
 
 
+def relationship_classification(relationship: str) -> str:
+    """Return a concise, conservative label for the recorded comparison text."""
+    text = relationship.casefold()
+    if "unmapped catalogue option" in text:
+        return "Unmapped option"
+    if "not yet been classified" in text:
+        return "Unclassified candidate"
+    if "different measuring principle" in text or "different radar architecture" in text:
+        return "Different measuring principle"
+    if "functional alternative" in text:
+        return "Functional alternative"
+    if "close same-principle" in text:
+        return "Close same-principle comparison"
+    if "same-principle" in text:
+        return "Same-principle comparison"
+    if "strong" in text and ("match" in text or "equivalent" in text):
+        return "Strong functional match"
+    if "same principle" in text:
+        return "Same-principle comparison"
+    return "Mapped candidate — review application fit"
+
+
+def _application_fit_html(product: dict) -> str:
+    """Build a compact application-fit checklist only from recorded product data."""
+    rows = []
+    summary = product.get("summary")
+    if summary:
+        rows.append(("<strong>Product role</strong>", summary))
+    points = product.get("points", [])
+    if points:
+        rows.append(("<strong>Application considerations</strong>", " ".join(str(point) for point in points[:3])))
+    specs = product.get("specs", {})
+    relevant_labels = (
+        "Measuring principle", "Media characteristics", "Media dielectric constant",
+        "Process temperature", "Process pressure", "Connection-specific process limits",
+        "Process connection", "Wetted materials", "Conductivity measuring range",
+        "Flow rate range", "Flow velocity range", "Output types", "Switching outputs",
+        "Communication interface", "Ingress protection", "Approvals",
+    )
+    checks = [(label, specs[label]) for label in relevant_labels if label in specs][:7]
+    if checks:
+        check_text = "; ".join(f"{label}: {value}" for label, value in checks)
+        rows.append(("<strong>Configuration checks</strong>", check_text))
+    if not rows:
+        return ""
+    table_rows = "".join(
+        f'<tr><th scope="row">{label}</th><td>{escape(str(value))}</td></tr>'
+        for label, value in rows
+    )
+    return (
+        '<details class="compact-detail application-fit">'
+        '<summary>Application suitability &amp; configuration checks</summary>'
+        '<div class="detail-body"><p class="section-intro">A screening aid based on the selected Baumer family record — not an application approval or a substitute for checking the exact article.</p>'
+        f'<table class="application-fit-table"><tbody>{table_rows}</tbody></table></div></details>'
+    )
+
+
 def get_comparison_relationship(product_a: dict, product_b: dict) -> str:
     """Return a pair-specific relationship without implying unreviewed equivalence."""
     pair = (product_a.get("key", ""), product_b.get("key", ""))
@@ -551,6 +612,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     specs_a = _comparison_specs(product_a)
     specs_b = _comparison_specs(product_b)
     relationship = get_comparison_relationship(product_a, product_b)
+    relationship_type = relationship_classification(relationship)
 
     # A short, stable set of sales-relevant parameters. Only genuinely shared
     # parameters are aligned; different measurement concepts remain separate.
@@ -688,6 +750,8 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         if cova_cards else ""
     )
 
+    application_fit_html = _application_fit_html(product_a)
+
     card_a = render_product_card(product_a, is_baumer=True, family=product_a.get("family", ""))
     card_b = render_product_card(product_b, is_baumer=False)
     logo_url = "https://images.seeklogo.com/logo-png/44/1/baumer-logo-png_seeklogo-446989.png"
@@ -709,7 +773,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     </div>
     <h1>Product comparison</h1>
     <div class="subtitle">{escape(product_a.get("family", "Product"))} · Baumer vs competitor</div>
-    <p class="relationship-line"><strong>Comparison relationship:</strong> {escape(relationship)}</p>
+    <p class="relationship-line"><span class="relationship-type">{escape(relationship_type)}</span><strong>Comparison relationship:</strong> {escape(relationship)}</p>
     <span class="baumer-tag">BAUMER UK &amp; IRELAND</span>
   </header>
   <div class="data-warning"><strong>Evidence:</strong> Where a family has multiple variants, published ranges show the overall envelope achievable across that family; one configuration may not cover every endpoint. Confirm the exact order code and its limits before quotation.</div>
@@ -726,6 +790,7 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     {additional_comparison_section}
   </section>
   {cova_html}
+  {application_fit_html}
   {full_specs_section}
   {notes_section}
   {discovery_section}
