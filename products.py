@@ -5234,7 +5234,7 @@ COMPETITOR_PRODUCTS.update({
         ],
         "specs": {
             "Measuring principle": "Electromagnetic induction",
-            "Media": "Conductive liquids ≥20 µS/cm",
+            "Media": "Conductive liquids ≥5 µS/cm; ≥20 µS/cm for demineralized-water applications (current Siemens product information)",
             "Nominal diameter": "DN15, DN20, DN25, DN50 (G½, G¾, G1, G2)",
             "Flow rate range": "0.015–650 l/min; bidirectional measurement",
             "Accuracy": "<±(0.8 % of reading + 0.5 % of full scale)",
@@ -5256,13 +5256,14 @@ COMPETITOR_PRODUCTS.update({
         "source_url": "https://www.siemens.com/en-gb/products/sitrans/fm100/",
         "source_label": "Siemens UK — SITRANS FM100",
         "additional_sources": [
-            {"label": "Siemens SITRANS FM100 technical specifications FI 01/2023", "url": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf"}
+            {"label": "Siemens SITRANS FM100 technical specifications FI 01/2023", "url": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf"},
+            {"label": "Siemens current SITRANS FM100 product information (conductivity threshold)", "url": "https://www.siemens.com/en-us/products/sitrans/fm100/"}
         ],
-        "evidence_status": "Re-verified against the current Siemens UK FM100 product page and FI 01/2023 technical specifications updated 03/2024. Conductivity threshold, DN/flow range, accuracy and repeatability reference conditions, output timing, PT1000 accuracy, process limits, supply, IO-Link and materials are retained.",
+        "evidence_status": "Re-verified against the current Siemens UK FM100 product page and FI 01/2023 technical specifications updated 03/2024. DN/flow range, accuracy and repeatability reference conditions, output timing, PT1000 accuracy, process limits, supply, IO-Link and materials are retained; the conductivity threshold is updated to Siemens’ current product information.",
         "comparison_note": "Direct electromagnetic competitor for Baumer PFT23/PF75S in small-bore conductive-liquid service. Compare flow range, accuracy formula, minimum conductivity, process connection, pressure/temperature, output assignment and integrated temperature measurement.",
         "spec_sources": {
             "Measuring principle": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
-            "Media": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
+            "Media": "https://www.siemens.com/en-us/products/sitrans/fm100/",
             "Nominal diameter": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
             "Flow rate range": "https://www.siemens.com/en-gb/products/sitrans/fm100/",
             "Accuracy": "https://support.industry.siemens.com/cs/attachments/109776503/sitransf_fm100_fi01_en.pdf",
@@ -5576,7 +5577,7 @@ COMPARISON_RELATIONSHIPS.update({
     ("TCR6", "Endress+Hauser iTHERM TM131"): "Industrial modular temperature-assembly comparison — TCR6 is an RTD family with Pt100/Pt1000 and optional FlexTop transmitters; TM131 offers Pt100 or thermocouple variants with optional iTEMP transmitter. Compare element technology, temperature range, immersion length, thermowell, pressure rating, response and transmitter.",
     ("PF20", "ifm SA5000"): "Same-principle thermal-flow comparison — PF20H combines calorimetric flow and temperature measurement with a broad hygienic connection portfolio and unrestricted SIP capability up to 150 °C/24 h. SA5000 is a thermal flow sensor with temperature value and IO-Link, but its M18 × 1.5 fitting is not a like-for-like hygienic connection. Compare flow range, medium calibration, cleaning approvals and installation.",
     ("PF20S", "IFM SI5000"): "Same-principle industrial thermal-flow comparison — PF20S measures flow and medium temperature with analogue, switching and IO-Link configurations; SI5000 is primarily a thermal flow monitor with one PNP switching output and no separately specified medium-temperature measurement. Compare flow range, response, output function, pressure rating and temperature diagnostics.",
-    ("PFT23", "Siemens SITRANS FM100"): "Functional combined flow/temperature alternative — PFT23 uses calorimetric measurement for water, glycol and oil, with Glycol Smart Adaptation; FM100 uses electromagnetic induction, requires conductivity ≥20 µS/cm and integrates a PT1000 temperature element. Compare glycol calibration, conductivity, flow range, temperature limits, accuracy and IO-Link.",
+    ("PFT23", "Siemens SITRANS FM100"): "Functional combined flow/temperature alternative — PFT23 uses calorimetric measurement for water, glycol and oil, with Glycol Smart Adaptation; FM100 uses electromagnetic induction, requires ≥5 µS/cm conductivity (≥20 µS/cm for demineralized water applications) and integrates a PT1000 temperature element. Compare glycol calibration, conductivity, flow range, temperature limits, accuracy and IO-Link.",
     ("PF75H", "Endress+Hauser Promag H 500"): "Same electromagnetic full-bore measuring principle and hygienic application class — compare DN range, liner/electrode materials, hygienic connection portfolio, accuracy, process temperature/pressure, transmitter options and 3-A/EHEDG approvals.",
     ("PF75S", "KROHNE OPTIFLUX 1050"): "Same electromagnetic full-bore measuring principle for conductive liquids — OPTIFLUX 1050 is a compact DN10–DN150 wafer meter with ≥5 µS/cm conductivity requirement and PFA liner; PF75S spans DN3–DN400 with multiple liners, electrodes and connection types. Compare line size, conductivity, accuracy, pressure class, output and diagnostics.",
     ("LBFI", "ifm LMC502"): "Functional point-level alternative — LBFI uses CleverLevel frequency sweep with adaptive/window triggering and two adjustable outputs; LMC502 uses capacitive detection with two programmable outputs, IO-Link and media differentiation. Compare deposits, foam, changing media, dielectric behaviour, connection and process envelope.",
