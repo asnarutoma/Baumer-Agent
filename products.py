@@ -129,7 +129,7 @@ BAUMER_PRODUCTS = {
             "Step response time": "0.04 s typical",
             "Damping": "0–10 s, adjustable",
             "Process temperature": "−40 to +115 °C continuous at Tamb <50 °C; up to 135 °C for <1 h on applicable connections",
-            "Process pressure": "Up to −1…+100 bar on G 1/2 A ISO BSC, 1/2-14 NPT and 82 mm hygienic variants; standard G 1/2 A hygienic variant: −1…+10 bar continuous and −1…+5 bar at 135 °C",
+            "Process pressure": "Up to −1…+100 bar on G 1/2 A ISO BSC, 1/2-14 NPT, G 3/4 A reverse-assembly and 82 mm hygienic variants; standard G 1/2 A hygienic variant: −1…+10 bar continuous and −1…+5 bar at 135 °C",
             "Connection-specific process limits": "G 1/2 A ISO 228-1 BSC: −40…+115 °C / −1…+100 bar continuous; 1/2-14 NPT: −40…+115 °C / −1…+100 bar; G 3/4 A reverse assembly: −40…+85 °C / −1…+100 bar (no temporary rating); G 1/2 A hygienic: −40…+115 °C / −1…+10 bar continuous, 135 °C / −1…+5 bar for <1 h; G 1/2 A hygienic 82 mm: −40…+115 °C / −1…+100 bar continuous, 135 °C / −1…+100 bar for <1 h",
             "Process connections": "G 1/2 A ISO 228-1 BSC; 1/2-14 NPT; G 3/4 A reverse assembly (in-shell thread); G 1/2 A hygienic; G 1/2 A hygienic, 82 mm length",
             "Mounting position": "Any position: top, bottom or side",
@@ -218,7 +218,7 @@ BAUMER_PRODUCTS = {
             {"label": "Baumer LBFI-21.010.G07020.1.4000.0 article page", "url": "https://www.baumer.com/gb/en/product-overview/process-sensors/level-sensors/point-level-sensors-cleverlevel/point-level-sensor-for-frequent-media-change/lbfi-21-010-g07020-1-4000-0/p/46340"}
         ],
         "source_label": "Baumer GB — LBFI family page, 2025 datasheet and LBFx-21 IO-Link documentation",
-        "evidence_status": "Official Baumer LBFI family page and 2025 datasheet checked; process limits are connection-specific and IO-Link/Ex capability is article-dependent",
+        "evidence_status": "All published LBFI family specifications checked against Baumer datasheet dated 2025-09-29 and current family page; connection-specific continuous/temporary process limits, output configuration and Ex/IO-Link conditions retained. Exact order code still required for approval.",
         "article_number_status": "Family entry; confirm connection, output, IO-Link and Ex variant from the complete ordering code",
         "cova_starter": "If your process regularly changes between sticky or difficult media, could the LBFI’s adaptive trigger and two independently adjustable outputs reduce the need for manual threshold changes during changeovers?",
         "competitors": ["E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL33", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
