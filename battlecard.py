@@ -24,6 +24,128 @@ DISCOVERY_QUESTIONS = [
     "What is the incumbent model, and what is driving the review or replacement?",
 ]
 
+# Three product-specific COVA routes for every Baumer catalogue family.
+# These are conversation prompts, not claims that a benefit is guaranteed.
+# Capability is tied to a recorded product feature; outcomes are framed as
+# questions so the salesperson validates the customer's actual process.
+COVA_STARTERS = {
+    "LBFS-2": [
+        ("Capability-led", "The LBFS-2 uses frequency-sweep point-level detection across a broad range of media. Where foam, build-up or changing product has challenged your current switch, would it be useful to test whether the signal stays dependable through those conditions?"),
+        ("Problem-led", "When a level switch becomes coated or the product changes, what happens to the reliability of your high- or low-level alarm? How much operator intervention or nuisance stopping does that create?"),
+        ("Value-led", "If a more dependable point-level signal reduced false trips and unnecessary cleaning checks, what would that be worth on this line? We could assess whether the LBFS-2's media detection and connection options fit the actual process."),
+    ],
+    "LBFI": [
+        ("Capability-led", "The LBFI combines adaptive frequency-sweep detection with two independently adjustable switching outputs and IO-Link on programmable versions. Could those functions give you more flexibility when one vessel handles different products or switching points?"),
+        ("Problem-led", "How often do operators have to retune or work around point-level switches after a product change or when sticky media builds up? What does that mean for changeover time and confidence in the alarm?"),
+        ("Value-led", "If one LBFI could provide two independently set switching points and reduce manual adjustment between products, where could that simplify your machine or tank control? We would check the exact output and approval variant first."),
+    ],
+    "LFFS": [
+        ("Capability-led", "The LFFS is a frequency-sweep point-level family with high-temperature configurations, including a 250 mm sliding hygienic connection option. Could that combination address a level point where standard sensors cannot tolerate the process temperature?"),
+        ("Problem-led", "At your hottest level-detection point, are temperature limits, cleaning cycles or difficult deposits causing premature sensor replacement or unreliable switching? Which of those is the main constraint?"),
+        ("Value-led", "If a correctly configured LFFS extended sensor life or reduced maintenance at a hot process point, what would that mean for availability? We should match the exact connection, temperature and pressure limits before comparing options."),
+    ],
+    "PL20": [
+        ("Capability-led", "The PL20 family offers adaptive trigger functionality for changing media and deposits. Could that help maintain point-level detection when the product or surface condition varies during production?"),
+        ("Problem-led", "When the vessel changes from one product to another, do you see false switching or spend time teaching the level sensor again? What are the consequences for changeover and operator confidence?"),
+        ("Value-led", "If adaptive point-level detection reduced nuisance alarms or manual retuning on this vessel, where would you see the biggest benefit: less downtime, fewer checks or smoother changeovers?"),
+    ],
+    "PLP70": [
+        ("Capability-led", "The PLP70 uses potentiometric measurement for continuous level in homogeneous conductive media, including foaming or adhering products. Would a continuous signal help you control this vessel more consistently than point-level alarms alone?"),
+        ("Problem-led", "How do foam, product build-up or changing surface conditions affect your current continuous-level measurement? Are you getting a stable value that the control system can actually use?"),
+        ("Value-led", "If a continuous level value improved batching, inventory visibility or pump control, which process decision would benefit most? We can check conductivity, probe geometry and the required output against the PLP70 configuration."),
+    ],
+    "RR30": [
+        ("Capability-led", "The RR30 uses 122–123 GHz free-space FMCW radar for non-contact distance measurement. Could measuring from above help where a wetted probe is undesirable, provided the vessel geometry and mounting are suitable?"),
+        ("Problem-led", "Are you dealing with product build-up, aggressive media or maintenance access issues around an in-vessel level probe? Would removing the wetted measuring element solve a meaningful part of that problem?"),
+        ("Value-led", "If non-contact measurement reduced cleaning or maintenance at this tank, how often would that save time? We could review the mounting position, target surface and vessel geometry before considering the RR30."),
+    ],
+    "PF20": [
+        ("Capability-led", "The PF20H combines calorimetric flow-velocity and temperature measurement for hygienic aqueous-media applications. Could one compact measuring point give your control system the flow and temperature feedback it needs?"),
+        ("Problem-led", "How are you currently confirming that hygienic water or product flow is present and at the right temperature? Are separate instruments adding installation points or maintenance?"),
+        ("Value-led", "If combining flow and temperature measurement reduced instrument count or simplified a skid, where would that help most? We should confirm the medium, pipe size, hygienic connection and required flow range."),
+    ],
+    "PF20S": [
+        ("Capability-led", "The PF20S family uses calorimetric sensing and can combine flow and temperature functions depending on the article. Could a suitable variant cover both process signals at this machine?"),
+        ("Problem-led", "Do you have separate flow and temperature sensors on this line, or gaps in monitoring that make it difficult to confirm the process is operating correctly?"),
+        ("Value-led", "If one correctly selected PF20S variant reduced wiring, installation space or separate sensor points, what would that simplify for your maintenance team? Let's verify the exact output and connection variant."),
+    ],
+    "PFT23": [
+        ("Capability-led", "The PFT23 combines flow and temperature measurement and includes Glycol Smart Adaptation for changing water-glycol mixtures. Could that be useful on a cooling circuit where the mixture ratio is not always constant?"),
+        ("Problem-led", "When glycol concentration or fluid temperature changes, how confident are you that your current flow monitor still reports the condition you need? What happens if the cooling circuit is under- or over-performing?"),
+        ("Value-led", "If better visibility of flow and temperature helped protect cooling performance or identify an issue earlier, what equipment would that protect? We can compare the actual glycol mix, pipework and required flow range."),
+    ],
+    "TE2": [
+        ("Capability-led", "The TE2 offers a Pt100 temperature element with either direct RTD output or an integrated 4–20 mA transmitter, alongside configurable insertion lengths. Could that help match a restricted installation to the control input you already have?"),
+        ("Problem-led", "Are temperature points difficult to replace because of limited insertion space, an awkward connection or a mismatch with the PLC input? Which part is creating the most engineering work?"),
+        ("Value-led", "If a correctly configured TE2 reduced wiring or made replacement easier across similar temperature points, how much standardisation could that bring? We should confirm the process connection, insertion length and temperature envelope."),
+    ],
+    "PBMH": [
+        ("Capability-led", "The PBMH is designed for hygienic pressure measurement and fully autoclavable applications. Could that suit a pressure point exposed to repeated sterilisation cycles?"),
+        ("Problem-led", "Do sterilisation or autoclave cycles affect the availability, drift or replacement frequency of your existing pressure instruments? How are you checking their performance afterwards?"),
+        ("Value-led", "If a pressure transmitter designed for repeated autoclaving reduced instrument change-outs or post-cycle checks, what would that mean for production availability? Let's validate the cycle conditions and exact connection."),
+    ],
+    "PFMN": [
+        ("Capability-led", "The PFMN uses a fully welded flush membrane and provides local touchscreen setup. Could the flush hygienic interface help where product contact surfaces and cleaning are critical?"),
+        ("Problem-led", "Are pressure ports, seals or crevices creating cleaning concerns or product-retention risks on this process? How do you currently verify that the pressure connection is suitable?"),
+        ("Value-led", "If a flush-membrane design simplified cleaning or reduced the number of difficult-to-clean interfaces, where would that improve your validation or maintenance workload? We should check the connection and pressure range."),
+    ],
+    "DLM20": [
+        ("Capability-led", "The DLM20 family includes compact strain-gauge force sensors in button, inline and screw-on designs. Could one of those formats measure the compression or tensile force in your assembly without a major mechanical redesign?"),
+        ("Problem-led", "How are you currently confirming the force applied during pressing, joining or testing? Are you relying on machine settings rather than measuring the actual force at the tooling?"),
+        ("Value-led", "If direct force measurement improved process consistency or helped detect tooling wear before defects occur, which quality or downtime issue could it address? We can match the sensor form and force range to the fixture."),
+    ],
+    "PAD20": [
+        ("Capability-led", "The PAD20 detects air and gas bubbles in liquid media using a dielectric-constant-based measurement. Could that give your filling or transfer process a direct indication of entrained gas?"),
+        ("Problem-led", "Where do bubbles or gas pockets cause filling errors, inaccurate dosing or product-quality concerns? How are those events detected today, if at all?"),
+        ("Value-led", "If bubble detection helped prevent off-spec fills or identify an upstream air-ingress issue earlier, what would that save in product and investigation time? We can check the liquid, pipe material and installation conditions."),
+    ],
+    "PBMN": [
+        ("Capability-led", "The PBMN uses a flush diaphragm and offers hygienic process-connection options. Could that provide a more suitable pressure interface where viscous product or residue can collect around a conventional pressure port?"),
+        ("Problem-led", "Do deposits, blocked pressure ports or difficult-to-clean connections affect pressure measurement on this line? How often does the instrument need inspection or cleaning?"),
+        ("Value-led", "If a flush pressure interface reduced cleaning intervention or helped maintain a stable pressure signal, what would that change for production? Let's confirm the pressure range, connection, seal and temperature."),
+    ],
+    "PP56H": [
+        ("Capability-led", "The PP56H combines a local touchscreen display with IO-Link Dual Channel and a hygienic flush-diaphragm design. Could operators benefit from local pressure visibility while the control system receives the measurement and diagnostics?"),
+        ("Problem-led", "Do operators need to walk to a panel or connect a tool just to check pressure or adjust a setting? Are separate displays or communication devices adding complexity?"),
+        ("Value-led", "If local indication and digital communication reduced troubleshooting time or separate hardware, where would that help your team most? We should confirm the selected pressure range and connection."),
+    ],
+    "PAC50S": [
+        ("Capability-led", "The PAC50S measures conductivity and temperature and can be configured for concentration measurement. Could it help distinguish product, rinse water or chemical concentration directly in the process?"),
+        ("Problem-led", "How do you currently decide when a rinse or CIP phase has reached the required conductivity or concentration? Are you relying on time-based steps or laboratory checks?"),
+        ("Value-led", "If in-line conductivity measurement helped reduce rinse-water, chemical use or product loss during changeover, which part of the cleaning cycle offers the best opportunity? We can check the conductivity range and calibration needs."),
+    ],
+    "AFI4": [
+        ("Capability-led", "The AFI4 uses inductive conductivity measurement and offers selectable measuring ranges and concentration functions. Could that cover a broad range of process fluids on one production line?"),
+        ("Problem-led", "When different products or cleaning chemicals pass through the same line, do conductivity ranges or sensor fouling limit the reliability of your current measurement?"),
+        ("Value-led", "If one configurable inductive sensor helped standardise concentration monitoring across several fluids, could that reduce instrument variety or simplify changeover control? We should confirm the media and required concentration curve."),
+    ],
+    "TCR6": [
+        ("Capability-led", "The TCR6 offers Pt100/Pt1000 element options and can be specified for direct RTD or transmitter output in a DIN form B head. Could that fit your existing thermowell and control architecture?"),
+        ("Problem-led", "Are temperature replacements slowed by inconsistent sensor elements, head connections or transmitter requirements across the plant? Where would standardisation be most useful?"),
+        ("Value-led", "If a consistent TCR6 specification reduced spares variety or made maintenance replacement more straightforward, what would that mean across your temperature points? Let's check the element class, insertion length and process conditions."),
+    ],
+    "PF75H": [
+        ("Capability-led", "The PF75H is a hygienic electromagnetic flowmeter for conductive liquids, measuring volumetric flow without moving parts in the bore. Could that suit a hygienic line where cleanability and low obstruction are important?"),
+        ("Problem-led", "Are moving parts, pressure loss, cleaning access or flow accuracy concerns with your existing hygienic flowmeter? What is the main limitation in the current installation?"),
+        ("Value-led", "If a correctly sized electromagnetic meter improved flow visibility while avoiding moving parts in the bore, where could that support quality or process control? We should verify conductivity, pipe size, lining and connection."),
+    ],
+    "PF75S": [
+        ("Capability-led", "The PF75S is an industrial electromagnetic flowmeter for conductive liquids, with a published velocity range of 0.1–10 m/s. Could that cover the flow variation on your industrial water or process line?"),
+        ("Problem-led", "Do changing flow rates, low-flow operation or uncertainty in totalised volume make it difficult to control this process? What is the actual minimum and maximum operating flow?"),
+        ("Value-led", "If a correctly sized electromagnetic meter improved flow and consumption visibility, could that help identify leaks, balance utilities or improve process control? We should confirm conductivity, pipe size, pressure and installation conditions."),
+    ],
+    "PL20H": [
+        ("Capability-led", "The PL20H combines adaptive point-level detection with an analogue-output-capable configuration and IO-Link. Could it give you both a dependable switching point and a signal the control system can use for additional visibility?"),
+        ("Problem-led", "Does your hygienic process need more than a simple high/low alarm, particularly when product changes or deposits affect switching? What information is missing from the current signal?"),
+        ("Value-led", "If one sensor provided the required point-level function plus a useful analogue or IO-Link signal, could that simplify instrumentation or improve diagnostics? We should check the exact output and hygienic connection variant."),
+    ],
+    "PLP70S": [
+        ("Capability-led", "The PLP70S uses potentiometric continuous-level measurement for homogeneous conductive media, including low-conductivity applications. Could it provide a continuous value in a vessel where foam or adhesion challenges other methods?"),
+        ("Problem-led", "Are you struggling to get a stable continuous level value in a short tank or with conductive product that foams or adheres? What happens to pump or batch control when that value becomes unreliable?"),
+        ("Value-led", "If a more usable continuous level signal improved batch repeatability or reduced operator checks, which process step would benefit most? Let's confirm the medium's conductivity, probe geometry and required output."),
+    ],
+}
+
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 :root {
@@ -85,6 +207,18 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
 .discovery ol { margin:0; padding-left:20px; columns:2; column-gap:30px; }
 .discovery li { padding:4px 0; color:#435466; font-size:12px; break-inside:avoid; }
 .cova-starter { border-left:4px solid var(--baumer-blue); background:#F7FAFD; }
+.cova-panel { background:#F3F7FB; border:1px solid #D9E6F2; border-left:5px solid var(--baumer-blue); border-radius:var(--radius); padding:20px 22px; margin-top:16px; box-shadow:var(--shadow); }
+.cova-panel-heading { display:flex; align-items:center; justify-content:space-between; gap:14px; }
+.cova-eyebrow { color:var(--baumer-blue); text-transform:uppercase; letter-spacing:.1em; font-size:9px; font-weight:800; }
+.cova-panel h3 { color:var(--baumer-blue); font-size:20px; margin:2px 0 0; }
+.cova-count { color:var(--baumer-blue); background:#fff; border:1px solid #D9E6F2; border-radius:999px; padding:5px 10px; font-size:10px; font-weight:700; white-space:nowrap; }
+.cova-intro { color:#526170; font-size:11px; margin:8px 0 13px; }
+.cova-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.cova-card { background:#fff; border:1px solid #DCE6EF; border-radius:11px; padding:13px 14px; }
+.cova-card-label { color:var(--baumer-blue); text-transform:uppercase; letter-spacing:.08em; font-size:9px; font-weight:800; margin-bottom:6px; }
+.cova-card p { color:#354656; font-size:12px; line-height:1.55; margin:0; }
+.cova-panel .evidence-status { margin-top:12px; }
+@media (max-width:700px) { .cova-grid { grid-template-columns:1fr; } .cova-panel-heading { align-items:flex-start; flex-direction:column; } }
 .cova-starter p { margin:5px 0; }
 .evidence-status { color:var(--muted); font-size:10px; margin:5px 0; }
 .comparison-note { color:#536373; font-size:11px; margin:9px 0 0; }
@@ -535,12 +669,23 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         '<details class="compact-detail discovery"><summary>Discovery questions</summary>'
         f'<div class="detail-body"><ol>{discovery_html}</ol></div></details>'
     )
-    cova_starter = product_a.get("cova_starter", "")
+    cova_starters = COVA_STARTERS.get(product_a.get("key", ""), [])
+    if not cova_starters and product_a.get("cova_starter"):
+        cova_starters = [("Capability-led", product_a["cova_starter"])]
+    cova_cards = "".join(
+        f'<article class="cova-card"><div class="cova-card-label">{escape(label)}</div>'
+        f'<p>{escape(prompt)}</p></article>'
+        for label, prompt in cova_starters
+    )
     cova_html = (
-        f'<details class="compact-detail cova-starter"><summary>COVA Conversation Starter</summary>'
-        f'<div class="detail-body"><p>{escape(cova_starter)}</p>'
-        f'<p class="evidence-status">Draft prompt — tailor it to the customer’s application.</p></div></details>'
-        if cova_starter else ""
+        '<section class="cova-panel">'
+        '<div class="cova-panel-heading"><div><div class="cova-eyebrow">Turn technical features into customer value</div>'
+        '<h3>COVA conversation starters</h3></div><span class="cova-count">3 tailored approaches</span></div>'
+        '<p class="cova-intro">Choose the angle that best fits the customer. Use the prompt to open a conversation, then validate the application and quantify the outcome.</p>'
+        f'<div class="cova-grid">{cova_cards}</div>'
+        '<p class="evidence-status">Conversation prompts are starting points, not guaranteed performance or savings claims. Confirm the exact product configuration and customer conditions.</p>'
+        '</section>'
+        if cova_cards else ""
     )
 
     card_a = render_product_card(product_a, is_baumer=True, family=product_a.get("family", ""))
@@ -580,10 +725,10 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     </div>
     {additional_comparison_section}
   </section>
+  {cova_html}
   {full_specs_section}
   {notes_section}
   {discovery_section}
-  {cova_html}
   <footer class="footer">Generated by <span class="baumer-name">Baumer Product Battlecard Generator</span> · Verify exact configuration and current manufacturer documentation before quoting.</footer>
 </div>
 </body>
