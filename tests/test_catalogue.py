@@ -558,5 +558,49 @@ class CatalogueTests(unittest.TestCase):
                 self.assertFalse(missing_sources, f"{key} has unreferenced specifications: {sorted(missing_sources)}")
 
 
+    def test_all_73_product_families_have_verification_evidence(self):
+        self.assertEqual(23, len(BAUMER_PRODUCTS))
+        self.assertEqual(50, len(COMPETITOR_PRODUCTS))
+        for catalogue_name, catalogue in (
+            ("Baumer", BAUMER_PRODUCTS),
+            ("competitor", COMPETITOR_PRODUCTS),
+        ):
+            for key, product in catalogue.items():
+                with self.subTest(catalogue=catalogue_name, product=key):
+                    status = product.get("evidence_status", "").casefold()
+                    self.assertTrue(
+                        "verified" in status or "checked" in status,
+                        f"{key} has no explicit manufacturer-verification status",
+                    )
+
+    def test_variant_specific_competitor_limits_are_preserved(self):
+        vp21 = COMPETITOR_PRODUCTS["VEGA VEGAPOINT 21"]["specs"]
+        self.assertIn("Standard version: −1…+25 bar", vp21["Process pressure"])
+        self.assertIn("−1…+64 bar", vp21["Process pressure"])
+        self.assertIn("EPDM and FKM", vp21["Seal materials"])
+
+        vp24 = COMPETITOR_PRODUCTS["VEGA VEGAPOINT 24"]["specs"]
+        self.assertIn("Standard version: −1…+25 bar", vp24["Process pressure"])
+        self.assertIn("full-metal stainless-steel version: −1…+64 bar", vp24["Process pressure"])
+
+        vegacal = COMPETITOR_PRODUCTS["VEGA VEGACAL 63"]["specs"]
+        self.assertIn("Family maximum −1…+64 bar", vegacal["Process pressure"])
+        self.assertIn("PN1, PN16 and PN40", vegacal["Process pressure"])
+
+        ta = COMPETITOR_PRODUCTS["ifm TA2502"]["specs"]
+        self.assertIn("160 bar", ta["Pressure rating"])
+        self.assertIn("medium <160 °C", ta["Ambient temperature"])
+        self.assertIn("medium <200 °C", ta["Ambient temperature"])
+
+        isc = COMPETITOR_PRODUCTS["Yokogawa ISC40"]["specs"]
+        self.assertIn("2 S/cm", isc["Conductivity range"])
+        self.assertIn("PEEK sensor", isc["Process pressure"])
+        self.assertIn("PFA sensor", isc["Process pressure"])
+
+        si = COMPETITOR_PRODUCTS["IFM SI5000"]["specs"]
+        self.assertIn("Switch-point accuracy", si)
+        self.assertIn("Repeatability", si)
+
+
 if __name__ == "__main__":
     unittest.main()
