@@ -2757,7 +2757,6 @@ COMPETITOR_PRODUCTS = {
             "Display and adjustment": "https://www.vega.com/en-uk/products/product-catalog/level/hydrostatic/vegabar-28",
             "SIP / overload behaviour": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1006680&documentGroupId=55579&fileExtension=pdf&languageId=2&version=09-07-2021"
         },
-,
         "comparison_note": "Relevant compact pressure alternative for PBMN and PP56 applications, especially where IO-Link or hygienic adapters are requested. Verify pressure type, accuracy definition, measuring range, wetted materials, output and exact hygienic connection before treating it as equivalent.",
     },
     "E+H Liquiphant FTL31": {
@@ -3403,7 +3402,6 @@ COMPETITOR_PRODUCTS = {
             "Electrical connection": "https://www.ifm.com/gb/en/product/LMC502",
             "Displays / operating elements": "https://www.ifm.com/gb/en/product/LMC502"
         },
-,
         "comparison_note": "Relevant competitor candidate for CleverLevel point-level discussions. Different sensing technology; validate medium, foam, build-up, conductivity/dielectric behaviour and process connection in the actual application.",
     },
     "SICK LFP Inox": {
@@ -3496,7 +3494,6 @@ COMPETITOR_PRODUCTS = {
             "Cleaning": "https://cdn.sick.com/media/docs/3/93/093/Product_information_LFP_Inox_AND_LFP_Cubic_en_IM0059093.PDF",
             "Special features": "https://cdn.sick.com/media/docs/3/93/093/Product_information_LFP_Inox_AND_LFP_Cubic_en_IM0059093.PDF"
         },
-,
         "comparison_note": "SICK LFP Inox is guided-wave radar (TDR): electromagnetic pulses travel along a rod probe in contact with the process. It is not a same-principle match for Baumer RR30, which is 122–123 GHz free-space FMCW radar with no probe in the medium. RR30 may be considered only where non-contact measurement is acceptable and vessel geometry, surface, mounting, range and ambient/process conditions suit; it does not replicate LFP Inox’s hygienic CIP/SIP and high process-temperature capability."
     },
     "VEGA VEGAPULS C 21": {
@@ -3621,7 +3618,6 @@ COMPETITOR_PRODUCTS = {
             "Display and adjustment": "https://www.vega.com/en-uk/products/product-catalog/pressure/process-pressure/vegabar-38",
             "SIP / overload behaviour": "https://www.vega.com/api/sitecore/DocumentDownload/Handler?documentContainerId=1006680&documentGroupId=55579&fileExtension=pdf&languageId=2&version=09-07-2021"
         },
-,
         "comparison_note": "Candidate compact pressure instrument for PBMN/PP56 discussions. Confirm pressure type, measuring range, accuracy definition, output, hygienic connection and temperature limits against the exact variant.",
         "image": "https://antletstech.com/cdn/shop/files/VEGA_VEGABAR_38_Pressure_sensor_with_switching_functionAedbfdb5ffd424fabb4c332b3eb32b0c04_1024x1024.webp?v=1730282037",
     },
@@ -3705,7 +3701,6 @@ COMPETITOR_PRODUCTS = {
             "Supply fault / alarm": "https://bdih-download.endress.com/file/5ee172cd5ab70778a0dac7732eac220e/TI01203PEN_1125-00.pdf",
             "Mounting / pressure caveat": "https://bdih-download.endress.com/file/5ee172cd5ab70778a0dac7732eac220e/TI01203PEN_1125-00.pdf"
         },
-,
         "comparison_note": "This is a compact process pressure transmitter and is a better functional comparison for Baumer CTX than for the PFMN touchscreen family. It is deliberately not mapped to PFMN: it does not provide the same integrated touchscreen operating concept. Confirm the exact process connection, pressure range, output and display configuration for the target application.",
         "image": "https://media.automation24.com/Artikelbilder/ShopWebP800px/106240_2.webp",
         "image_source": "Automation24 product photograph for Endress+Hauser Cerabar PMP23.",
@@ -3815,7 +3810,6 @@ COMPETITOR_PRODUCTS = {
             "Operation": "https://bdih-download.endress.com/files/DLA/005056A500261EDE8BF0F0B76571AFAD/TI01130PEN_0723-00.pdf",
             "Approvals": "https://bdih-download.endress.com/files/DLA/005056A500261EDE8BF0F0B76571AFAD/TI01130PEN_0723-00.pdf"
         },
-,
         "comparison_note": "Useful when the competitor is quoting a pressure switch or threshold function. Do not compare as like-for-like with PBMN/PP56 analogue transmitter applications unless the selected variant provides the required continuous output.",
         "image": "https://www.quicktimeonline.com/assets/images/products/endress-hauser-ptp31b.jpg",
     },
