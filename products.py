@@ -564,7 +564,7 @@ BAUMER_PRODUCTS = {
             {"label": "Baumer PLP70S product page", "url": "https://www.baumer.com/us/en/product-overview/process-sensors/level-sensors/potentiometric-level-sensors/continuous-level-sensors/plp70s/p/45013"}
         ],
         "source_label": "Baumer — PLP70H/PLP70S family portfolio, 2025 datasheets and 2024 interface manual",
-        "evidence_status": "Official PLP70H and PLP70S 2025 datasheets and PLP70 H/S interface manual checked; H-only hygienic approvals and food-contact claims are separated from S",
+        "evidence_status": "Re-verified against the official PLP70H and PLP70S 2025 datasheets and shared H/S interface manual. H-only hygienic approvals and food-contact claims are separated from S; process, measurement, output and IO-Link conditions are variant-labelled.",
         "article_number_status": "Family entry; confirm H/S version, rod length, display, mounting position, output and special approvals",
         "cova_starter": "If you need continuous level measurement in a conductive product that foams or leaves deposits, could the PLP70’s potentiometric principle and ≤100 ms response maintain a reliable level signal while providing both IO-Link and 4–20 mA?",
         "competitors": ["Endress+Hauser Liquicap FMI21", "VEGA VEGACAL 63"]
@@ -739,7 +739,7 @@ BAUMER_PRODUCTS = {
         "additional_sources": [
             {"label": "Baumer PF20H datasheet (technical data and connection-specific pressure limits)", "url": "https://media.baumer.com/Baumer_PF20H_EN_20240109_DS.pdf"}
         ],
-        "evidence_status": "Baumer PF20H product page and 2024 datasheet checked; pressure envelope is connection-dependent",
+        "evidence_status": "Re-verified against the official Baumer PF20H family page and 2024 datasheet. Pressure, temperature, flow-velocity and output limits are retained with connection-dependent pressure conditions and documented family configuration.",
         "article_number_status": "Family entry; select exact PF20H article before confirming connection, outputs and approvals",
         "cova_starter": "If a hygienic process needs both flow-velocity and temperature feedback from one sensor, could the PF20H combine those measurements while keeping the installation compact?",
         "competitors": ["ifm SA5000", "IFM SI5000", "ifm SM6001"]
@@ -2128,7 +2128,7 @@ BAUMER_PRODUCTS = {
             {"label": "Baumer PF75H remote, one-electrical-connection datasheet (2025-01-10)", "url": "https://media.baumer.com/Baumer_PF75H-%28remote-one-electrical-connection%29_EN_20250110_DS.pdf"}
         ],
         "source_label": "Baumer GB — CombiFlow PF75H family page and 2025-12-02 datasheet",
-        "evidence_status": "Official Baumer PF75H family page and current 2025-12-02 datasheet checked; the displayed values describe the documented configuration, with remote temperature capability and display/output options configuration-dependent",
+        "evidence_status": "Re-verified against the official Baumer PF75H family page and 2025-12-02 datasheet. Flow, process pressure/temperature, remote temperature capability and display/output options are retained with the documented configuration and variant conditions.",
         "article_number_status": "Family entry; select exact DN, connection, liner, transmitter version, display and outputs before confirming final performance",
         "cova_starter": "For a hygienic liquid line where you need volumetric flow without a moving part or an obstruction in the bore, could the PF75H’s electromagnetic measurement and DN3–DN100 hygienic portfolio suit the pipework?",
         "competitors": ["Endress+Hauser Promag H 500"],
