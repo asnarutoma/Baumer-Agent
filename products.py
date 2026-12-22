@@ -207,7 +207,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "All published LBFI family specifications checked against Baumer datasheet dated 2025-09-29 and current family page; connection-specific continuous/temporary process limits, output configuration and Ex/IO-Link conditions retained. Exact order code still required for approval.",
         "article_number_status": "Family entry; confirm connection, output, IO-Link and Ex variant from the complete ordering code",
         "cova_starter": "If your process regularly changes between sticky or difficult media, could the LBFI’s adaptive trigger and two independently adjustable outputs reduce the need for manual threshold changes during changeovers?",
-        "competitors": ["E+H Liquiphant FTL33", "E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMC502", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
+        "competitors": ["ifm LMC502", "E+H Liquiphant FTL33", "E+H Liquiphant FTL31", "VEGA VEGAPOINT 21", "ifm LMT104", "ifm LMH610", "E+H Liquiphant FTL50H", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"]
     },
     "LFFS": {
         "name": "CleverLevel LFFS",
@@ -2350,7 +2350,7 @@ BAUMER_PRODUCTS = {
         "evidence_status": "Re-verified against Baumer PL20H datasheet dated 2025-09-29, shared operating instructions and IODD. Connection-specific pressure/temperature limits, external-gasket and O-ring choices, analogue-output ambient derating, IO-Link process data and hygiene approvals are explicitly stated for PL20H only.",
         "article_number_status": "PL20H variant; check exact article number and connection",
         "cova_starter": "If your hygienic process changes between products and the control system needs more than an on/off signal, could the PL20H’s adaptive trigger and 4–20 mA-capable output provide both dependable point detection and a usable analogue value?",
-        "competitors": ["VEGA VEGAPOINT 21", "E+H Liquiphant FTL31", "ifm LMC502", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
+        "competitors": ["E+H Liquiphant FTL33", "VEGA VEGAPOINT 21", "E+H Liquiphant FTL31", "ifm LMC502", "Endress+Hauser Liquiphant FTL51B", "VEGA VEGASWING 63"],
         "image": "https://media.baumer.com/mamfile_1945034_720Wx540H_c.png",
     },
     "PLP70S": {
@@ -3150,7 +3150,7 @@ COMPETITOR_PRODUCTS = {
         "manufacturer": "ifm",
         "image": "https://media.ifm.com/CIP/mediadelivery/rendition/fd8dfa03e79fdd4aab9547ea6a24f36a/-B1500-FJPG/LMC502",
         "image_source": "Official ifm-hosted LMC502 product image.",
-        "family": "Impedance spectroscopy point-level sensor",
+        "family": "Capacitive point-level sensor with media differentiation",
         "points": [
             "ifm describes the LMC502 for level control in tanks and containers, including liquid and viscous media and bulk materials.",
             "The manufacturer highlights suppression of deposits or foam and parameterisation through IO-Link.",
@@ -3237,7 +3237,7 @@ COMPETITOR_PRODUCTS = {
             "Electrical connection": "https://www.ifm.com/gb/en/product/LMC502",
             "Displays / operating elements": "https://www.ifm.com/gb/en/product/LMC502"
         },
-        "comparison_note": "Relevant competitor candidate for CleverLevel point-level discussions. Different sensing technology; validate medium, foam, build-up, conductivity/dielectric behaviour and process connection in the actual application.",
+        "comparison_note": "Capacitive point-level sensor for liquids, viscous media and bulk materials, with deposit/foam suppression, media differentiation and IO-Link. The current ifm GB technical data explicitly states capacitive measurement; do not describe this model as impedance spectroscopy. Validate media, process connection and temperature/pressure limits for the actual application.",
     },
     "SICK LFP Inox": {
         "name": "SICK LFP Inox level sensor",
@@ -5435,10 +5435,10 @@ COMPARISON_RELATIONSHIPS = {
 # not claims of drop-in interchangeability. Keep each core family distinct.
 BAUMER_PRIMARY_MATCHES = {
     "LBFS-2": "E+H Liquiphant FTL31",
-    "LBFI": "E+H Liquiphant FTL33",
+    "LBFI": "ifm LMC502",
     "LFFS": "ifm LMH610",
     "PL20": "VEGA VEGAPOINT 21",
-    "PL20H": "VEGA VEGAPOINT 21",
+    "PL20H": "E+H Liquiphant FTL33",
     "PBMH": "Endress+Hauser Cerabar PMP23",
     "PFMN": "Endress+Hauser Cerabar PMP43",
     "PBMN": "WIKA UPT-21",
@@ -5456,7 +5456,7 @@ BAUMER_PRIMARY_MATCHES = {
 # Reverse-direction defaults are curated independently of catalogue insertion order.
 # These are the recommended first Baumer matches; users can still change the selection.
 COMPETITOR_BAUMER_DEFAULTS = {
-    "E+H Liquiphant FTL33": "LBFI",
+    "E+H Liquiphant FTL33": "PL20H",
     "E+H Liquiphant FTL50H": "LFFS",
     "ifm LMH610": "LFFS",
     "VEGA VEGABAR 28": "PBMH",
@@ -5466,7 +5466,7 @@ COMPETITOR_BAUMER_DEFAULTS = {
     "WIKA TR21-A": "TE2",
     "HBM C9C": "DLM20",
     "ifm LMT104": "LBFS-2",
-    "ifm LMC502": "LBFS-2",
+    "ifm LMC502": "LBFI",
     "SICK LFP Inox": "RR30",
     "VEGA VEGAPULS C 21": "RR30",
     "VEGA VEGABAR 38": "PP56H",
@@ -5523,7 +5523,7 @@ COMPARISON_RELATIONSHIPS.update({
     ("PP56H", "VEGA VEGABAR 38"): "Functional hygienic pressure-sensor comparison — compare measuring range, flush/standard diaphragm, display, switching outputs, process connection and approvals.",
     ("LBFS-2", "E+H Liquiphant FTL31"): "Functional point-level alternative — Baumer frequency-sweep sensing versus vibronic fork technology; compare media behaviour, coating/build-up, response, connection and approvals.",
     ("LBFS-2", "ifm LMT104"): "Functional point-level alternative — Baumer frequency-sweep versus capacitive sensing; compare media dielectric properties, deposits, foam and hygienic installation.",
-    ("LBFS-2", "ifm LMC502"): "Functional point-level alternative — Baumer frequency-sweep versus ifm impedance spectroscopy; compare media behaviour, switching modes and exact process limits.",
+    ("LBFS-2", "ifm LMC502"): "Functional point-level alternative — Baumer CleverLevel frequency sweep versus ifm capacitive sensing. LMC502 offers two programmable outputs, IO-Link, media differentiation and deposit/foam suppression; compare media phase, dielectric properties, connection and exact process limits.",
     ("RR30", "SICK LFP Inox"): "Different radar architecture — RR30 is free-space FMCW radar; SICK LFP Inox is guided-wave radar (TDR) with a probe in the medium. Not a drop-in replacement.",
     ("PF75S", "Endress+Hauser Picomag"): "Same electromagnetic measuring principle, but Picomag is a compact small-line meter with integrated temperature measurement; compare nominal diameter, flow range, connection and installation envelope.",
     ("PF75S", "ifm SM6001"): "Same electromagnetic measuring principle — compare nominal diameter, flow range, accuracy, process connection and output; PF75S is a broader industrial flowmeter family.",
@@ -5579,4 +5579,6 @@ COMPARISON_RELATIONSHIPS.update({
     ("PFT23", "Siemens SITRANS FM100"): "Functional combined flow/temperature alternative — PFT23 uses calorimetric measurement for water, glycol and oil, with Glycol Smart Adaptation; FM100 uses electromagnetic induction, requires conductivity ≥20 µS/cm and integrates a PT1000 temperature element. Compare glycol calibration, conductivity, flow range, temperature limits, accuracy and IO-Link.",
     ("PF75H", "Endress+Hauser Promag H 500"): "Same electromagnetic full-bore measuring principle and hygienic application class — compare DN range, liner/electrode materials, hygienic connection portfolio, accuracy, process temperature/pressure, transmitter options and 3-A/EHEDG approvals.",
     ("PF75S", "KROHNE OPTIFLUX 1050"): "Same electromagnetic full-bore measuring principle for conductive liquids — OPTIFLUX 1050 is a compact DN10–DN150 wafer meter with ≥5 µS/cm conductivity requirement and PFA liner; PF75S spans DN3–DN400 with multiple liners, electrodes and connection types. Compare line size, conductivity, accuracy, pressure class, output and diagnostics.",
+    ("LBFI", "ifm LMC502"): "Functional point-level alternative — LBFI uses CleverLevel frequency sweep with adaptive/window triggering and two adjustable outputs; LMC502 uses capacitive detection with two programmable outputs, IO-Link and media differentiation. Compare deposits, foam, changing media, dielectric behaviour, connection and process envelope.",
+    ("PL20H", "E+H Liquiphant FTL33"): "Functional hygienic point-level alternative — PL20H uses adaptive frequency-sweep detection with two adjustable switching outputs, optional 4–20 mA and IO-Link; FTL33 uses a vibronic fork for liquids with density threshold and connection-dependent hygiene/IO-Link options. Compare adhesion, media changes, CIP/SIP, process connection and temperature/pressure limits.",
 })
