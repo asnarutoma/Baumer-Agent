@@ -147,6 +147,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("free-space radar", BAUMER_PRODUCTS["RR30"]["points"][2].casefold())
         self.assertIn("guided-wave radar", COMPETITOR_PRODUCTS["SICK LFP Inox"]["comparison_note"].casefold())
         self.assertIn("VEGA VEGAPOINT 24", COMPETITOR_PRODUCTS)
+        self.assertIn("capacitive", COMPETITOR_PRODUCTS["ifm LMC502"]["specs"]["Measuring principle"].casefold())
         self.assertIn("capacitive", COMPETITOR_PRODUCTS["ifm LMH610"]["specs"]["Measuring principle"].casefold())
         self.assertIn("not impedance spectroscopy", COMPETITOR_PRODUCTS["ifm LMH610"]["comparison_note"].casefold())
 
@@ -605,7 +606,7 @@ class CatalogueTests(unittest.TestCase):
     def test_primary_matchups_are_unique_and_application_led(self):
         expected = {
             "LBFS-2": "E+H Liquiphant FTL31",
-            "LBFI": "E+H Liquiphant FTL33",
+            "LBFI": "ifm LMC502",
             "LFFS": "ifm LMH610",
             "PL20": "VEGA VEGAPOINT 21",
             "PBMH": "Endress+Hauser Cerabar PMP23",
@@ -628,7 +629,7 @@ class CatalogueTests(unittest.TestCase):
                 self.assertEqual(baumer_key, COMPETITOR_BAUMER_DEFAULTS[competitor_key])
 
         for category_keys in (
-            ("LBFS-2", "LBFI", "LFFS", "PL20"),
+            ("LBFS-2", "LBFI", "LFFS", "PL20", "PL20H"),
             ("PBMH", "PFMN", "PBMN", "PP56H"),
             ("TE2", "TCR6"),
             ("PF20", "PF20S", "PFT23", "PF75H", "PF75S"),
@@ -646,7 +647,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("capacitive", lffs_note)
         self.assertNotIn("impedance spectroscopy", lffs_note)
         self.assertIn(("PL20", "VEGA VEGAPOINT 21"), COMPARISON_RELATIONSHIPS)
-        self.assertIn(("LBFI", "E+H Liquiphant FTL33"), COMPARISON_RELATIONSHIPS)
+        self.assertIn(("LBFI", "ifm LMC502"), COMPARISON_RELATIONSHIPS)
+        self.assertIn(("PL20H", "E+H Liquiphant FTL33"), COMPARISON_RELATIONSHIPS)
 
 
 
