@@ -1685,7 +1685,7 @@ BAUMER_PRODUCTS = {
             "Input damping": "0…30 s, programmable",
             "Concentration measurement": "Programmable via IO-Link or FlexProgram; customer-defined media via 30-point lookup table",
             "Factory concentration media": "HNO3: 0…25 % and 36…82 % by weight; NaOH: 0…12 % and 25…50 % by weight",
-            "Concentration compatibility limitation": "Use Baumer's concentration/temperature support chart; PEEK must not be used in the charted HNO3/NaOH concentration-temperature regions marked as unsuitable",
+            "Concentration compatibility limitation": "Use Baumer's concentration/temperature charts for HNO3, NaOH, HCl and H2SO4; areas marked (2) are unsuitable for PEEK (HNO3/H2SO4 charts), and areas marked (3) are unsupported",
             "Temperature measuring range": "−25…+150 °C",
             "Temperature response time": "T90 ≤15 s",
             "Temperature measuring error": "±1.5 K; ±0.3 K from 20…50 °C",
