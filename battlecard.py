@@ -88,6 +88,17 @@ body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.55 'Mon
 .cova-starter p { margin:5px 0; }
 .evidence-status { color:var(--muted); font-size:10px; margin:5px 0; }
 .comparison-note { color:#536373; font-size:11px; margin:9px 0 0; }
+.product-extra { margin-top:10px; border-top:1px solid var(--line); padding-top:8px; }
+.product-extra summary { cursor:pointer; color:var(--baumer-blue); font-size:11px; font-weight:700; }
+.product-extra-content { padding-top:5px; }
+.compact-detail { margin-top:14px; padding:0; overflow:hidden; }
+.compact-detail > summary { cursor:pointer; list-style:none; color:var(--baumer-blue); font-size:15px; font-weight:600; padding:15px 18px; }
+.compact-detail > summary::-webkit-details-marker { display:none; }
+.compact-detail > summary::after { content:"+"; float:right; font-size:19px; line-height:1; }
+.compact-detail[open] > summary::after { content:"−"; }
+.compact-detail .detail-body { padding:0 18px 16px; }
+.compact-detail .section-intro { margin:0 0 10px; }
+.compact-detail .table-scroll { margin:0; }
   .relationship-line { color:#526170; font-size:11px; margin:10px 0 0; padding:9px 11px; background:#F3F7FB; border-left:3px solid var(--baumer-blue-mid); border-radius:6px; }
   .spec-detail { margin-top:4px; font-size:10px; color:var(--muted); }
   .spec-detail summary { cursor:pointer; color:var(--baumer-blue); font-weight:600; }
@@ -191,8 +202,16 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
         ) + '</p>'
         if source_links else '<p class="source-link">No manufacturer source recorded.</p>'
     )
-    summary = f'<p class="product-summary">{escape(product.get("summary", ""))}</p>' if product.get("summary") else ""
-    note = f'<p class="comparison-note">{escape(product["comparison_note"])}</p>' if product.get("comparison_note") else ""
+    extra_parts = []
+    if product.get("summary"):
+        extra_parts.append(f'<p class="product-summary">{escape(product["summary"])}</p>')
+    if product.get("comparison_note"):
+        extra_parts.append(f'<p class="comparison-note">{escape(product["comparison_note"])}</p>')
+    extra_parts.append(source_html)
+    extra_html = (
+        '<details class="product-extra"><summary>Product notes &amp; source documents</summary>'
+        f'<div class="product-extra-content">{"".join(extra_parts)}</div></details>'
+    )
     return f"""
     <article class="{card_class}">
       <div class="product-head">
@@ -203,9 +222,7 @@ def render_product_card(product: dict, is_baumer: bool, family: str = "") -> str
           <div class="part-number">{escape(str(part))}</div>
         </div>
       </div>
-      {summary}
-      {note}
-      {source_html}
+      {extra_html}
     </article>"""
 
 
@@ -452,18 +469,31 @@ def generate_html(product_a: dict, product_b: dict) -> str:
     # turning a battlecard into a datasheet dump.
     shared.extend(name for name in specs_a if name in specs_b and name not in shared)
     shared = shared[:12]
+    primary_shared = shared[:6]
+    additional_shared = shared[6:]
 
-    rows = []
-    for name in shared:
+    def comparison_row(name: str) -> str:
         a_value = _compact_value(name, specs_a[name])
         b_value = _compact_value(name, specs_b[name])
-        rows.append(
+        return (
             f'<tr><th scope="row">{escape(name)}</th>'
             f'<td class="baumer-col">{_render_spec_value(name, a_value)}{_spec_source_link(product_a, name)}</td>'
             f'<td>{_render_spec_value(name, b_value)}{_spec_source_link(product_b, name)}</td></tr>'
         )
+
+    rows = [comparison_row(name) for name in primary_shared]
     if not rows:
         rows.append('<tr><td colspan="3">No directly comparable specifications have been captured yet.</td></tr>')
+
+    additional_rows = "".join(comparison_row(name) for name in additional_shared)
+    additional_comparison_section = (
+        '<details class="compact-detail"><summary>Additional shared specifications</summary>'
+        '<div class="detail-body"><p class="section-intro">Further recorded parameters shared by both products.</p>'
+        '<div class="table-scroll"><table class="comparison-table"><thead><tr>'
+        f'<th>Specification</th><th>{escape(product_a["name"])}</th><th>{escape(product_b["name"])}</th>'
+        f'</tr></thead><tbody>{additional_rows}</tbody></table></div></div></details>'
+        if additional_rows else ""
+    )
 
     # Preserve the complete product specification records separately from the
     # concise shared-parameter comparison above. The comparison is intentionally
@@ -495,16 +525,21 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         notes.append("Competitor context: " + product_b["comparison_note"])
     notes_html = "".join(f"<li>{escape(note)}</li>" for note in notes[:1])
     notes_section = (
-        f'<section class="talking-points"><h3>Points to keep in mind</h3><ul>{notes_html}</ul></section>'
+        f'<details class="compact-detail talking-points"><summary>Points to keep in mind</summary>'
+        f'<div class="detail-body"><ul>{notes_html}</ul></div></details>'
         if notes_html else ""
     )
 
     discovery_html = "".join(f"<li>{escape(q)}</li>" for q in DISCOVERY_QUESTIONS)
+    discovery_section = (
+        '<details class="compact-detail discovery"><summary>Discovery questions</summary>'
+        f'<div class="detail-body"><ol>{discovery_html}</ol></div></details>'
+    )
     cova_starter = product_a.get("cova_starter", "")
     cova_html = (
-        f'<section class="discovery cova-starter"><h3>COVA Conversation Starter</h3>'
-        f'<p>{escape(cova_starter)}</p>'
-        f'<p class="evidence-status">Draft prompt — tailor it to the customer’s application.</p></section>'
+        f'<details class="compact-detail cova-starter"><summary>COVA conversation starter</summary>'
+        f'<div class="detail-body"><p>{escape(cova_starter)}</p>'
+        f'<p class="evidence-status">Draft prompt — tailor it to the customer’s application.</p></div></details>'
         if cova_starter else ""
     )
 
@@ -543,13 +578,11 @@ def generate_html(product_a: dict, product_b: dict) -> str:
         <tbody>{"".join(rows)}</tbody>
       </table>
     </div>
+    {additional_comparison_section}
   </section>
   {full_specs_section}
   {notes_section}
-  <section class="discovery">
-    <h3>Useful discovery questions</h3>
-    <ol>{discovery_html}</ol>
-  </section>
+  {discovery_section}
   {cova_html}
   <footer class="footer">Generated by <span class="baumer-name">Baumer Product Battlecard Generator</span> · Verify exact configuration and current manufacturer documentation before quoting.</footer>
 </div>
