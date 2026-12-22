@@ -178,7 +178,7 @@ class CatalogueTests(unittest.TestCase):
         }
         self.assertIn("↗ field source", _spec_source_link(product, "Process pressure"))
         product["spec_sources"] = {}
-        self.assertIn("↗ field source", _spec_source_link(product, "Process pressure"))
+        self.assertIn("↗ product source", _spec_source_link(product, "Process pressure"))
 
     def test_temperature_family_range_labels_are_consolidated_without_merging_ambient_temperature(self):
         from battlecard import _comparison_specs
