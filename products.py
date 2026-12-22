@@ -1256,7 +1256,7 @@ BAUMER_PRODUCTS = {
             "Design variants": "BU button; SO screw-on; IN inline",
             "Dimensions": "BU: Ø19 × 11 mm; SO: Ø25.8 × 10 mm; IN: Ø19 × 16 mm",
             "Mechanical mounting": "BU: 4 × M2 screws or loose; SO: 4 × M2 screws / M4 thread; IN: M4 thread / M4 thread",
-            "Force direction": "BU: compression; SO and IN: compression/tension (design-dependent)",
+            "Force direction": "BU: compression/pressure; SO and IN: compression/pressure per Baumer's portfolio comparison. Positive output polarity is specified as tension for SO and IN",
             "Positive signal polarity": "BU: compression; SO and IN: tension",
             "Non-linearity": "<0.2 %",
             "Repeatability": "<0.1 %",
